@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:38:39.831305+00:00",
-  "aggiornato": "2026-11-29T18:38:39.831305+00:00",
+  "updated_at": "2026-11-29T23:20:46.445957+00:00",
+  "aggiornato": "2026-11-29T23:20:46.445957+00:00",
   "matches": [
     {
       "id": 555101,
@@ -1587,165 +1587,6 @@
       }
     },
     {
-      "id": 560660,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-11-29T14:05:00Z",
-      "stato": "FINISHED",
-      "casa": "Sunderland AFC",
-      "trasf": "Tottenham Hotspur FC",
-      "score": [
-        0,
-        2
-      ],
-      "analisi": "Il Sunderland affronta il Tottenham in un match ad alta intensità tattica. I padroni di casa fanno affidamento sulla solidità difensiva e sul dinamismo del centrocampo, mentre gli ospiti puntano sulla qualità tecnica dei trequartisti e sulla velocità degli esterni offensivi. Ci si attende una gara equilibrata, decisa dai dettagli nei duelli sulle fasce.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Simon Moore",
-            "Trai Hume",
-            "Daniel Ballard",
-            "Omar Alderete",
-            "Reinildo",
-            "Granit Xhaka",
-            "Enzo Le Fée",
-            "Chris Rigg",
-            "Malick Fofana",
-            "Brian Brobbey",
-            "Romaine Mundle"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Martin Dúbravka",
-            "Pedro Porro",
-            "Tosin Adarabioyo",
-            "Mickey van de Ven",
-            "Andrew Robertson",
-            "Mohammed Kudus",
-            "Sandro Tonali",
-            "James Maddison",
-            "Mykhailo Mudryk",
-            "Dominic Solanke",
-            "Omar Marmoush"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 31,
-        "X": 29,
-        "2": 40
-      },
-      "mercati_completi": {
-        "1X": 62,
-        "X2": 69,
-        "12": 71,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 69,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 34,
-        "1+O2.5": 25,
-        "2+O1.5": 44,
-        "2+O2.5": 33,
-        "1X+O1.5": 45,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 43,
-        "GG+O2.5": 42,
-        "1+GG": 19,
-        "2+GG": 24,
-        "2+U3.5": 38
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Brian Brobbey",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Malick Fofana",
-          "ruolo": "Attaccante",
-          "prob": 27
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dominic Solanke",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Maddison",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Granit Xhaka",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Trai Hume",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti contro esterni rapidi",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sandro Tonali",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a metà campo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tosin Adarabioyo",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti fisici con gli attaccanti di casa",
-          "prob": 35
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Tottenham favorito con buon potenziale offensivo in trasferta"
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#E00000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#132257",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 560657,
       "comp": "PL",
       "compNome": "Premier League",
@@ -1905,162 +1746,162 @@
       }
     },
     {
-      "id": 560661,
+      "id": 560660,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-11-29T14:05:00Z",
       "stato": "FINISHED",
-      "casa": "Crystal Palace FC",
-      "trasf": "Hull City AFC",
+      "casa": "Sunderland AFC",
+      "trasf": "Tottenham Hotspur FC",
       "score": [
-        2,
-        3
+        0,
+        2
       ],
-      "analisi": "Il Crystal Palace affronta l'Hull City in una sfida di Premier League caratterizzata da un divario tecnico a favore dei padroni di casa. La squadra di casa sfrutta il fattore campo con un impianto tattico solido basato su transizioni veloci. L'Hull City si difende con un blocco basso ma mostra vulnerabilità sulle fasce contro esterni offensivi rapidi. I duelli a centrocampo saranno decisivi per il controllo del ritmo e delle ripartenze.",
+      "analisi": "Il Sunderland affronta il Tottenham in un match ad alta intensità tattica. I padroni di casa fanno affidamento sulla solidità difensiva e sul dinamismo del centrocampo, mentre gli ospiti puntano sulla qualità tecnica dei trequartisti e sulla velocità degli esterni offensivi. Ci si attende una gara equilibrata, decisa dai dettagli nei duelli sulle fasce.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Dean Henderson",
-            "Takehiro Tomiyasu",
-            "Axel Disasi",
-            "Chris Richards",
-            "Ben Chilwell",
-            "Adam Wharton",
-            "Quinten Timber",
-            "Daichi Kamada",
-            "Ismaïla Sarr",
-            "Jean-Philippe Mateta",
-            "Dwight McNeil"
+            "Simon Moore",
+            "Trai Hume",
+            "Daniel Ballard",
+            "Omar Alderete",
+            "Reinildo",
+            "Granit Xhaka",
+            "Enzo Le Fée",
+            "Chris Rigg",
+            "Malick Fofana",
+            "Brian Brobbey",
+            "Romaine Mundle"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Jack Butland",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Sorba Thomas",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Ryan John Giles",
-            "Oliver McBurnie",
-            "Kieran Dowell"
+            "Martin Dúbravka",
+            "Pedro Porro",
+            "Tosin Adarabioyo",
+            "Mickey van de Ven",
+            "Andrew Robertson",
+            "Mohammed Kudus",
+            "Sandro Tonali",
+            "James Maddison",
+            "Mykhailo Mudryk",
+            "Dominic Solanke",
+            "Omar Marmoush"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
+        "1": 31,
+        "X": 29,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
+        "1X": 62,
+        "X2": 69,
+        "12": 71,
+        "GG": 54,
+        "NG": 46,
         "U1.5": 33,
         "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U2.5": 52,
+        "O2.5": 48,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 68,
-        "MG2-3": 52,
-        "MG2-4": 65,
+        "MG1-2": 42,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 74,
         "MG3-5": 38,
-        "1+O1.5": 51,
-        "1+O2.5": 35,
-        "2+O1.5": 15,
-        "2+O2.5": 10,
-        "1X+O1.5": 60,
-        "X2+O1.5": 32,
-        "1X+GG": 48,
-        "X2+GG": 25,
-        "GG+O2.5": 40,
-        "1+GG": 28,
-        "2+GG": 12,
-        "2+U3.5": 16
+        "1+O1.5": 34,
+        "1+O2.5": 25,
+        "2+O1.5": 44,
+        "2+O2.5": 33,
+        "1X+O1.5": 45,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 43,
+        "GG+O2.5": 42,
+        "1+GG": 19,
+        "2+GG": 24,
+        "2+U3.5": 38
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Jean-Philippe Mateta",
+          "giocatore": "Brian Brobbey",
           "ruolo": "Attaccante",
-          "prob": 42
+          "prob": 32
         },
         {
           "squadra": "casa",
-          "giocatore": "Ismaïla Sarr",
+          "giocatore": "Malick Fofana",
           "ruolo": "Attaccante",
-          "prob": 30
+          "prob": 27
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Oliver McBurnie",
+          "giocatore": "Dominic Solanke",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Sorba Thomas",
+          "giocatore": "James Maddison",
           "ruolo": "Centrocampista",
-          "prob": 18
+          "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jefferson Lerma",
+          "giocatore": "Granit Xhaka",
           "ruolo": "Centrocampista",
           "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 45
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Chris Richards",
+          "giocatore": "Trai Hume",
           "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con l'attaccante centrale",
+          "motivo": "Duelli costanti contro esterni rapidi",
           "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Costretto a falli tattici per contenere la velocità",
-          "prob": 52
+          "giocatore": "Sandro Tonali",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a metà campo",
+          "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Eccessivo volume di interventi in mediana",
-          "prob": 44
+          "giocatore": "Tosin Adarabioyo",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti fisici con gli attaccanti di casa",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 51,
-        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Tottenham favorito con buon potenziale offensivo in trasferta"
       },
       "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#1B458F",
-          "#C41230"
+          "#E00000",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FFA500",
-          "#000000"
+          "#132257",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     },
     {
@@ -2218,6 +2059,165 @@
         "colori": [
           "#24385B",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 560661,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-11-29T14:05:00Z",
+      "stato": "FINISHED",
+      "casa": "Crystal Palace FC",
+      "trasf": "Hull City AFC",
+      "score": [
+        2,
+        3
+      ],
+      "analisi": "Il Crystal Palace affronta l'Hull City in una sfida di Premier League caratterizzata da un divario tecnico a favore dei padroni di casa. La squadra di casa sfrutta il fattore campo con un impianto tattico solido basato su transizioni veloci. L'Hull City si difende con un blocco basso ma mostra vulnerabilità sulle fasce contro esterni offensivi rapidi. I duelli a centrocampo saranno decisivi per il controllo del ritmo e delle ripartenze.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Dean Henderson",
+            "Takehiro Tomiyasu",
+            "Axel Disasi",
+            "Chris Richards",
+            "Ben Chilwell",
+            "Adam Wharton",
+            "Quinten Timber",
+            "Daichi Kamada",
+            "Ismaïla Sarr",
+            "Jean-Philippe Mateta",
+            "Dwight McNeil"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jack Butland",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Sorba Thomas",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Ryan John Giles",
+            "Oliver McBurnie",
+            "Kieran Dowell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 68,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 51,
+        "1+O2.5": 35,
+        "2+O1.5": 15,
+        "2+O2.5": 10,
+        "1X+O1.5": 60,
+        "X2+O1.5": 32,
+        "1X+GG": 48,
+        "X2+GG": 25,
+        "GG+O2.5": 40,
+        "1+GG": 28,
+        "2+GG": 12,
+        "2+U3.5": 16
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jean-Philippe Mateta",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ismaïla Sarr",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sorba Thomas",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jefferson Lerma",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Chris Richards",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con l'attaccante centrale",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a falli tattici per contenere la velocità",
+          "prob": 52
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Regan Slater",
+          "ruolo": "Centrocampista",
+          "motivo": "Eccessivo volume di interventi in mediana",
+          "prob": 44
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 51,
+        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#1B458F",
+          "#C41230"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFA500",
+          "#000000"
         ],
         "pattern": "vertical"
       }
@@ -2863,7 +2863,7 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Arsenal FC",
       "trasf": "Manchester City FC",
       "score": [
@@ -3022,7 +3022,7 @@
       "comp": "BL1",
       "compNome": "Bundesliga",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "TSG 1899 Hoffenheim",
       "trasf": "FC Augsburg",
       "score": [
@@ -3181,11 +3181,11 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-29T17:00:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "AS Roma",
       "trasf": "AC Monza",
       "score": [
-        3,
+        4,
         0
       ],
       "analisi": "La Roma arriva a questa sfida con una rosa nettamente superiore e un impianto di gioco solido basato sul possesso e sulla qualità offensiva di Dybala e Malen. Il Monza cerca compattezza difensiva con un 4-4-2 prudente per arginare le offensive giallorosse. I duelli sulle fasce e la gestione del centrocampo saranno decisivi per sbloccare la gara a favore dei padroni di casa.",
@@ -3340,12 +3340,12 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-29T17:30:00Z",
-      "stato": "PAUSED",
+      "stato": "FINISHED",
       "casa": "RC Celta de Vigo",
       "trasf": "Villarreal CF",
       "score": [
         1,
-        1
+        2
       ],
       "analisi": "Il Celta Vigo affronta il Villarreal in una sfida di Liga caratterizzata da un elevato potenziale offensivo da ambo le parti. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla qualità tecnica di Iago Aspas e Borja Iglesias. Il Villarreal risponde con una rosa profonda e temibile in contropiede guidata da Gerard Moreno e Nicolas Pépé. Ci si attende una partita aperta con diverse occasioni da rete e duelli intensi a centrocampo.",
       "formazioni": {
@@ -3499,12 +3499,12 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-29T18:00:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Gil Vicente FC",
       "trasf": "GD Estoril Praia",
       "score": [
-        0,
-        0
+        4,
+        1
       ],
       "analisi": "Il Gil Vicente affronta l'Estoril Praia in una sfida di metà classifica della Primeira Liga caratterizzata da un sostanziale equilibrio tattico. I padroni di terra cercano di sfruttare il fattore campo affidandosi alla spinta offensiva sugli esterni, mentre gli ospiti rispondono con un blocco compatto e ripartenze veloci. Ci si attende una gara combattuta a centrocampo, con poche occasioni nitide ma con buone potenzialità per sbloccare il punteggio nella seconda frazione.",
       "formazioni": {
@@ -3658,10 +3658,13 @@
       "comp": "BL1",
       "compNome": "Bundesliga",
       "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Borussia Dortmund",
       "trasf": "Bayer 04 Leverkusen",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "Il Borussia Dortmund affronta il Bayer Leverkusen in un big match di Bundesliga ricco di qualità offensiva. I padroni di casa puntano sulla spinta del Signal Iduna Park e sulla velocità dei propri esterni. Il Leverkusen risponde con una struttura tattica solida e ripartenze fulminee guidate da Moussa Diaby e Victor Boniface. Ci si attende una gara aperta, con duelli intensi a centrocampo e diverse occasioni da rete.",
       "formazioni": {
         "casa": {
@@ -3814,10 +3817,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Coritiba FBC",
       "trasf": "CR Flamengo",
-      "score": null,
+      "score": [
+        2,
+        2
+      ],
       "analisi": "Il Flamengo si presenta come netto favorito in virtù di una rosa di altissimo livello tecnico e un tasso di palleggio superiore. Il Coritiba cercherà di chiudere gli spazi affidandosi a ripartenze rapide e alla densità a centrocampo. I duelli sulle fasce saranno decisivi, con gli ospiti che spingeranno molto per sbloccare la gara.",
       "formazioni": {
         "casa": {
@@ -3966,170 +3972,17 @@
       }
     },
     {
-      "id": 558822,
-      "comp": "DED",
-      "compNome": "Eredivisie",
-      "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
-      "casa": "NEC",
-      "trasf": "FC Twente '65",
-      "score": null,
-      "analisi": "Il NEC affronta l'FC Twente in una sfida di Eredivisie molto equilibrata sul piano tattico. I padroni di casa cercano di sfruttare la spinta del proprio pubblico con un organico tecnico e di esperienza, mentre gli ospiti rispondono con una solida organizzazione difensiva e verticalità. La partita si deciderà probabilmente a centrocampo, dove la qualità nella gestione del pallone farà la differenza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gonzalo Crettaz",
-            "Tobias Storm",
-            "Bram Nuytinck",
-            "Philippe Sandler",
-            "Almugera Kabar",
-            "Tjaronn Chery",
-            "Dennis Geiger",
-            "Willum Thór Willumsson",
-            "Dušan Tadić",
-            "Kaj Sierhuis",
-            "Bryan Linssen"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Lars Unnerstall",
-            "Bart van Rooij",
-            "Robin Pröpper",
-            "Max Bruns",
-            "Aske Adelgaard",
-            "Taylor Booth",
-            "Thomas van den Belt",
-            "Ramiz Zerrouki",
-            "Marko Pjaca",
-            "Wout Weghorst",
-            "Sam Lammers"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 31,
-        "2": 31
-      },
-      "mercati_completi": {
-        "1X": 69,
-        "X2": 62,
-        "12": 69,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 31,
-        "2+O1.5": 37,
-        "2+O2.5": 26,
-        "1X+O1.5": 51,
-        "X2+O1.5": 46,
-        "1X+GG": 41,
-        "X2+GG": 38,
-        "GG+O2.5": 43,
-        "1+GG": 23,
-        "2+GG": 21,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Dušan Tadić",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kaj Sierhuis",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Wout Weghorst",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Lammers",
-          "ruolo": "Attaccante",
-          "prob": 29
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Bram Nuytinck",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze di Weghorst",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Dennis Geiger",
-          "ruolo": "Centrocampista",
-          "motivo": "Uso sistematico del fallo tattico a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Robin Pröpper",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti contro gli attaccanti avversari",
-          "prob": 37
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ramiz Zerrouki",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri per argonare le giocate di Tadić",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 51,
-        "motivazione_breve": "NEC favorito in casa con gara da almeno due reti totali."
-      },
-      "affidabilita": 74,
-      "stemma_casa": {
-        "colori": [
-          "#E31B23",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#D00000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 555109,
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "EC Vitória",
       "trasf": "Santos FC",
-      "score": null,
+      "score": [
+        2,
+        3
+      ],
       "analisi": "L'EC Vitória affronta il Santos FC in una sfida cruciale di Serie A brasiliana, caratterizzata da un solido rendimento interno per i padroni di casa. Il Santos si affida alla qualità tecnica di Neymar e Coutinho per cercare punti preziosi in trasferta, ma la difesa del Vitória promette battaglia. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico del match.",
       "formazioni": {
         "casa": {
@@ -4278,14 +4131,176 @@
       }
     },
     {
+      "id": 558822,
+      "comp": "DED",
+      "compNome": "Eredivisie",
+      "data": "2026-11-29T19:00:00Z",
+      "stato": "FINISHED",
+      "casa": "NEC",
+      "trasf": "FC Twente '65",
+      "score": [
+        0,
+        1
+      ],
+      "analisi": "Il NEC affronta l'FC Twente in una sfida di Eredivisie molto equilibrata sul piano tattico. I padroni di casa cercano di sfruttare la spinta del proprio pubblico con un organico tecnico e di esperienza, mentre gli ospiti rispondono con una solida organizzazione difensiva e verticalità. La partita si deciderà probabilmente a centrocampo, dove la qualità nella gestione del pallone farà la differenza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Gonzalo Crettaz",
+            "Tobias Storm",
+            "Bram Nuytinck",
+            "Philippe Sandler",
+            "Almugera Kabar",
+            "Tjaronn Chery",
+            "Dennis Geiger",
+            "Willum Thór Willumsson",
+            "Dušan Tadić",
+            "Kaj Sierhuis",
+            "Bryan Linssen"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Lars Unnerstall",
+            "Bart van Rooij",
+            "Robin Pröpper",
+            "Max Bruns",
+            "Aske Adelgaard",
+            "Taylor Booth",
+            "Thomas van den Belt",
+            "Ramiz Zerrouki",
+            "Marko Pjaca",
+            "Wout Weghorst",
+            "Sam Lammers"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 31,
+        "2": 31
+      },
+      "mercati_completi": {
+        "1X": 69,
+        "X2": 62,
+        "12": 69,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 31,
+        "2+O1.5": 37,
+        "2+O2.5": 26,
+        "1X+O1.5": 51,
+        "X2+O1.5": 46,
+        "1X+GG": 41,
+        "X2+GG": 38,
+        "GG+O2.5": 43,
+        "1+GG": 23,
+        "2+GG": 21,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Dušan Tadić",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kaj Sierhuis",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Wout Weghorst",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Lammers",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bram Nuytinck",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze di Weghorst",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Dennis Geiger",
+          "ruolo": "Centrocampista",
+          "motivo": "Uso sistematico del fallo tattico a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Robin Pröpper",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti contro gli attaccanti avversari",
+          "prob": 37
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ramiz Zerrouki",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri per argonare le giocate di Tadić",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 51,
+        "motivazione_breve": "NEC favorito in casa con gara da almeno due reti totali."
+      },
+      "affidabilita": 74,
+      "stemma_casa": {
+        "colori": [
+          "#E31B23",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D00000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 559615,
       "comp": "FL1",
       "compNome": "Ligue 1",
       "data": "2026-11-29T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Olympique Lyonnais",
       "trasf": "AS Monaco FC",
-      "score": null,
+      "score": [
+        1,
+        3
+      ],
       "analisi": "I padroni di casa puntano sulla spinta del proprio pubblico e sulla vena realizzativa dei propri attaccanti.  Il Monaco risponde con una difesa solida guidata da Thilo Kehrer e ripartenze fulminee sulle fasce.  Ci si attende una partita aperta con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -4438,10 +4453,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-29T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Como 1907",
       "trasf": "Juventus FC",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Como 1907 affronta la Juventus in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità tecnica a centrocampo e sulla velocità degli esterni, mentre i bianconeri affidano la fase offensiva alla fisicità e al dinamismo dei propri attaccanti. Ci si attende una gara intensa, aperta e decisa dai dettagli nei duelli sulle corsie laterali.",
       "formazioni": {
         "casa": {
@@ -4594,10 +4612,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-29T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Real Sociedad de Fútbol",
       "trasf": "Sevilla FC",
-      "score": null,
+      "score": [
+        2,
+        4
+      ],
       "analisi": "La Real Sociedad sfrutta il fattore campo con un impianto di gioco solido basato sul possesso palla e sulla qualità di Kubo e Oyarzabal. Il Siviglia si affida a una difesa compatta e a ripartenze rapide guidate da Ejuke e Isaac. Ci si attende una gara tattica a centrocampo, con i padroni di casa favoriti nel controllo del ritmo ma vulnerabili alle transizioni avversarie.",
       "formazioni": {
         "casa": {
@@ -4750,10 +4771,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-29T20:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "FC Porto",
       "trasf": "Sporting Clube de Portugal",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il FC Porto affronta lo Sporting in un classico del calcio portoghese ad alto tasso tecnico. I Dragoes sfruttano il fattore Do Dragao, mentre i Leões puntano sulla solidità del loro 4-4-2 e sulla velocità in ripartenza. Ci si aspetta una gara tattica ma intensa, decisa dai dettagli a centrocampo e dalle giocate dei singoli in attacco.",
       "formazioni": {
         "casa": {
@@ -4906,10 +4930,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Mirassol FC",
       "trasf": "CA Paranaense",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Mirassol FC affronta il CA Paranaense in una sfida della Serie A brasiliana caratterizzata da grande equilibrio tattico. I padroni di casa puntano sul fattore campo e su una manovra offensiva rapida, mentre gli ospiti rispondono con una difesa solida e ripartenze veloci. Ci si attende una partita intensa a centrocampo con poche vere occasioni nitide.",
       "formazioni": {
         "casa": {
@@ -5062,10 +5089,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "SC Corinthians Paulista",
       "trasf": "Grêmio FBPA",
-      "score": null,
+      "score": [
+        3,
+        1
+      ],
       "analisi": "Il Corinthians affronta il Grêmio in una classica del campionato brasiliano ricca di storia e tensione agonistica. I padroni di casa fanno affidamento sulla spinta del proprio pubblico e sulla qualità di giocatori chiave come Rodrigo Garro e Jesse Lingard per sbloccare la difesa avversaria. Il Grêmio risponde con un solido assetto tattico e la qualità a centrocampo di Mathías Villasanti e Arthur, puntando sulle ripartenze. Ci si attende una gara equilibrata ma con diverse occasioni da rete per entrambe le compagini.",
       "formazioni": {
         "casa": {
@@ -5218,10 +5248,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "SC Internacional",
       "trasf": "RB Bragantino",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "L'SC Internacional sfrutta il fattore campo grazie a una rosa solida guidata da elementi esperti come Alan Patrick e Antonio Sanabria. Il RB Bragantino risponde con un 4-4-2 compatto ma mostra qualche vulnerabilità in trasferta contro avversari di alto profilo. Ci si attende una gara intensa a centrocampo, con i padroni di casa favoriti nel controllo del ritmo di gioco.",
       "formazioni": {
         "casa": {
@@ -5374,10 +5407,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T22:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "CA Mineiro",
       "trasf": "CR Vasco da Gama",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il CA Mineiro vanta un solido rendimento casalingo grazie alla spinta del proprio pubblico e alla qualità offensiva garantita da Gustavo Scarpa e Mateo Cassierra. Il CR Vasco da Gama, guidato in mediana da Tchê Tchê e Thiago Mendes, adotta un blocco basso compatto ma mostra fragilità difensiva in trasferta. Ci si attende una gara dominata territorialmente dai padroni di casa, con gli ospiti pronti a pungere in contropiede sfruttando le corsie laterali.",
       "formazioni": {
         "casa": {
@@ -6622,10 +6658,13 @@
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Arezzo",
       "trasf": "Pisa",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "L'Arezzo affronta il Pisa in una sfida di Serie B molto equilibrata, con i padroni di casa decisi a sfruttare il fattore campo. Il Pisa risponde con una solida organizzazione difensiva e ripartenze veloci, cercando di arginare la spinta offensiva aretina. I duelli a centrocampo saranno decisivi per sbloccare l'equilibrio tattico del match.",
       "formazioni": {
         "casa": {
@@ -6778,7 +6817,7 @@
       "comp": "SCA",
       "compNome": "Serie C - Gir. A",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "AlbinoLeffe",
       "trasf": "Treviso",
       "score": [
@@ -7582,111 +7621,6 @@
       }
     },
     {
-      "id": 800083717,
-      "comp": "BL2",
-      "compNome": "2. Bundesliga",
-      "data": "2026-11-29T12:30:00Z",
-      "stato": "FINISHED",
-      "casa": "Eintracht Braunschweig",
-      "trasf": "VfL Wolfsburg",
-      "score": [
-        1,
-        1
-      ],
-      "analisi": "Il derby della Bassa Sassonia vede un Wolfsburg tecnicamente superiore ma reduce da un periodo altalenante in trasferta. Il Braunschweig punta sull'intensità agonistica e sul calore del proprio stadio per colmare il gap qualitativo con i rivali. Ci si aspetta una gara combattuta con ritmi alti, dove le individualità degli ospiti potrebbero fare la differenza nella ripresa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 30,
-        "X": 28,
-        "2": 42
-      },
-      "mercati_completi": {
-        "1X": 58,
-        "X2": 70,
-        "12": 72,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 48,
-        "O2.5": 52,
-        "U3.5": 72,
-        "O3.5": 28,
-        "MG1-2": 38,
-        "MG1-3": 58,
-        "MG2-3": 38,
-        "MG2-4": 48,
-        "MG3-5": 35,
-        "1+O1.5": 22,
-        "1+O2.5": 18,
-        "2+O1.5": 32,
-        "2+O2.5": 25,
-        "1X+O1.5": 42,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 45,
-        "GG+O2.5": 38,
-        "1+GG": 20,
-        "2+GG": 28,
-        "2+U3.5": 32
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "La superiorità tecnica del Wolfsburg e il trend di gol favoriscono la doppia chance."
-      },
-      "affidabilita": 65,
-      "stemma_casa": {
-        "colori": [
-          "#FFE000",
-          "#00529F"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#65B32E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 800083719,
       "comp": "BL2",
       "compNome": "2. Bundesliga",
@@ -7792,61 +7726,166 @@
       }
     },
     {
-      "id": 800084889,
-      "comp": "BL3",
-      "compNome": "3. Liga",
-      "data": "2026-11-29T15:30:00Z",
+      "id": 800083717,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-11-29T12:30:00Z",
       "stato": "FINISHED",
-      "casa": "SV Wehen Wiesbaden",
-      "trasf": "SV Meppen",
+      "casa": "Eintracht Braunschweig",
+      "trasf": "VfL Wolfsburg",
       "score": [
         1,
         1
       ],
-      "analisi": "Il Wehen Wiesbaden affronta il Meppen in una sfida cruciale di 3. Liga caratterizzata da un divario di rendimento casalingo ed esterno. I padroni di casa cercano di sfruttare il fattore campo per consolidare la propria posizione, mentre gli ospiti puntano a una prestazione difensiva solida per strappare punti preziosi. I duelli tattici a centrocampo saranno decisivi per sbloccare l'incontro.",
+      "analisi": "Il derby della Bassa Sassonia vede un Wolfsburg tecnicamente superiore ma reduce da un periodo altalenante in trasferta. Il Braunschweig punta sull'intensità agonistica e sul calore del proprio stadio per colmare il gap qualitativo con i rivali. Ci si aspetta una gara combattuta con ritmi alti, dove le individualità degli ospiti potrebbero fare la differenza nella ripresa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Stritzel",
-            "Mockenhaupt",
-            "Fechner",
-            "Brumme",
-            "Carstens",
-            "Gözütok",
-            "Heußer",
-            "Kijewski",
-            "Kohr",
-            "Bätzner",
-            "Iredale"
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 38,
+        "MG1-3": 58,
+        "MG2-3": 38,
+        "MG2-4": 48,
+        "MG3-5": 35,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 25,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 45,
+        "GG+O2.5": 38,
+        "1+GG": 20,
+        "2+GG": 28,
+        "2+U3.5": 32
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "La superiorità tecnica del Wolfsburg e il trend di gol favoriscono la doppia chance."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#FFE000",
+          "#00529F"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#65B32E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084892,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-11-29T18:30:00Z",
+      "stato": "FINISHED",
+      "casa": "FC Ingolstadt 04",
+      "trasf": "Jahn Regensburg",
+      "score": [
+        1,
+        1
+      ],
+      "analisi": "Il derby bavarese in 3. Liga mette di fronte due formazioni con ambizioni di classifica importanti. L'Ingolstadt punta sulla spinta del proprio pubblico e su una manovra offensiva spesso prolifica, mentre il Jahn Regensburg predilige un blocco basso compatto e ripartenze veloci. Ci si attende una gara tattica ma con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Domaschke",
-            "Pleşcărescu",
-            "Krämer",
-            "Vržogić",
-            "Borkowski",
-            "Abifade",
-            "Wensing",
-            "Blomeyer",
-            "Janßen",
-            "Pourié",
-            "Feigenspan"
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
           ]
         }
       },
       "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
+        "1": 45,
+        "X": 30,
+        "2": 25
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
+        "1X": 75,
+        "X2": 55,
+        "12": 70,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
@@ -7855,30 +7894,30 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 62,
+        "MG1-2": 45,
+        "MG1-3": 72,
         "MG2-3": 51,
         "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 30,
-        "2+O1.5": 18,
-        "2+O2.5": 11,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 31,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 24,
+        "2+O1.5": 21,
+        "2+O2.5": 14,
+        "1X+O1.5": 52,
+        "X2+O1.5": 42,
+        "1X+GG": 42,
+        "X2+GG": 36,
         "GG+O2.5": 40,
         "1+GG": 25,
-        "2+GG": 14,
-        "2+U3.5": 19
+        "2+GG": 21,
+        "2+U3.5": 23
       },
       "possibili_marcatori": [],
       "possibili_ammoniti": [],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Il Wehen Wiesbaden in casa ha buone doti offensive per vincere con almeno due gol totali."
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Ingolstadt favorito in casa con match da almeno due reti totali."
       },
       "affidabilita": 72,
       "stemma_casa": {
@@ -7890,7 +7929,7 @@
       },
       "stemma_trasf": {
         "colori": [
-          "#005A9C",
+          "#E2001A",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -8002,58 +8041,61 @@
       }
     },
     {
-      "id": 800084892,
+      "id": 800084889,
       "comp": "BL3",
       "compNome": "3. Liga",
-      "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
-      "casa": "FC Ingolstadt 04",
-      "trasf": "Jahn Regensburg",
-      "score": null,
-      "analisi": "Il derby bavarese in 3. Liga mette di fronte due formazioni con ambizioni di classifica importanti. L'Ingolstadt punta sulla spinta del proprio pubblico e su una manovra offensiva spesso prolifica, mentre il Jahn Regensburg predilige un blocco basso compatto e ripartenze veloci. Ci si attende una gara tattica ma con diverse occasioni da rete su entrambi i fronti.",
+      "data": "2026-11-29T15:30:00Z",
+      "stato": "FINISHED",
+      "casa": "SV Wehen Wiesbaden",
+      "trasf": "SV Meppen",
+      "score": [
+        1,
+        1
+      ],
+      "analisi": "Il Wehen Wiesbaden affronta il Meppen in una sfida cruciale di 3. Liga caratterizzata da un divario di rendimento casalingo ed esterno. I padroni di casa cercano di sfruttare il fattore campo per consolidare la propria posizione, mentre gli ospiti puntano a una prestazione difensiva solida per strappare punti preziosi. I duelli tattici a centrocampo saranno decisivi per sbloccare l'incontro.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Portiere Casa",
-            "Terzino Destro Casa",
-            "Difensore Centrale Casa 1",
-            "Difensore Centrale Casa 2",
-            "Terzino Sinistro Casa",
-            "Centrocampista Casa 1",
-            "Centrocampista Casa 2",
-            "Centrocampista Casa 3",
-            "Attaccante Esterno Casa 1",
-            "Attaccante Centrale Casa",
-            "Attaccante Esterno Casa 2"
+            "Stritzel",
+            "Mockenhaupt",
+            "Fechner",
+            "Brumme",
+            "Carstens",
+            "Gözütok",
+            "Heußer",
+            "Kijewski",
+            "Kohr",
+            "Bätzner",
+            "Iredale"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Portiere Trasferta",
-            "Terzino Destro Trasferta",
-            "Difensore Centrale Trasferta 1",
-            "Difensore Centrale Trasferta 2",
-            "Terzino Sinistro Trasferta",
-            "Esterno Destro Trasferta",
-            "Centrocampista Trasferta 1",
-            "Centrocampista Trasferta 2",
-            "Esterno Sinistro Trasferta",
-            "Attaccante Trasferta 1",
-            "Attaccante Trasferta 2"
+            "Domaschke",
+            "Pleşcărescu",
+            "Krämer",
+            "Vržogić",
+            "Borkowski",
+            "Abifade",
+            "Wensing",
+            "Blomeyer",
+            "Janßen",
+            "Pourié",
+            "Feigenspan"
           ]
         }
       },
       "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
@@ -8062,30 +8104,30 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
+        "MG1-2": 42,
+        "MG1-3": 62,
         "MG2-3": 51,
         "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 38,
-        "1+O2.5": 24,
-        "2+O1.5": 21,
-        "2+O2.5": 14,
-        "1X+O1.5": 52,
-        "X2+O1.5": 42,
-        "1X+GG": 42,
-        "X2+GG": 36,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 30,
+        "2+O1.5": 18,
+        "2+O2.5": 11,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 31,
         "GG+O2.5": 40,
         "1+GG": 25,
-        "2+GG": 21,
-        "2+U3.5": 23
+        "2+GG": 14,
+        "2+U3.5": 19
       },
       "possibili_marcatori": [],
       "possibili_ammoniti": [],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Ingolstadt favorito in casa con match da almeno due reti totali."
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Il Wehen Wiesbaden in casa ha buone doti offensive per vincere con almeno due gol totali."
       },
       "affidabilita": 72,
       "stemma_casa": {
@@ -8097,7 +8139,7 @@
       },
       "stemma_trasf": {
         "colori": [
-          "#E2001A",
+          "#005A9C",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -10506,165 +10548,6 @@
       }
     },
     {
-      "id": 560660,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-11-29T14:05:00Z",
-      "stato": "FINISHED",
-      "casa": "Sunderland AFC",
-      "trasf": "Tottenham Hotspur FC",
-      "score": [
-        0,
-        2
-      ],
-      "analisi": "Il Sunderland affronta il Tottenham in un match ad alta intensità tattica. I padroni di casa fanno affidamento sulla solidità difensiva e sul dinamismo del centrocampo, mentre gli ospiti puntano sulla qualità tecnica dei trequartisti e sulla velocità degli esterni offensivi. Ci si attende una gara equilibrata, decisa dai dettagli nei duelli sulle fasce.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Simon Moore",
-            "Trai Hume",
-            "Daniel Ballard",
-            "Omar Alderete",
-            "Reinildo",
-            "Granit Xhaka",
-            "Enzo Le Fée",
-            "Chris Rigg",
-            "Malick Fofana",
-            "Brian Brobbey",
-            "Romaine Mundle"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Martin Dúbravka",
-            "Pedro Porro",
-            "Tosin Adarabioyo",
-            "Mickey van de Ven",
-            "Andrew Robertson",
-            "Mohammed Kudus",
-            "Sandro Tonali",
-            "James Maddison",
-            "Mykhailo Mudryk",
-            "Dominic Solanke",
-            "Omar Marmoush"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 31,
-        "X": 29,
-        "2": 40
-      },
-      "mercati_completi": {
-        "1X": 62,
-        "X2": 69,
-        "12": 71,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 69,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 34,
-        "1+O2.5": 25,
-        "2+O1.5": 44,
-        "2+O2.5": 33,
-        "1X+O1.5": 45,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 43,
-        "GG+O2.5": 42,
-        "1+GG": 19,
-        "2+GG": 24,
-        "2+U3.5": 38
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Brian Brobbey",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Malick Fofana",
-          "ruolo": "Attaccante",
-          "prob": 27
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dominic Solanke",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Maddison",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Granit Xhaka",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Trai Hume",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti contro esterni rapidi",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sandro Tonali",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a metà campo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tosin Adarabioyo",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti fisici con gli attaccanti di casa",
-          "prob": 35
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Tottenham favorito con buon potenziale offensivo in trasferta"
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#E00000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#132257",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 560657,
       "comp": "PL",
       "compNome": "Premier League",
@@ -10824,162 +10707,162 @@
       }
     },
     {
-      "id": 560661,
+      "id": 560660,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-11-29T14:05:00Z",
       "stato": "FINISHED",
-      "casa": "Crystal Palace FC",
-      "trasf": "Hull City AFC",
+      "casa": "Sunderland AFC",
+      "trasf": "Tottenham Hotspur FC",
       "score": [
-        2,
-        3
+        0,
+        2
       ],
-      "analisi": "Il Crystal Palace affronta l'Hull City in una sfida di Premier League caratterizzata da un divario tecnico a favore dei padroni di casa. La squadra di casa sfrutta il fattore campo con un impianto tattico solido basato su transizioni veloci. L'Hull City si difende con un blocco basso ma mostra vulnerabilità sulle fasce contro esterni offensivi rapidi. I duelli a centrocampo saranno decisivi per il controllo del ritmo e delle ripartenze.",
+      "analisi": "Il Sunderland affronta il Tottenham in un match ad alta intensità tattica. I padroni di casa fanno affidamento sulla solidità difensiva e sul dinamismo del centrocampo, mentre gli ospiti puntano sulla qualità tecnica dei trequartisti e sulla velocità degli esterni offensivi. Ci si attende una gara equilibrata, decisa dai dettagli nei duelli sulle fasce.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Dean Henderson",
-            "Takehiro Tomiyasu",
-            "Axel Disasi",
-            "Chris Richards",
-            "Ben Chilwell",
-            "Adam Wharton",
-            "Quinten Timber",
-            "Daichi Kamada",
-            "Ismaïla Sarr",
-            "Jean-Philippe Mateta",
-            "Dwight McNeil"
+            "Simon Moore",
+            "Trai Hume",
+            "Daniel Ballard",
+            "Omar Alderete",
+            "Reinildo",
+            "Granit Xhaka",
+            "Enzo Le Fée",
+            "Chris Rigg",
+            "Malick Fofana",
+            "Brian Brobbey",
+            "Romaine Mundle"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Jack Butland",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Sorba Thomas",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Ryan John Giles",
-            "Oliver McBurnie",
-            "Kieran Dowell"
+            "Martin Dúbravka",
+            "Pedro Porro",
+            "Tosin Adarabioyo",
+            "Mickey van de Ven",
+            "Andrew Robertson",
+            "Mohammed Kudus",
+            "Sandro Tonali",
+            "James Maddison",
+            "Mykhailo Mudryk",
+            "Dominic Solanke",
+            "Omar Marmoush"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
+        "1": 31,
+        "X": 29,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
+        "1X": 62,
+        "X2": 69,
+        "12": 71,
+        "GG": 54,
+        "NG": 46,
         "U1.5": 33,
         "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U2.5": 52,
+        "O2.5": 48,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 68,
-        "MG2-3": 52,
-        "MG2-4": 65,
+        "MG1-2": 42,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 74,
         "MG3-5": 38,
-        "1+O1.5": 51,
-        "1+O2.5": 35,
-        "2+O1.5": 15,
-        "2+O2.5": 10,
-        "1X+O1.5": 60,
-        "X2+O1.5": 32,
-        "1X+GG": 48,
-        "X2+GG": 25,
-        "GG+O2.5": 40,
-        "1+GG": 28,
-        "2+GG": 12,
-        "2+U3.5": 16
+        "1+O1.5": 34,
+        "1+O2.5": 25,
+        "2+O1.5": 44,
+        "2+O2.5": 33,
+        "1X+O1.5": 45,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 43,
+        "GG+O2.5": 42,
+        "1+GG": 19,
+        "2+GG": 24,
+        "2+U3.5": 38
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Jean-Philippe Mateta",
+          "giocatore": "Brian Brobbey",
           "ruolo": "Attaccante",
-          "prob": 42
+          "prob": 32
         },
         {
           "squadra": "casa",
-          "giocatore": "Ismaïla Sarr",
+          "giocatore": "Malick Fofana",
           "ruolo": "Attaccante",
-          "prob": 30
+          "prob": 27
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Oliver McBurnie",
+          "giocatore": "Dominic Solanke",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Sorba Thomas",
+          "giocatore": "James Maddison",
           "ruolo": "Centrocampista",
-          "prob": 18
+          "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jefferson Lerma",
+          "giocatore": "Granit Xhaka",
           "ruolo": "Centrocampista",
           "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 45
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Chris Richards",
+          "giocatore": "Trai Hume",
           "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con l'attaccante centrale",
+          "motivo": "Duelli costanti contro esterni rapidi",
           "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Costretto a falli tattici per contenere la velocità",
-          "prob": 52
+          "giocatore": "Sandro Tonali",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a metà campo",
+          "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Eccessivo volume di interventi in mediana",
-          "prob": 44
+          "giocatore": "Tosin Adarabioyo",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti fisici con gli attaccanti di casa",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 51,
-        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Tottenham favorito con buon potenziale offensivo in trasferta"
       },
       "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#1B458F",
-          "#C41230"
+          "#E00000",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FFA500",
-          "#000000"
+          "#132257",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     },
     {
@@ -11137,6 +11020,165 @@
         "colori": [
           "#24385B",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 560661,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-11-29T14:05:00Z",
+      "stato": "FINISHED",
+      "casa": "Crystal Palace FC",
+      "trasf": "Hull City AFC",
+      "score": [
+        2,
+        3
+      ],
+      "analisi": "Il Crystal Palace affronta l'Hull City in una sfida di Premier League caratterizzata da un divario tecnico a favore dei padroni di casa. La squadra di casa sfrutta il fattore campo con un impianto tattico solido basato su transizioni veloci. L'Hull City si difende con un blocco basso ma mostra vulnerabilità sulle fasce contro esterni offensivi rapidi. I duelli a centrocampo saranno decisivi per il controllo del ritmo e delle ripartenze.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Dean Henderson",
+            "Takehiro Tomiyasu",
+            "Axel Disasi",
+            "Chris Richards",
+            "Ben Chilwell",
+            "Adam Wharton",
+            "Quinten Timber",
+            "Daichi Kamada",
+            "Ismaïla Sarr",
+            "Jean-Philippe Mateta",
+            "Dwight McNeil"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jack Butland",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Sorba Thomas",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Ryan John Giles",
+            "Oliver McBurnie",
+            "Kieran Dowell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 68,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 51,
+        "1+O2.5": 35,
+        "2+O1.5": 15,
+        "2+O2.5": 10,
+        "1X+O1.5": 60,
+        "X2+O1.5": 32,
+        "1X+GG": 48,
+        "X2+GG": 25,
+        "GG+O2.5": 40,
+        "1+GG": 28,
+        "2+GG": 12,
+        "2+U3.5": 16
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jean-Philippe Mateta",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ismaïla Sarr",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sorba Thomas",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jefferson Lerma",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Chris Richards",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con l'attaccante centrale",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a falli tattici per contenere la velocità",
+          "prob": 52
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Regan Slater",
+          "ruolo": "Centrocampista",
+          "motivo": "Eccessivo volume di interventi in mediana",
+          "prob": 44
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 51,
+        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#1B458F",
+          "#C41230"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFA500",
+          "#000000"
         ],
         "pattern": "vertical"
       }
@@ -11782,7 +11824,7 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Arsenal FC",
       "trasf": "Manchester City FC",
       "score": [
@@ -11941,7 +11983,7 @@
       "comp": "BL1",
       "compNome": "Bundesliga",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "TSG 1899 Hoffenheim",
       "trasf": "FC Augsburg",
       "score": [
@@ -12100,11 +12142,11 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-29T17:00:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "AS Roma",
       "trasf": "AC Monza",
       "score": [
-        3,
+        4,
         0
       ],
       "analisi": "La Roma arriva a questa sfida con una rosa nettamente superiore e un impianto di gioco solido basato sul possesso e sulla qualità offensiva di Dybala e Malen. Il Monza cerca compattezza difensiva con un 4-4-2 prudente per arginare le offensive giallorosse. I duelli sulle fasce e la gestione del centrocampo saranno decisivi per sbloccare la gara a favore dei padroni di casa.",
@@ -12259,12 +12301,12 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-29T17:30:00Z",
-      "stato": "PAUSED",
+      "stato": "FINISHED",
       "casa": "RC Celta de Vigo",
       "trasf": "Villarreal CF",
       "score": [
         1,
-        1
+        2
       ],
       "analisi": "Il Celta Vigo affronta il Villarreal in una sfida di Liga caratterizzata da un elevato potenziale offensivo da ambo le parti. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla qualità tecnica di Iago Aspas e Borja Iglesias. Il Villarreal risponde con una rosa profonda e temibile in contropiede guidata da Gerard Moreno e Nicolas Pépé. Ci si attende una partita aperta con diverse occasioni da rete e duelli intensi a centrocampo.",
       "formazioni": {
@@ -12418,12 +12460,12 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-29T18:00:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Gil Vicente FC",
       "trasf": "GD Estoril Praia",
       "score": [
-        0,
-        0
+        4,
+        1
       ],
       "analisi": "Il Gil Vicente affronta l'Estoril Praia in una sfida di metà classifica della Primeira Liga caratterizzata da un sostanziale equilibrio tattico. I padroni di terra cercano di sfruttare il fattore campo affidandosi alla spinta offensiva sugli esterni, mentre gli ospiti rispondono con un blocco compatto e ripartenze veloci. Ci si attende una gara combattuta a centrocampo, con poche occasioni nitide ma con buone potenzialità per sbloccare il punteggio nella seconda frazione.",
       "formazioni": {
@@ -12577,10 +12619,13 @@
       "comp": "BL1",
       "compNome": "Bundesliga",
       "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Borussia Dortmund",
       "trasf": "Bayer 04 Leverkusen",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "Il Borussia Dortmund affronta il Bayer Leverkusen in un big match di Bundesliga ricco di qualità offensiva. I padroni di casa puntano sulla spinta del Signal Iduna Park e sulla velocità dei propri esterni. Il Leverkusen risponde con una struttura tattica solida e ripartenze fulminee guidate da Moussa Diaby e Victor Boniface. Ci si attende una gara aperta, con duelli intensi a centrocampo e diverse occasioni da rete.",
       "formazioni": {
         "casa": {
@@ -12733,10 +12778,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Coritiba FBC",
       "trasf": "CR Flamengo",
-      "score": null,
+      "score": [
+        2,
+        2
+      ],
       "analisi": "Il Flamengo si presenta come netto favorito in virtù di una rosa di altissimo livello tecnico e un tasso di palleggio superiore. Il Coritiba cercherà di chiudere gli spazi affidandosi a ripartenze rapide e alla densità a centrocampo. I duelli sulle fasce saranno decisivi, con gli ospiti che spingeranno molto per sbloccare la gara.",
       "formazioni": {
         "casa": {
@@ -12885,170 +12933,17 @@
       }
     },
     {
-      "id": 558822,
-      "comp": "DED",
-      "compNome": "Eredivisie",
-      "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
-      "casa": "NEC",
-      "trasf": "FC Twente '65",
-      "score": null,
-      "analisi": "Il NEC affronta l'FC Twente in una sfida di Eredivisie molto equilibrata sul piano tattico. I padroni di casa cercano di sfruttare la spinta del proprio pubblico con un organico tecnico e di esperienza, mentre gli ospiti rispondono con una solida organizzazione difensiva e verticalità. La partita si deciderà probabilmente a centrocampo, dove la qualità nella gestione del pallone farà la differenza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gonzalo Crettaz",
-            "Tobias Storm",
-            "Bram Nuytinck",
-            "Philippe Sandler",
-            "Almugera Kabar",
-            "Tjaronn Chery",
-            "Dennis Geiger",
-            "Willum Thór Willumsson",
-            "Dušan Tadić",
-            "Kaj Sierhuis",
-            "Bryan Linssen"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Lars Unnerstall",
-            "Bart van Rooij",
-            "Robin Pröpper",
-            "Max Bruns",
-            "Aske Adelgaard",
-            "Taylor Booth",
-            "Thomas van den Belt",
-            "Ramiz Zerrouki",
-            "Marko Pjaca",
-            "Wout Weghorst",
-            "Sam Lammers"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 31,
-        "2": 31
-      },
-      "mercati_completi": {
-        "1X": 69,
-        "X2": 62,
-        "12": 69,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 31,
-        "2+O1.5": 37,
-        "2+O2.5": 26,
-        "1X+O1.5": 51,
-        "X2+O1.5": 46,
-        "1X+GG": 41,
-        "X2+GG": 38,
-        "GG+O2.5": 43,
-        "1+GG": 23,
-        "2+GG": 21,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Dušan Tadić",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kaj Sierhuis",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Wout Weghorst",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Lammers",
-          "ruolo": "Attaccante",
-          "prob": 29
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Bram Nuytinck",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze di Weghorst",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Dennis Geiger",
-          "ruolo": "Centrocampista",
-          "motivo": "Uso sistematico del fallo tattico a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Robin Pröpper",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti contro gli attaccanti avversari",
-          "prob": 37
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ramiz Zerrouki",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri per argonare le giocate di Tadić",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 51,
-        "motivazione_breve": "NEC favorito in casa con gara da almeno due reti totali."
-      },
-      "affidabilita": 74,
-      "stemma_casa": {
-        "colori": [
-          "#E31B23",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#D00000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 555109,
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T19:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "EC Vitória",
       "trasf": "Santos FC",
-      "score": null,
+      "score": [
+        2,
+        3
+      ],
       "analisi": "L'EC Vitória affronta il Santos FC in una sfida cruciale di Serie A brasiliana, caratterizzata da un solido rendimento interno per i padroni di casa. Il Santos si affida alla qualità tecnica di Neymar e Coutinho per cercare punti preziosi in trasferta, ma la difesa del Vitória promette battaglia. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico del match.",
       "formazioni": {
         "casa": {
@@ -13197,14 +13092,176 @@
       }
     },
     {
+      "id": 558822,
+      "comp": "DED",
+      "compNome": "Eredivisie",
+      "data": "2026-11-29T19:00:00Z",
+      "stato": "FINISHED",
+      "casa": "NEC",
+      "trasf": "FC Twente '65",
+      "score": [
+        0,
+        1
+      ],
+      "analisi": "Il NEC affronta l'FC Twente in una sfida di Eredivisie molto equilibrata sul piano tattico. I padroni di casa cercano di sfruttare la spinta del proprio pubblico con un organico tecnico e di esperienza, mentre gli ospiti rispondono con una solida organizzazione difensiva e verticalità. La partita si deciderà probabilmente a centrocampo, dove la qualità nella gestione del pallone farà la differenza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Gonzalo Crettaz",
+            "Tobias Storm",
+            "Bram Nuytinck",
+            "Philippe Sandler",
+            "Almugera Kabar",
+            "Tjaronn Chery",
+            "Dennis Geiger",
+            "Willum Thór Willumsson",
+            "Dušan Tadić",
+            "Kaj Sierhuis",
+            "Bryan Linssen"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Lars Unnerstall",
+            "Bart van Rooij",
+            "Robin Pröpper",
+            "Max Bruns",
+            "Aske Adelgaard",
+            "Taylor Booth",
+            "Thomas van den Belt",
+            "Ramiz Zerrouki",
+            "Marko Pjaca",
+            "Wout Weghorst",
+            "Sam Lammers"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 31,
+        "2": 31
+      },
+      "mercati_completi": {
+        "1X": 69,
+        "X2": 62,
+        "12": 69,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 31,
+        "2+O1.5": 37,
+        "2+O2.5": 26,
+        "1X+O1.5": 51,
+        "X2+O1.5": 46,
+        "1X+GG": 41,
+        "X2+GG": 38,
+        "GG+O2.5": 43,
+        "1+GG": 23,
+        "2+GG": 21,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Dušan Tadić",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kaj Sierhuis",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Wout Weghorst",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Lammers",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bram Nuytinck",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze di Weghorst",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Dennis Geiger",
+          "ruolo": "Centrocampista",
+          "motivo": "Uso sistematico del fallo tattico a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Robin Pröpper",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti contro gli attaccanti avversari",
+          "prob": 37
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ramiz Zerrouki",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri per argonare le giocate di Tadić",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 51,
+        "motivazione_breve": "NEC favorito in casa con gara da almeno due reti totali."
+      },
+      "affidabilita": 74,
+      "stemma_casa": {
+        "colori": [
+          "#E31B23",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D00000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 559615,
       "comp": "FL1",
       "compNome": "Ligue 1",
       "data": "2026-11-29T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Olympique Lyonnais",
       "trasf": "AS Monaco FC",
-      "score": null,
+      "score": [
+        1,
+        3
+      ],
       "analisi": "I padroni di casa puntano sulla spinta del proprio pubblico e sulla vena realizzativa dei propri attaccanti.  Il Monaco risponde con una difesa solida guidata da Thilo Kehrer e ripartenze fulminee sulle fasce.  Ci si attende una partita aperta con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -13357,10 +13414,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-29T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Como 1907",
       "trasf": "Juventus FC",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Como 1907 affronta la Juventus in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità tecnica a centrocampo e sulla velocità degli esterni, mentre i bianconeri affidano la fase offensiva alla fisicità e al dinamismo dei propri attaccanti. Ci si attende una gara intensa, aperta e decisa dai dettagli nei duelli sulle corsie laterali.",
       "formazioni": {
         "casa": {
@@ -13513,10 +13573,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-29T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Real Sociedad de Fútbol",
       "trasf": "Sevilla FC",
-      "score": null,
+      "score": [
+        2,
+        4
+      ],
       "analisi": "La Real Sociedad sfrutta il fattore campo con un impianto di gioco solido basato sul possesso palla e sulla qualità di Kubo e Oyarzabal. Il Siviglia si affida a una difesa compatta e a ripartenze rapide guidate da Ejuke e Isaac. Ci si attende una gara tattica a centrocampo, con i padroni di casa favoriti nel controllo del ritmo ma vulnerabili alle transizioni avversarie.",
       "formazioni": {
         "casa": {
@@ -13669,10 +13732,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-29T20:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "FC Porto",
       "trasf": "Sporting Clube de Portugal",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il FC Porto affronta lo Sporting in un classico del calcio portoghese ad alto tasso tecnico. I Dragoes sfruttano il fattore Do Dragao, mentre i Leões puntano sulla solidità del loro 4-4-2 e sulla velocità in ripartenza. Ci si aspetta una gara tattica ma intensa, decisa dai dettagli a centrocampo e dalle giocate dei singoli in attacco.",
       "formazioni": {
         "casa": {
@@ -13825,10 +13891,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Mirassol FC",
       "trasf": "CA Paranaense",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Mirassol FC affronta il CA Paranaense in una sfida della Serie A brasiliana caratterizzata da grande equilibrio tattico. I padroni di casa puntano sul fattore campo e su una manovra offensiva rapida, mentre gli ospiti rispondono con una difesa solida e ripartenze veloci. Ci si attende una partita intensa a centrocampo con poche vere occasioni nitide.",
       "formazioni": {
         "casa": {
@@ -13981,10 +14050,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "SC Corinthians Paulista",
       "trasf": "Grêmio FBPA",
-      "score": null,
+      "score": [
+        3,
+        1
+      ],
       "analisi": "Il Corinthians affronta il Grêmio in una classica del campionato brasiliano ricca di storia e tensione agonistica. I padroni di casa fanno affidamento sulla spinta del proprio pubblico e sulla qualità di giocatori chiave come Rodrigo Garro e Jesse Lingard per sbloccare la difesa avversaria. Il Grêmio risponde con un solido assetto tattico e la qualità a centrocampo di Mathías Villasanti e Arthur, puntando sulle ripartenze. Ci si attende una gara equilibrata ma con diverse occasioni da rete per entrambe le compagini.",
       "formazioni": {
         "casa": {
@@ -14137,10 +14209,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T21:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "SC Internacional",
       "trasf": "RB Bragantino",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "L'SC Internacional sfrutta il fattore campo grazie a una rosa solida guidata da elementi esperti come Alan Patrick e Antonio Sanabria. Il RB Bragantino risponde con un 4-4-2 compatto ma mostra qualche vulnerabilità in trasferta contro avversari di alto profilo. Ci si attende una gara intensa a centrocampo, con i padroni di casa favoriti nel controllo del ritmo di gioco.",
       "formazioni": {
         "casa": {
@@ -14293,10 +14368,13 @@
       "comp": "BSA",
       "compNome": "Serie A Brasile",
       "data": "2026-11-29T22:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "CA Mineiro",
       "trasf": "CR Vasco da Gama",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il CA Mineiro vanta un solido rendimento casalingo grazie alla spinta del proprio pubblico e alla qualità offensiva garantita da Gustavo Scarpa e Mateo Cassierra. Il CR Vasco da Gama, guidato in mediana da Tchê Tchê e Thiago Mendes, adotta un blocco basso compatto ma mostra fragilità difensiva in trasferta. Ci si attende una gara dominata territorialmente dai padroni di casa, con gli ospiti pronti a pungere in contropiede sfruttando le corsie laterali.",
       "formazioni": {
         "casa": {
@@ -15541,10 +15619,13 @@
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Arezzo",
       "trasf": "Pisa",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "L'Arezzo affronta il Pisa in una sfida di Serie B molto equilibrata, con i padroni di casa decisi a sfruttare il fattore campo. Il Pisa risponde con una solida organizzazione difensiva e ripartenze veloci, cercando di arginare la spinta offensiva aretina. I duelli a centrocampo saranno decisivi per sbloccare l'equilibrio tattico del match.",
       "formazioni": {
         "casa": {
@@ -15697,7 +15778,7 @@
       "comp": "SCA",
       "compNome": "Serie C - Gir. A",
       "data": "2026-11-29T16:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "AlbinoLeffe",
       "trasf": "Treviso",
       "score": [
@@ -16501,111 +16582,6 @@
       }
     },
     {
-      "id": 800083717,
-      "comp": "BL2",
-      "compNome": "2. Bundesliga",
-      "data": "2026-11-29T12:30:00Z",
-      "stato": "FINISHED",
-      "casa": "Eintracht Braunschweig",
-      "trasf": "VfL Wolfsburg",
-      "score": [
-        1,
-        1
-      ],
-      "analisi": "Il derby della Bassa Sassonia vede un Wolfsburg tecnicamente superiore ma reduce da un periodo altalenante in trasferta. Il Braunschweig punta sull'intensità agonistica e sul calore del proprio stadio per colmare il gap qualitativo con i rivali. Ci si aspetta una gara combattuta con ritmi alti, dove le individualità degli ospiti potrebbero fare la differenza nella ripresa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            "",
-            ""
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 30,
-        "X": 28,
-        "2": 42
-      },
-      "mercati_completi": {
-        "1X": 58,
-        "X2": 70,
-        "12": 72,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 48,
-        "O2.5": 52,
-        "U3.5": 72,
-        "O3.5": 28,
-        "MG1-2": 38,
-        "MG1-3": 58,
-        "MG2-3": 38,
-        "MG2-4": 48,
-        "MG3-5": 35,
-        "1+O1.5": 22,
-        "1+O2.5": 18,
-        "2+O1.5": 32,
-        "2+O2.5": 25,
-        "1X+O1.5": 42,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 45,
-        "GG+O2.5": 38,
-        "1+GG": 20,
-        "2+GG": 28,
-        "2+U3.5": 32
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "La superiorità tecnica del Wolfsburg e il trend di gol favoriscono la doppia chance."
-      },
-      "affidabilita": 65,
-      "stemma_casa": {
-        "colori": [
-          "#FFE000",
-          "#00529F"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#65B32E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 800083719,
       "comp": "BL2",
       "compNome": "2. Bundesliga",
@@ -16711,61 +16687,166 @@
       }
     },
     {
-      "id": 800084889,
-      "comp": "BL3",
-      "compNome": "3. Liga",
-      "data": "2026-11-29T15:30:00Z",
+      "id": 800083717,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-11-29T12:30:00Z",
       "stato": "FINISHED",
-      "casa": "SV Wehen Wiesbaden",
-      "trasf": "SV Meppen",
+      "casa": "Eintracht Braunschweig",
+      "trasf": "VfL Wolfsburg",
       "score": [
         1,
         1
       ],
-      "analisi": "Il Wehen Wiesbaden affronta il Meppen in una sfida cruciale di 3. Liga caratterizzata da un divario di rendimento casalingo ed esterno. I padroni di casa cercano di sfruttare il fattore campo per consolidare la propria posizione, mentre gli ospiti puntano a una prestazione difensiva solida per strappare punti preziosi. I duelli tattici a centrocampo saranno decisivi per sbloccare l'incontro.",
+      "analisi": "Il derby della Bassa Sassonia vede un Wolfsburg tecnicamente superiore ma reduce da un periodo altalenante in trasferta. Il Braunschweig punta sull'intensità agonistica e sul calore del proprio stadio per colmare il gap qualitativo con i rivali. Ci si aspetta una gara combattuta con ritmi alti, dove le individualità degli ospiti potrebbero fare la differenza nella ripresa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Stritzel",
-            "Mockenhaupt",
-            "Fechner",
-            "Brumme",
-            "Carstens",
-            "Gözütok",
-            "Heußer",
-            "Kijewski",
-            "Kohr",
-            "Bätzner",
-            "Iredale"
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 38,
+        "MG1-3": 58,
+        "MG2-3": 38,
+        "MG2-4": 48,
+        "MG3-5": 35,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 25,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 45,
+        "GG+O2.5": 38,
+        "1+GG": 20,
+        "2+GG": 28,
+        "2+U3.5": 32
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "La superiorità tecnica del Wolfsburg e il trend di gol favoriscono la doppia chance."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#FFE000",
+          "#00529F"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#65B32E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084892,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-11-29T18:30:00Z",
+      "stato": "FINISHED",
+      "casa": "FC Ingolstadt 04",
+      "trasf": "Jahn Regensburg",
+      "score": [
+        1,
+        1
+      ],
+      "analisi": "Il derby bavarese in 3. Liga mette di fronte due formazioni con ambizioni di classifica importanti. L'Ingolstadt punta sulla spinta del proprio pubblico e su una manovra offensiva spesso prolifica, mentre il Jahn Regensburg predilige un blocco basso compatto e ripartenze veloci. Ci si attende una gara tattica ma con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Domaschke",
-            "Pleşcărescu",
-            "Krämer",
-            "Vržogić",
-            "Borkowski",
-            "Abifade",
-            "Wensing",
-            "Blomeyer",
-            "Janßen",
-            "Pourié",
-            "Feigenspan"
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
           ]
         }
       },
       "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
+        "1": 45,
+        "X": 30,
+        "2": 25
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
+        "1X": 75,
+        "X2": 55,
+        "12": 70,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
@@ -16774,30 +16855,30 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 62,
+        "MG1-2": 45,
+        "MG1-3": 72,
         "MG2-3": 51,
         "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 30,
-        "2+O1.5": 18,
-        "2+O2.5": 11,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 31,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 24,
+        "2+O1.5": 21,
+        "2+O2.5": 14,
+        "1X+O1.5": 52,
+        "X2+O1.5": 42,
+        "1X+GG": 42,
+        "X2+GG": 36,
         "GG+O2.5": 40,
         "1+GG": 25,
-        "2+GG": 14,
-        "2+U3.5": 19
+        "2+GG": 21,
+        "2+U3.5": 23
       },
       "possibili_marcatori": [],
       "possibili_ammoniti": [],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Il Wehen Wiesbaden in casa ha buone doti offensive per vincere con almeno due gol totali."
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Ingolstadt favorito in casa con match da almeno due reti totali."
       },
       "affidabilita": 72,
       "stemma_casa": {
@@ -16809,7 +16890,7 @@
       },
       "stemma_trasf": {
         "colori": [
-          "#005A9C",
+          "#E2001A",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -16921,58 +17002,61 @@
       }
     },
     {
-      "id": 800084892,
+      "id": 800084889,
       "comp": "BL3",
       "compNome": "3. Liga",
-      "data": "2026-11-29T18:30:00Z",
-      "stato": "TIMED",
-      "casa": "FC Ingolstadt 04",
-      "trasf": "Jahn Regensburg",
-      "score": null,
-      "analisi": "Il derby bavarese in 3. Liga mette di fronte due formazioni con ambizioni di classifica importanti. L'Ingolstadt punta sulla spinta del proprio pubblico e su una manovra offensiva spesso prolifica, mentre il Jahn Regensburg predilige un blocco basso compatto e ripartenze veloci. Ci si attende una gara tattica ma con diverse occasioni da rete su entrambi i fronti.",
+      "data": "2026-11-29T15:30:00Z",
+      "stato": "FINISHED",
+      "casa": "SV Wehen Wiesbaden",
+      "trasf": "SV Meppen",
+      "score": [
+        1,
+        1
+      ],
+      "analisi": "Il Wehen Wiesbaden affronta il Meppen in una sfida cruciale di 3. Liga caratterizzata da un divario di rendimento casalingo ed esterno. I padroni di casa cercano di sfruttare il fattore campo per consolidare la propria posizione, mentre gli ospiti puntano a una prestazione difensiva solida per strappare punti preziosi. I duelli tattici a centrocampo saranno decisivi per sbloccare l'incontro.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Portiere Casa",
-            "Terzino Destro Casa",
-            "Difensore Centrale Casa 1",
-            "Difensore Centrale Casa 2",
-            "Terzino Sinistro Casa",
-            "Centrocampista Casa 1",
-            "Centrocampista Casa 2",
-            "Centrocampista Casa 3",
-            "Attaccante Esterno Casa 1",
-            "Attaccante Centrale Casa",
-            "Attaccante Esterno Casa 2"
+            "Stritzel",
+            "Mockenhaupt",
+            "Fechner",
+            "Brumme",
+            "Carstens",
+            "Gözütok",
+            "Heußer",
+            "Kijewski",
+            "Kohr",
+            "Bätzner",
+            "Iredale"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Portiere Trasferta",
-            "Terzino Destro Trasferta",
-            "Difensore Centrale Trasferta 1",
-            "Difensore Centrale Trasferta 2",
-            "Terzino Sinistro Trasferta",
-            "Esterno Destro Trasferta",
-            "Centrocampista Trasferta 1",
-            "Centrocampista Trasferta 2",
-            "Esterno Sinistro Trasferta",
-            "Attaccante Trasferta 1",
-            "Attaccante Trasferta 2"
+            "Domaschke",
+            "Pleşcărescu",
+            "Krämer",
+            "Vržogić",
+            "Borkowski",
+            "Abifade",
+            "Wensing",
+            "Blomeyer",
+            "Janßen",
+            "Pourié",
+            "Feigenspan"
           ]
         }
       },
       "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
@@ -16981,30 +17065,30 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
+        "MG1-2": 42,
+        "MG1-3": 62,
         "MG2-3": 51,
         "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 38,
-        "1+O2.5": 24,
-        "2+O1.5": 21,
-        "2+O2.5": 14,
-        "1X+O1.5": 52,
-        "X2+O1.5": 42,
-        "1X+GG": 42,
-        "X2+GG": 36,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 30,
+        "2+O1.5": 18,
+        "2+O2.5": 11,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 31,
         "GG+O2.5": 40,
         "1+GG": 25,
-        "2+GG": 21,
-        "2+U3.5": 23
+        "2+GG": 14,
+        "2+U3.5": 19
       },
       "possibili_marcatori": [],
       "possibili_ammoniti": [],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Ingolstadt favorito in casa con match da almeno due reti totali."
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Il Wehen Wiesbaden in casa ha buone doti offensive per vincere con almeno due gol totali."
       },
       "affidabilita": 72,
       "stemma_casa": {
@@ -17016,7 +17100,7 @@
       },
       "stemma_trasf": {
         "colori": [
-          "#E2001A",
+          "#005A9C",
           "#FFFFFF"
         ],
         "pattern": "solid"
