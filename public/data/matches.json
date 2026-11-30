@@ -1,16 +1,19 @@
 {
-  "updated_at": "2026-11-30T14:56:37.906024+00:00",
-  "aggiornato": "2026-11-30T14:56:37.906024+00:00",
+  "updated_at": "2026-11-30T18:53:50.034632+00:00",
+  "aggiornato": "2026-11-30T18:53:50.034632+00:00",
   "matches": [
     {
       "id": 558516,
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T17:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "US Lecce",
       "trasf": "Atalanta BC",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "L'Atalanta affronta la trasferta di Lecce con una rosa di superiore qualità tecnica e profondità, guidata dalle giocate di De Ketelaere e Scamacca. Il Lecce cercherà di chiudere gli spazi affidandosi alla densità a centrocampo e alle ripartenze di Esposito e Krstović. La pressione offensiva degli ospiti potrebbe sbloccare il match nella seconda frazione di gioco.",
       "formazioni": {
         "casa": {
@@ -3763,10 +3766,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T17:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "US Lecce",
       "trasf": "Atalanta BC",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "L'Atalanta affronta la trasferta di Lecce con una rosa di superiore qualità tecnica e profondità, guidata dalle giocate di De Ketelaere e Scamacca. Il Lecce cercherà di chiudere gli spazi affidandosi alla densità a centrocampo e alle ripartenze di Esposito e Krstović. La pressione offensiva degli ospiti potrebbe sbloccare il match nella seconda frazione di gioco.",
       "formazioni": {
         "casa": {
