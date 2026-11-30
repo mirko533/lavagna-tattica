@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T18:53:50.034632+00:00",
-  "aggiornato": "2026-11-30T18:53:50.034632+00:00",
+  "updated_at": "2026-11-30T23:33:48.977823+00:00",
+  "aggiornato": "2026-11-30T23:33:48.977823+00:00",
   "matches": [
     {
       "id": 558516,
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T17:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "US Lecce",
       "trasf": "Atalanta BC",
       "score": [
@@ -166,10 +166,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Cagliari Calcio",
       "trasf": "AC Milan",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il Cagliari affronta un Milan ricco di talento ed esperienza internazionale in un match cruciale per la classifica di Serie A. I sardi puntano sul fattore campo e sulla fisicità di Yerry Mina per arginare la qualità della manovra rossonera. La formazione di casa cercherà di chiudere gli spazi con un blocco compatto, affidandosi alle ripartenze di Mbala N'Zola. Il Milan, guidato dalla regia di Luka Modrić e dalla velocità di Christian Pulisic, cercherà di imporre il proprio ritmo e sbloccare la partita fin dalle prime battute.",
       "formazioni": {
         "casa": {
@@ -322,10 +325,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-30T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "RCD Espanyol de Barcelona",
       "trasf": "Getafe CF",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "L'Espanyol affronta il Getafe in un match di Liga che si preannuncia tattico e bloccato, data la solidità difensiva tipica degli ospiti. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre la formazione madrilena punta su un basso blocco difensivo e ripartenze. I duelli a centrocampo saranno decisivi per sbloccare il punteggio in una sfida da reti limitate.",
       "formazioni": {
         "casa": {
@@ -478,10 +484,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Sport Lisboa e Benfica",
       "trasf": "FC Famalicão",
-      "score": null,
+      "score": [
+        4,
+        0
+      ],
       "analisi": "Il Benfica affronta il Famalicão in una sfida casalinga della Primeira Liga, puntando sul controllo del centrocampo grazie a João Palhinha e sulla vena realizzativa di Vangelis Pavlidis. La formazione ospite cercherà di chiudere gli spazi con un blocco basso, affidandosi alle ripartenze di Gil Dias e Georgios Koutsias. La superiorità tecnica e la spinta del pubblico danno ai padroni di casa i favori del pronostico, ma la difesa del Famalicão richiederà pazienza nella manovra.",
       "formazioni": {
         "casa": {
@@ -634,10 +643,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Casa Pia AC",
       "trasf": "Sporting Clube de Braga",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
       "formazioni": {
         "casa": {
@@ -1722,162 +1734,6 @@
       }
     },
     {
-      "id": 560666,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Aston Villa FC",
-      "trasf": "Everton FC",
-      "score": null,
-      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Zion Suzuki",
-            "Matty Cash",
-            "Pau Torres",
-            "Tyrone Mings",
-            "Ian Maatsen",
-            "Leon Goretzka",
-            "Boubacar Kamara",
-            "John McGinn",
-            "Alejandro Garnacho",
-            "Tammy Abraham",
-            "Nicolas Jackson"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jordan Pickford",
-            "Ainsley Maitland-Niles",
-            "James Tarkowski",
-            "Jarrad Branthwaite",
-            "Vitalii Mykolenko",
-            "Jack Grealish",
-            "James Garner",
-            "Christian Nørgaard",
-            "Brennan Johnson",
-            "Carlos Alcaraz",
-            "Thierno Barry"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 60,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 30,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 15,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tammy Abraham",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alejandro Garnacho",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Grealish",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thierno Barry",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Kamara",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi di interdizione costante a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Matty Cash",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in fascia contro Jack Grealish",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Tarkowski",
-          "ruolo": "Difensore",
-          "motivo": "Falli tattici per arginare la velocità di Abraham",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Christian Nørgaard",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressione fallosa sulla trequarti difensiva",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#670E36",
-          "#95BFE5"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 560670,
       "comp": "PL",
       "compNome": "Premier League",
@@ -2029,6 +1885,162 @@
         "colori": [
           "#DA291C",
           "#FFE500"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560666,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Aston Villa FC",
+      "trasf": "Everton FC",
+      "score": null,
+      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Zion Suzuki",
+            "Matty Cash",
+            "Pau Torres",
+            "Tyrone Mings",
+            "Ian Maatsen",
+            "Leon Goretzka",
+            "Boubacar Kamara",
+            "John McGinn",
+            "Alejandro Garnacho",
+            "Tammy Abraham",
+            "Nicolas Jackson"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jordan Pickford",
+            "Ainsley Maitland-Niles",
+            "James Tarkowski",
+            "Jarrad Branthwaite",
+            "Vitalii Mykolenko",
+            "Jack Grealish",
+            "James Garner",
+            "Christian Nørgaard",
+            "Brennan Johnson",
+            "Carlos Alcaraz",
+            "Thierno Barry"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 55,
+        "X": 25,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 38,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 30,
+        "GG+O2.5": 40,
+        "1+GG": 25,
+        "2+GG": 15,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tammy Abraham",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alejandro Garnacho",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jack Grealish",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thierno Barry",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Boubacar Kamara",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di interdizione costante a centrocampo",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Matty Cash",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in fascia contro Jack Grealish",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "James Tarkowski",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici per arginare la velocità di Abraham",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Nørgaard",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressione fallosa sulla trequarti difensiva",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#670E36",
+          "#95BFE5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
         ],
         "pattern": "solid"
       }
@@ -2506,10 +2518,13 @@
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-11-30T19:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Catanzaro",
       "trasf": "Avellino",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il Catanzaro affronta l'Avellino in una sfida di Serie B caratterizzata da grande equilibrio tattico e rivalità storica. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta dei propri esterni, mentre l'Avellino risponde con un blocco difensivo solido e ripartenze veloci. Ci si attende una gara combattuta a centrocampo, dove i duelli individuali potrebbero sbloccare il risultato.",
       "formazioni": {
         "casa": {
@@ -2658,131 +2673,134 @@
       }
     },
     {
-      "id": 902556530,
+      "id": 902556532,
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
-      "data": "2026-11-30T19:30:00Z",
-      "stato": "TIMED",
-      "casa": "Latina",
-      "trasf": "Grosseto",
-      "score": null,
-      "analisi": "Il Latina si affida alla qualità dei suoi elementi offensivi in casa, cercando di sfruttare i duelli sulle fasce. Il Grosseto affronta la trasferta con una rosa non disponibile, puntando su una compattezza difensiva di reparto. Ci si attende una gara tatticamente bloccata ma con episodi potenzialmente favorevoli ai padroni di casa.",
+      "data": "2026-11-30T19:45:00Z",
+      "stato": "FINISHED",
+      "casa": "Reggiana",
+      "trasf": "Ostiamare",
+      "score": [
+        2,
+        0
+      ],
+      "analisi": "La Reggiana affronta l'Ostiamare in una sfida casalinga in cui i padroni di casa cercano di sfruttare il fattore campo e la qualità della propria rosa. La squadra di casa punta su un assetto offensivo con elementi chiave come Cedric Gondo e Filippo Nardi. L'Ostiamare, con rosa non disponibile, dovrà affidarsi a una compattezza difensiva di reparto senza riferimenti a singoli giocatori. Ci si attende una partita dominata territorialmente dalla Reggiana, con gli ospiti votati al contenimento.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Denis Hergheligiu",
-            "Diego Catasus",
-            "Iacopo Lipani",
-            "Jaime Báez Stábile",
-            "Matteo Bruscagin",
-            "Giocatore Sest",
-            "Giocatore Settim",
-            "Giocatore Ottav",
-            "Giocatore Non",
-            "Giocatore Decim",
-            "Giocatore Undices"
+            "Andrea Papetti",
+            "Filip Brekalo",
+            "Fausto Rossi",
+            "Elvis Kabashi",
+            "Filippo Nardi",
+            "Davide Voltan",
+            "Cedric Gondo",
+            "Charlys",
+            "Damiano Basili",
+            "Edoardo Cavaliere",
+            "Andrea Papetti"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Portiere Ospite",
-            "Difensore Uno",
-            "Difensore Due",
-            "Difensore Tre",
-            "Difensore Quattro",
-            "Centrocampista Uno",
-            "Centrocampista Due",
-            "Centrocampista Tre",
-            "Centrocampista Quattro",
-            "Attaccante Uno",
-            "Attaccante Due"
+            "Portiere",
+            "Terzino Destro",
+            "Difensore Centrale",
+            "Difensore Centrale",
+            "Terzino Sinistro",
+            "Esterno Destro",
+            "Centrocampista",
+            "Centrocampista",
+            "Esterno Sinistro",
+            "Attaccante",
+            "Attaccante"
           ]
         }
       },
       "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
+        "1": 65,
+        "X": 25,
+        "2": 10
       },
       "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
+        "1X": 90,
+        "X2": 35,
+        "12": 75,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 30,
+        "O1.5": 70,
         "U2.5": 55,
         "O2.5": 45,
         "U3.5": 80,
         "O3.5": 20,
-        "MG1-2": 50,
-        "MG1-3": 70,
-        "MG2-3": 55,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 50,
         "MG2-4": 65,
         "MG3-5": 35,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 20,
-        "2+O2.5": 12,
-        "1X+O1.5": 52,
-        "X2+O1.5": 40,
-        "1X+GG": 42,
-        "X2+GG": 35,
+        "1+O1.5": 55,
+        "1+O2.5": 40,
+        "2+O1.5": 10,
+        "2+O2.5": 8,
+        "1X+O1.5": 60,
+        "X2+O1.5": 30,
+        "1X+GG": 40,
+        "X2+GG": 20,
         "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 24
+        "1+GG": 30,
+        "2+GG": 10,
+        "2+U3.5": 10
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Jaime Báez Stábile",
+          "giocatore": "Cedric Gondo",
           "ruolo": "Attaccante",
-          "prob": 35
+          "prob": 45
         },
         {
           "squadra": "casa",
-          "giocatore": "Denis Hergheligiu",
+          "giocatore": "Filippo Nardi",
           "ruolo": "Centrocampista",
-          "prob": 20
+          "prob": 25
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Matteo Bruscagin",
-          "ruolo": "Difensore",
-          "motivo": "Intervento duro per fermare una ripartenza avversaria",
-          "prob": 40
+          "giocatore": "Fausto Rossi",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici a centrocampo per fermare le ripartenze",
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Iacopo Lipani",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico sistematico a centrocampo",
-          "prob": 35
+          "giocatore": "Filip Brekalo",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri sulla fascia laterale",
+          "prob": 30
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 38,
-        "motivazione_breve": "Il Latina in casa spinge forte e può trovare almeno due reti."
+        "probabilita": 55,
+        "motivazione_breve": "Reggiana favorita in casa con buon potenziale offensivo."
       },
-      "affidabilita": 65,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#0000FF",
-          "#000000"
+          "#800000",
+          "#1a1a1a"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FF0000",
-          "#FFFFFF"
+          "#1e90ff",
+          "#ffffff"
         ],
         "pattern": "solid"
       }
@@ -3766,7 +3784,7 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T17:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "US Lecce",
       "trasf": "Atalanta BC",
       "score": [
@@ -3925,10 +3943,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-11-30T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Cagliari Calcio",
       "trasf": "AC Milan",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il Cagliari affronta un Milan ricco di talento ed esperienza internazionale in un match cruciale per la classifica di Serie A. I sardi puntano sul fattore campo e sulla fisicità di Yerry Mina per arginare la qualità della manovra rossonera. La formazione di casa cercherà di chiudere gli spazi con un blocco compatto, affidandosi alle ripartenze di Mbala N'Zola. Il Milan, guidato dalla regia di Luka Modrić e dalla velocità di Christian Pulisic, cercherà di imporre il proprio ritmo e sbloccare la partita fin dalle prime battute.",
       "formazioni": {
         "casa": {
@@ -4081,10 +4102,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-11-30T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "RCD Espanyol de Barcelona",
       "trasf": "Getafe CF",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "L'Espanyol affronta il Getafe in un match di Liga che si preannuncia tattico e bloccato, data la solidità difensiva tipica degli ospiti. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre la formazione madrilena punta su un basso blocco difensivo e ripartenze. I duelli a centrocampo saranno decisivi per sbloccare il punteggio in una sfida da reti limitate.",
       "formazioni": {
         "casa": {
@@ -4237,10 +4261,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Sport Lisboa e Benfica",
       "trasf": "FC Famalicão",
-      "score": null,
+      "score": [
+        4,
+        0
+      ],
       "analisi": "Il Benfica affronta il Famalicão in una sfida casalinga della Primeira Liga, puntando sul controllo del centrocampo grazie a João Palhinha e sulla vena realizzativa di Vangelis Pavlidis. La formazione ospite cercherà di chiudere gli spazi con un blocco basso, affidandosi alle ripartenze di Gil Dias e Georgios Koutsias. La superiorità tecnica e la spinta del pubblico danno ai padroni di casa i favori del pronostico, ma la difesa del Famalicão richiederà pazienza nella manovra.",
       "formazioni": {
         "casa": {
@@ -4393,10 +4420,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Casa Pia AC",
       "trasf": "Sporting Clube de Braga",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
       "formazioni": {
         "casa": {
@@ -5481,162 +5511,6 @@
       }
     },
     {
-      "id": 560666,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Aston Villa FC",
-      "trasf": "Everton FC",
-      "score": null,
-      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Zion Suzuki",
-            "Matty Cash",
-            "Pau Torres",
-            "Tyrone Mings",
-            "Ian Maatsen",
-            "Leon Goretzka",
-            "Boubacar Kamara",
-            "John McGinn",
-            "Alejandro Garnacho",
-            "Tammy Abraham",
-            "Nicolas Jackson"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jordan Pickford",
-            "Ainsley Maitland-Niles",
-            "James Tarkowski",
-            "Jarrad Branthwaite",
-            "Vitalii Mykolenko",
-            "Jack Grealish",
-            "James Garner",
-            "Christian Nørgaard",
-            "Brennan Johnson",
-            "Carlos Alcaraz",
-            "Thierno Barry"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 60,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 30,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 15,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tammy Abraham",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alejandro Garnacho",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Grealish",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thierno Barry",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Kamara",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi di interdizione costante a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Matty Cash",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in fascia contro Jack Grealish",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Tarkowski",
-          "ruolo": "Difensore",
-          "motivo": "Falli tattici per arginare la velocità di Abraham",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Christian Nørgaard",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressione fallosa sulla trequarti difensiva",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#670E36",
-          "#95BFE5"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 560670,
       "comp": "PL",
       "compNome": "Premier League",
@@ -5788,6 +5662,162 @@
         "colori": [
           "#DA291C",
           "#FFE500"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560666,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Aston Villa FC",
+      "trasf": "Everton FC",
+      "score": null,
+      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Zion Suzuki",
+            "Matty Cash",
+            "Pau Torres",
+            "Tyrone Mings",
+            "Ian Maatsen",
+            "Leon Goretzka",
+            "Boubacar Kamara",
+            "John McGinn",
+            "Alejandro Garnacho",
+            "Tammy Abraham",
+            "Nicolas Jackson"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jordan Pickford",
+            "Ainsley Maitland-Niles",
+            "James Tarkowski",
+            "Jarrad Branthwaite",
+            "Vitalii Mykolenko",
+            "Jack Grealish",
+            "James Garner",
+            "Christian Nørgaard",
+            "Brennan Johnson",
+            "Carlos Alcaraz",
+            "Thierno Barry"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 55,
+        "X": 25,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 38,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 30,
+        "GG+O2.5": 40,
+        "1+GG": 25,
+        "2+GG": 15,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tammy Abraham",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alejandro Garnacho",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jack Grealish",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thierno Barry",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Boubacar Kamara",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di interdizione costante a centrocampo",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Matty Cash",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in fascia contro Jack Grealish",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "James Tarkowski",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici per arginare la velocità di Abraham",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Nørgaard",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressione fallosa sulla trequarti difensiva",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#670E36",
+          "#95BFE5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
         ],
         "pattern": "solid"
       }
@@ -6265,10 +6295,13 @@
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-11-30T19:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Catanzaro",
       "trasf": "Avellino",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il Catanzaro affronta l'Avellino in una sfida di Serie B caratterizzata da grande equilibrio tattico e rivalità storica. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta dei propri esterni, mentre l'Avellino risponde con un blocco difensivo solido e ripartenze veloci. Ci si attende una gara combattuta a centrocampo, dove i duelli individuali potrebbero sbloccare il risultato.",
       "formazioni": {
         "casa": {
@@ -6417,131 +6450,134 @@
       }
     },
     {
-      "id": 902556530,
+      "id": 902556532,
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
-      "data": "2026-11-30T19:30:00Z",
-      "stato": "TIMED",
-      "casa": "Latina",
-      "trasf": "Grosseto",
-      "score": null,
-      "analisi": "Il Latina si affida alla qualità dei suoi elementi offensivi in casa, cercando di sfruttare i duelli sulle fasce. Il Grosseto affronta la trasferta con una rosa non disponibile, puntando su una compattezza difensiva di reparto. Ci si attende una gara tatticamente bloccata ma con episodi potenzialmente favorevoli ai padroni di casa.",
+      "data": "2026-11-30T19:45:00Z",
+      "stato": "FINISHED",
+      "casa": "Reggiana",
+      "trasf": "Ostiamare",
+      "score": [
+        2,
+        0
+      ],
+      "analisi": "La Reggiana affronta l'Ostiamare in una sfida casalinga in cui i padroni di casa cercano di sfruttare il fattore campo e la qualità della propria rosa. La squadra di casa punta su un assetto offensivo con elementi chiave come Cedric Gondo e Filippo Nardi. L'Ostiamare, con rosa non disponibile, dovrà affidarsi a una compattezza difensiva di reparto senza riferimenti a singoli giocatori. Ci si attende una partita dominata territorialmente dalla Reggiana, con gli ospiti votati al contenimento.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Denis Hergheligiu",
-            "Diego Catasus",
-            "Iacopo Lipani",
-            "Jaime Báez Stábile",
-            "Matteo Bruscagin",
-            "Giocatore Sest",
-            "Giocatore Settim",
-            "Giocatore Ottav",
-            "Giocatore Non",
-            "Giocatore Decim",
-            "Giocatore Undices"
+            "Andrea Papetti",
+            "Filip Brekalo",
+            "Fausto Rossi",
+            "Elvis Kabashi",
+            "Filippo Nardi",
+            "Davide Voltan",
+            "Cedric Gondo",
+            "Charlys",
+            "Damiano Basili",
+            "Edoardo Cavaliere",
+            "Andrea Papetti"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Portiere Ospite",
-            "Difensore Uno",
-            "Difensore Due",
-            "Difensore Tre",
-            "Difensore Quattro",
-            "Centrocampista Uno",
-            "Centrocampista Due",
-            "Centrocampista Tre",
-            "Centrocampista Quattro",
-            "Attaccante Uno",
-            "Attaccante Due"
+            "Portiere",
+            "Terzino Destro",
+            "Difensore Centrale",
+            "Difensore Centrale",
+            "Terzino Sinistro",
+            "Esterno Destro",
+            "Centrocampista",
+            "Centrocampista",
+            "Esterno Sinistro",
+            "Attaccante",
+            "Attaccante"
           ]
         }
       },
       "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
+        "1": 65,
+        "X": 25,
+        "2": 10
       },
       "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
+        "1X": 90,
+        "X2": 35,
+        "12": 75,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 30,
+        "O1.5": 70,
         "U2.5": 55,
         "O2.5": 45,
         "U3.5": 80,
         "O3.5": 20,
-        "MG1-2": 50,
-        "MG1-3": 70,
-        "MG2-3": 55,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 50,
         "MG2-4": 65,
         "MG3-5": 35,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 20,
-        "2+O2.5": 12,
-        "1X+O1.5": 52,
-        "X2+O1.5": 40,
-        "1X+GG": 42,
-        "X2+GG": 35,
+        "1+O1.5": 55,
+        "1+O2.5": 40,
+        "2+O1.5": 10,
+        "2+O2.5": 8,
+        "1X+O1.5": 60,
+        "X2+O1.5": 30,
+        "1X+GG": 40,
+        "X2+GG": 20,
         "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 24
+        "1+GG": 30,
+        "2+GG": 10,
+        "2+U3.5": 10
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Jaime Báez Stábile",
+          "giocatore": "Cedric Gondo",
           "ruolo": "Attaccante",
-          "prob": 35
+          "prob": 45
         },
         {
           "squadra": "casa",
-          "giocatore": "Denis Hergheligiu",
+          "giocatore": "Filippo Nardi",
           "ruolo": "Centrocampista",
-          "prob": 20
+          "prob": 25
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Matteo Bruscagin",
-          "ruolo": "Difensore",
-          "motivo": "Intervento duro per fermare una ripartenza avversaria",
-          "prob": 40
+          "giocatore": "Fausto Rossi",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici a centrocampo per fermare le ripartenze",
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Iacopo Lipani",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico sistematico a centrocampo",
-          "prob": 35
+          "giocatore": "Filip Brekalo",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri sulla fascia laterale",
+          "prob": 30
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 38,
-        "motivazione_breve": "Il Latina in casa spinge forte e può trovare almeno due reti."
+        "probabilita": 55,
+        "motivazione_breve": "Reggiana favorita in casa con buon potenziale offensivo."
       },
-      "affidabilita": 65,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#0000FF",
-          "#000000"
+          "#800000",
+          "#1a1a1a"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FF0000",
-          "#FFFFFF"
+          "#1e90ff",
+          "#ffffff"
         ],
         "pattern": "solid"
       }
