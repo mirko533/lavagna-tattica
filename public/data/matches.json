@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T08:42:46.818387+00:00",
-  "aggiornato": "2026-11-30T08:42:46.818387+00:00",
+  "updated_at": "2026-11-30T14:56:37.906024+00:00",
+  "aggiornato": "2026-11-30T14:56:37.906024+00:00",
   "matches": [
     {
       "id": 558516,
@@ -471,162 +471,6 @@
       }
     },
     {
-      "id": 567359,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Casa Pia AC",
-      "trasf": "Sporting Clube de Braga",
-      "score": null,
-      "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Patrick Sequeira",
-            "Abdu Conté",
-            "Kaique Rocha",
-            "David Sousa",
-            "Geraldes",
-            "Sebastián Pérez",
-            "Lawrence Ofori",
-            "João Rêgo",
-            "Cassiano",
-            "Jérémy Livolant",
-            "Alassana Jatta"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Tiago Sá",
-            "Diogo Travassos",
-            "Sikou Niakaté",
-            "Bright Arrey-Mbi",
-            "Bartłomiej Wdowik",
-            "João Moutinho",
-            "Vitor Carvalho",
-            "Gabriel Silva",
-            "Denis Huseinbasic",
-            "Jonas Wind",
-            "Gabriel Martínez"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 22,
-        "X": 28,
-        "2": 50
-      },
-      "mercati_completi": {
-        "1X": 55,
-        "X2": 78,
-        "12": 72,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 81,
-        "O3.5": 19,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 52,
-        "MG2-4": 64,
-        "MG3-5": 38,
-        "1+O1.5": 25,
-        "1+O2.5": 18,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 38,
-        "X2+O1.5": 60,
-        "1X+GG": 34,
-        "X2+GG": 44,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 41
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Alassana Jatta",
-          "ruolo": "Attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Cassiano",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jonas Wind",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Gabriel Silva",
-          "ruolo": "Centrocampista",
-          "prob": 30
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Sebastián Pérez",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie sulla trequarti.",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "David Sousa",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti.",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Vitor Carvalho",
-          "ruolo": "Centrocampista",
-          "motivo": "Spendersi in interventi tattici a centrocampo.",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sikou Niakaté",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi sui palloni alti.",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 60,
-        "motivazione_breve": "Braga superiore e favorito, match con almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#d91414",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 567360,
       "comp": "PPL",
       "compNome": "Primeira Liga",
@@ -778,6 +622,162 @@
         "colori": [
           "#00539F",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 567359,
+      "comp": "PPL",
+      "compNome": "Primeira Liga",
+      "data": "2026-11-30T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Casa Pia AC",
+      "trasf": "Sporting Clube de Braga",
+      "score": null,
+      "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Patrick Sequeira",
+            "Abdu Conté",
+            "Kaique Rocha",
+            "David Sousa",
+            "Geraldes",
+            "Sebastián Pérez",
+            "Lawrence Ofori",
+            "João Rêgo",
+            "Cassiano",
+            "Jérémy Livolant",
+            "Alassana Jatta"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Tiago Sá",
+            "Diogo Travassos",
+            "Sikou Niakaté",
+            "Bright Arrey-Mbi",
+            "Bartłomiej Wdowik",
+            "João Moutinho",
+            "Vitor Carvalho",
+            "Gabriel Silva",
+            "Denis Huseinbasic",
+            "Jonas Wind",
+            "Gabriel Martínez"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 55,
+        "X2": 78,
+        "12": 72,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 81,
+        "O3.5": 19,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 52,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 25,
+        "1+O2.5": 18,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 38,
+        "X2+O1.5": 60,
+        "1X+GG": 34,
+        "X2+GG": 44,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 41
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Alassana Jatta",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Cassiano",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jonas Wind",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Gabriel Silva",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sebastián Pérez",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie sulla trequarti.",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "David Sousa",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti.",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vitor Carvalho",
+          "ruolo": "Centrocampista",
+          "motivo": "Spendersi in interventi tattici a centrocampo.",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sikou Niakaté",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti vigorosi sui palloni alti.",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Braga superiore e favorito, match con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#d91414",
+          "#ffffff"
         ],
         "pattern": "vertical"
       }
@@ -1089,6 +1089,162 @@
       "stemma_trasf": {
         "colori": [
           "#FEBE10",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560664,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Hull City AFC",
+      "trasf": "Nottingham Forest FC",
+      "score": null,
+      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Konstantinos Tzolakis",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Kieran Dowell",
+            "Sorba Thomas",
+            "Oliver McBurnie",
+            "Ryan John Giles"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Matz Sels",
+            "Ola Aina",
+            "Nikola Milenković",
+            "Murillo",
+            "Luca Netz",
+            "Dan Ndoye",
+            "Morgan Gibbs-White",
+            "Ibrahim Sangaré",
+            "Callum Hudson-Odoi",
+            "Chris Wood",
+            "Liam Delap"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 28,
+        "X": 32,
+        "2": 40
+      },
+      "mercati_completi": {
+        "1X": 60,
+        "X2": 72,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 48,
+        "X2+O1.5": 56,
+        "1X+GG": 38,
+        "X2+GG": 44,
+        "GG+O2.5": 42,
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 46
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Sorba Thomas",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Chris Wood",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Morgan Gibbs-White",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Regan Slater",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ibrahim Sangaré",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Murillo",
+          "ruolo": "Difensore",
+          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#FFA500",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#DD0000",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -1563,157 +1719,313 @@
       }
     },
     {
-      "id": 560664,
+      "id": 560666,
       "comp": "PL",
       "compNome": "Premier League",
-      "data": "2026-12-02T19:30:00Z",
+      "data": "2026-12-02T20:15:00Z",
       "stato": "TIMED",
-      "casa": "Hull City AFC",
-      "trasf": "Nottingham Forest FC",
+      "casa": "Aston Villa FC",
+      "trasf": "Everton FC",
       "score": null,
-      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Konstantinos Tzolakis",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Kieran Dowell",
-            "Sorba Thomas",
-            "Oliver McBurnie",
-            "Ryan John Giles"
+            "Zion Suzuki",
+            "Matty Cash",
+            "Pau Torres",
+            "Tyrone Mings",
+            "Ian Maatsen",
+            "Leon Goretzka",
+            "Boubacar Kamara",
+            "John McGinn",
+            "Alejandro Garnacho",
+            "Tammy Abraham",
+            "Nicolas Jackson"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Matz Sels",
-            "Ola Aina",
-            "Nikola Milenković",
-            "Murillo",
-            "Luca Netz",
-            "Dan Ndoye",
-            "Morgan Gibbs-White",
-            "Ibrahim Sangaré",
-            "Callum Hudson-Odoi",
-            "Chris Wood",
-            "Liam Delap"
+            "Jordan Pickford",
+            "Ainsley Maitland-Niles",
+            "James Tarkowski",
+            "Jarrad Branthwaite",
+            "Vitalii Mykolenko",
+            "Jack Grealish",
+            "James Garner",
+            "Christian Nørgaard",
+            "Brennan Johnson",
+            "Carlos Alcaraz",
+            "Thierno Barry"
           ]
         }
       },
       "prob_1x2": {
-        "1": 28,
-        "X": 32,
-        "2": 40
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 60,
-        "X2": 72,
-        "12": 68,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
+        "MG1-2": 38,
+        "MG1-3": 62,
         "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 48,
-        "X2+O1.5": 56,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 42,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 46
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 30,
+        "GG+O2.5": 40,
+        "1+GG": 25,
+        "2+GG": 15,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Oliver McBurnie",
+          "giocatore": "Tammy Abraham",
           "ruolo": "Attaccante",
-          "prob": 26
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Sorba Thomas",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Chris Wood",
+          "giocatore": "Alejandro Garnacho",
           "ruolo": "Attaccante",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Morgan Gibbs-White",
+          "giocatore": "Jack Grealish",
           "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thierno Barry",
+          "ruolo": "Attaccante",
           "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
+          "giocatore": "Boubacar Kamara",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di interdizione costante a centrocampo",
+          "prob": 45
         },
         {
           "squadra": "casa",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ibrahim Sangaré",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri a centrocampo",
+          "giocatore": "Matty Cash",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in fascia contro Jack Grealish",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Murillo",
+          "giocatore": "James Tarkowski",
           "ruolo": "Difensore",
-          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
-          "prob": 32
+          "motivo": "Falli tattici per arginare la velocità di Abraham",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Nørgaard",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressione fallosa sulla trequarti difensiva",
+          "prob": 42
         }
       ],
       "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 56,
-        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
       },
-      "affidabilita": 72,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#FFA500",
-          "#000000"
+          "#670E36",
+          "#95BFE5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560670,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Newcastle United FC",
+      "trasf": "Manchester United FC",
+      "score": null,
+      "analisi": "Il Newcastle United affronta il Manchester United in un match di Premier League ad alto voltaggio tattico. I padroni di casa puntano sulla spinta del St James' Park e sulla fisicità del tridente offensivo, mentre i Red Devils rispondono con una manovra avvolgente guidata da Bruno Fernandes e Cunha. Ci si attende una gara intensa e aperta, con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Nick Pope",
+            "Valentino Livramento",
+            "Fabian Schär",
+            "Sven Botman",
+            "Lewis Hall",
+            "Joelinton",
+            "Nico Gonzalez",
+            "Joe Willock",
+            "Anthony Elanga",
+            "Yoane Wissa",
+            "Harvey Barnes"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Senne Lammens",
+            "Noussair Mazraoui",
+            "Matthijs de Ligt",
+            "Lisandro Martínez",
+            "Luke Shaw",
+            "Bryan Mbeumo",
+            "Bruno Fernandes",
+            "Carlos Baleba",
+            "Marcus Rashford",
+            "Matheus Cunha",
+            "Joshua Zirkzee"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 48,
+        "1+O2.5": 34,
+        "2+O1.5": 36,
+        "2+O2.5": 26,
+        "1X+O1.5": 54,
+        "X2+O1.5": 46,
+        "1X+GG": 44,
+        "X2+GG": 38,
+        "GG+O2.5": 45,
+        "1+GG": 24,
+        "2+GG": 20,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Yoane Wissa",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Harvey Barnes",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Matheus Cunha",
+          "ruolo": "Attaccante",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bruno Fernandes",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Joelinton",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli ripetuti a metà campo",
+          "prob": 55
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Fabian Schär",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici con Zirkzee",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lisandro Martínez",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri in scivolata",
+          "prob": 50
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlos Baleba",
+          "ruolo": "Centrocampista",
+          "motivo": "Tempismo fallace in mediana",
+          "prob": 48
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Newcastle forte in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#241F20",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#DD0000",
-          "#FFFFFF"
+          "#DA291C",
+          "#FFE500"
         ],
         "pattern": "solid"
       }
@@ -2025,318 +2337,6 @@
       "stemma_trasf": {
         "colori": [
           "#EF0107",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560670,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Newcastle United FC",
-      "trasf": "Manchester United FC",
-      "score": null,
-      "analisi": "Il Newcastle United affronta il Manchester United in un match di Premier League ad alto voltaggio tattico. I padroni di casa puntano sulla spinta del St James' Park e sulla fisicità del tridente offensivo, mentre i Red Devils rispondono con una manovra avvolgente guidata da Bruno Fernandes e Cunha. Ci si attende una gara intensa e aperta, con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Nick Pope",
-            "Valentino Livramento",
-            "Fabian Schär",
-            "Sven Botman",
-            "Lewis Hall",
-            "Joelinton",
-            "Nico Gonzalez",
-            "Joe Willock",
-            "Anthony Elanga",
-            "Yoane Wissa",
-            "Harvey Barnes"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Senne Lammens",
-            "Noussair Mazraoui",
-            "Matthijs de Ligt",
-            "Lisandro Martínez",
-            "Luke Shaw",
-            "Bryan Mbeumo",
-            "Bruno Fernandes",
-            "Carlos Baleba",
-            "Marcus Rashford",
-            "Matheus Cunha",
-            "Joshua Zirkzee"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 28,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 58,
-        "12": 72,
-        "GG": 56,
-        "NG": 44,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 64,
-        "MG3-5": 38,
-        "1+O1.5": 48,
-        "1+O2.5": 34,
-        "2+O1.5": 36,
-        "2+O2.5": 26,
-        "1X+O1.5": 54,
-        "X2+O1.5": 46,
-        "1X+GG": 44,
-        "X2+GG": 38,
-        "GG+O2.5": 45,
-        "1+GG": 24,
-        "2+GG": 20,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Yoane Wissa",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Harvey Barnes",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Matheus Cunha",
-          "ruolo": "Attaccante",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bruno Fernandes",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Joelinton",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli ripetuti a metà campo",
-          "prob": 55
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Fabian Schär",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici con Zirkzee",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lisandro Martínez",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri in scivolata",
-          "prob": 50
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlos Baleba",
-          "ruolo": "Centrocampista",
-          "motivo": "Tempismo fallace in mediana",
-          "prob": 48
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Newcastle forte in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#241F20",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DA291C",
-          "#FFE500"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560666,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Aston Villa FC",
-      "trasf": "Everton FC",
-      "score": null,
-      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Zion Suzuki",
-            "Matty Cash",
-            "Pau Torres",
-            "Tyrone Mings",
-            "Ian Maatsen",
-            "Leon Goretzka",
-            "Boubacar Kamara",
-            "John McGinn",
-            "Alejandro Garnacho",
-            "Tammy Abraham",
-            "Nicolas Jackson"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jordan Pickford",
-            "Ainsley Maitland-Niles",
-            "James Tarkowski",
-            "Jarrad Branthwaite",
-            "Vitalii Mykolenko",
-            "Jack Grealish",
-            "James Garner",
-            "Christian Nørgaard",
-            "Brennan Johnson",
-            "Carlos Alcaraz",
-            "Thierno Barry"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 60,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 30,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 15,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tammy Abraham",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alejandro Garnacho",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Grealish",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thierno Barry",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Kamara",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi di interdizione costante a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Matty Cash",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in fascia contro Jack Grealish",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Tarkowski",
-          "ruolo": "Difensore",
-          "motivo": "Falli tattici per arginare la velocità di Abraham",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Christian Nørgaard",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressione fallosa sulla trequarti difensiva",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#670E36",
-          "#95BFE5"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -2782,6 +2782,162 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 902605682,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-01T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Inter Milan",
+      "trasf": "Genoa",
+      "score": null,
+      "analisi": "L'Inter Milan affronta il Genoa in Coppa Italia con una rosa profonda e di qualità superiore guidata da Cristian Chivu. I nerazzurri gestiscono il possesso grazie alla qualità in mezzo al campo di Curtis Jones e alla spinta sulle fasce di Federico Dimarco. Il Genoa, con elementi come Djibril Sow e Cody Drameh, prova a chiudere gli spazi in un compatto 4-4-2 ma rischia di subire la pressione offensiva dei padroni di casa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aleksandar Stankovic",
+            "Djed Spence",
+            "Benjamin Pavard",
+            "Alessandro Bastoni",
+            "Federico Dimarco",
+            "Curtis Jones",
+            "Andy Diouf",
+            "Carlos Neves",
+            "Ange-Yoan Bonny",
+            "Cristian Chivu",
+            "Aleksandar Stankovic"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Franz Stolz",
+            "Cody Drameh",
+            "Alessandro Marcandalli",
+            "Alexsandro Amorim de Freitas Filho",
+            "David Puczka",
+            "Franz-Ethan Meichtry",
+            "Djibril Sow",
+            "Daniele Sommariva",
+            "Elias Havel",
+            "Daniele De Rossi",
+            "Franz Stolz"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 65,
+        "X": 22,
+        "2": 13
+      },
+      "mercati_completi": {
+        "1X": 87,
+        "X2": 35,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 79,
+        "O3.5": 21,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 52,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 58,
+        "1+O2.5": 38,
+        "2+O1.5": 11,
+        "2+O2.5": 8,
+        "1X+O1.5": 62,
+        "X2+O1.5": 28,
+        "1X+GG": 40,
+        "X2+GG": 20,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 12,
+        "2+U3.5": 13
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ange-Yoan Bonny",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Curtis Jones",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elias Havel",
+          "ruolo": "Attaccante",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Djibril Sow",
+          "ruolo": "Centrocampista",
+          "prob": 14
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Djed Spence",
+          "ruolo": "Difensore",
+          "motivo": "Duelli veloci sulle fasce contro gli esterni avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Andy Diouf",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Marcandalli",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante degli attaccanti di casa",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Puczka",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento sulle incursioni laterali",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Inter favorita per tasso tecnico, ci si attende un match con almeno due reti totali."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#0000FF",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#0000FF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
@@ -4071,162 +4227,6 @@
       }
     },
     {
-      "id": 567359,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-11-30T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Casa Pia AC",
-      "trasf": "Sporting Clube de Braga",
-      "score": null,
-      "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Patrick Sequeira",
-            "Abdu Conté",
-            "Kaique Rocha",
-            "David Sousa",
-            "Geraldes",
-            "Sebastián Pérez",
-            "Lawrence Ofori",
-            "João Rêgo",
-            "Cassiano",
-            "Jérémy Livolant",
-            "Alassana Jatta"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Tiago Sá",
-            "Diogo Travassos",
-            "Sikou Niakaté",
-            "Bright Arrey-Mbi",
-            "Bartłomiej Wdowik",
-            "João Moutinho",
-            "Vitor Carvalho",
-            "Gabriel Silva",
-            "Denis Huseinbasic",
-            "Jonas Wind",
-            "Gabriel Martínez"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 22,
-        "X": 28,
-        "2": 50
-      },
-      "mercati_completi": {
-        "1X": 55,
-        "X2": 78,
-        "12": 72,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 81,
-        "O3.5": 19,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 52,
-        "MG2-4": 64,
-        "MG3-5": 38,
-        "1+O1.5": 25,
-        "1+O2.5": 18,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 38,
-        "X2+O1.5": 60,
-        "1X+GG": 34,
-        "X2+GG": 44,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 41
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Alassana Jatta",
-          "ruolo": "Attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Cassiano",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jonas Wind",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Gabriel Silva",
-          "ruolo": "Centrocampista",
-          "prob": 30
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Sebastián Pérez",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie sulla trequarti.",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "David Sousa",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti.",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Vitor Carvalho",
-          "ruolo": "Centrocampista",
-          "motivo": "Spendersi in interventi tattici a centrocampo.",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sikou Niakaté",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi sui palloni alti.",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 60,
-        "motivazione_breve": "Braga superiore e favorito, match con almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#d91414",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 567360,
       "comp": "PPL",
       "compNome": "Primeira Liga",
@@ -4378,6 +4378,162 @@
         "colori": [
           "#00539F",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 567359,
+      "comp": "PPL",
+      "compNome": "Primeira Liga",
+      "data": "2026-11-30T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Casa Pia AC",
+      "trasf": "Sporting Clube de Braga",
+      "score": null,
+      "analisi": "Il Casa Patria AC affronta lo Sporting Braga in una sfida di Primeira Liga caratterizzata da un divario tecnico a favore degli ospiti. Braga vanta maggiore qualità a centrocampo e in attacco, mentre i padroni di casa puntano su una difesa solida e ripartenze. Ci si attende una partita controllata dagli ospiti, ma con i bianconeri pronti a pungere di rimessa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Patrick Sequeira",
+            "Abdu Conté",
+            "Kaique Rocha",
+            "David Sousa",
+            "Geraldes",
+            "Sebastián Pérez",
+            "Lawrence Ofori",
+            "João Rêgo",
+            "Cassiano",
+            "Jérémy Livolant",
+            "Alassana Jatta"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Tiago Sá",
+            "Diogo Travassos",
+            "Sikou Niakaté",
+            "Bright Arrey-Mbi",
+            "Bartłomiej Wdowik",
+            "João Moutinho",
+            "Vitor Carvalho",
+            "Gabriel Silva",
+            "Denis Huseinbasic",
+            "Jonas Wind",
+            "Gabriel Martínez"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 55,
+        "X2": 78,
+        "12": 72,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 81,
+        "O3.5": 19,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 52,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 25,
+        "1+O2.5": 18,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 38,
+        "X2+O1.5": 60,
+        "1X+GG": 34,
+        "X2+GG": 44,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 41
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Alassana Jatta",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Cassiano",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jonas Wind",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Gabriel Silva",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sebastián Pérez",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie sulla trequarti.",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "David Sousa",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti.",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vitor Carvalho",
+          "ruolo": "Centrocampista",
+          "motivo": "Spendersi in interventi tattici a centrocampo.",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sikou Niakaté",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti vigorosi sui palloni alti.",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Braga superiore e favorito, match con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#d91414",
+          "#ffffff"
         ],
         "pattern": "vertical"
       }
@@ -4689,6 +4845,162 @@
       "stemma_trasf": {
         "colori": [
           "#FEBE10",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560664,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Hull City AFC",
+      "trasf": "Nottingham Forest FC",
+      "score": null,
+      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Konstantinos Tzolakis",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Kieran Dowell",
+            "Sorba Thomas",
+            "Oliver McBurnie",
+            "Ryan John Giles"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Matz Sels",
+            "Ola Aina",
+            "Nikola Milenković",
+            "Murillo",
+            "Luca Netz",
+            "Dan Ndoye",
+            "Morgan Gibbs-White",
+            "Ibrahim Sangaré",
+            "Callum Hudson-Odoi",
+            "Chris Wood",
+            "Liam Delap"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 28,
+        "X": 32,
+        "2": 40
+      },
+      "mercati_completi": {
+        "1X": 60,
+        "X2": 72,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 48,
+        "X2+O1.5": 56,
+        "1X+GG": 38,
+        "X2+GG": 44,
+        "GG+O2.5": 42,
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 46
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Sorba Thomas",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Chris Wood",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Morgan Gibbs-White",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Regan Slater",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ibrahim Sangaré",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Murillo",
+          "ruolo": "Difensore",
+          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#FFA500",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#DD0000",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -5163,157 +5475,313 @@
       }
     },
     {
-      "id": 560664,
+      "id": 560666,
       "comp": "PL",
       "compNome": "Premier League",
-      "data": "2026-12-02T19:30:00Z",
+      "data": "2026-12-02T20:15:00Z",
       "stato": "TIMED",
-      "casa": "Hull City AFC",
-      "trasf": "Nottingham Forest FC",
+      "casa": "Aston Villa FC",
+      "trasf": "Everton FC",
       "score": null,
-      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Konstantinos Tzolakis",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Kieran Dowell",
-            "Sorba Thomas",
-            "Oliver McBurnie",
-            "Ryan John Giles"
+            "Zion Suzuki",
+            "Matty Cash",
+            "Pau Torres",
+            "Tyrone Mings",
+            "Ian Maatsen",
+            "Leon Goretzka",
+            "Boubacar Kamara",
+            "John McGinn",
+            "Alejandro Garnacho",
+            "Tammy Abraham",
+            "Nicolas Jackson"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Matz Sels",
-            "Ola Aina",
-            "Nikola Milenković",
-            "Murillo",
-            "Luca Netz",
-            "Dan Ndoye",
-            "Morgan Gibbs-White",
-            "Ibrahim Sangaré",
-            "Callum Hudson-Odoi",
-            "Chris Wood",
-            "Liam Delap"
+            "Jordan Pickford",
+            "Ainsley Maitland-Niles",
+            "James Tarkowski",
+            "Jarrad Branthwaite",
+            "Vitalii Mykolenko",
+            "Jack Grealish",
+            "James Garner",
+            "Christian Nørgaard",
+            "Brennan Johnson",
+            "Carlos Alcaraz",
+            "Thierno Barry"
           ]
         }
       },
       "prob_1x2": {
-        "1": 28,
-        "X": 32,
-        "2": 40
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 60,
-        "X2": 72,
-        "12": 68,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
+        "MG1-2": 38,
+        "MG1-3": 62,
         "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 48,
-        "X2+O1.5": 56,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 42,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 46
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 30,
+        "GG+O2.5": 40,
+        "1+GG": 25,
+        "2+GG": 15,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Oliver McBurnie",
+          "giocatore": "Tammy Abraham",
           "ruolo": "Attaccante",
-          "prob": 26
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Sorba Thomas",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Chris Wood",
+          "giocatore": "Alejandro Garnacho",
           "ruolo": "Attaccante",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Morgan Gibbs-White",
+          "giocatore": "Jack Grealish",
           "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thierno Barry",
+          "ruolo": "Attaccante",
           "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
+          "giocatore": "Boubacar Kamara",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di interdizione costante a centrocampo",
+          "prob": 45
         },
         {
           "squadra": "casa",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ibrahim Sangaré",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri a centrocampo",
+          "giocatore": "Matty Cash",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in fascia contro Jack Grealish",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Murillo",
+          "giocatore": "James Tarkowski",
           "ruolo": "Difensore",
-          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
-          "prob": 32
+          "motivo": "Falli tattici per arginare la velocità di Abraham",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Nørgaard",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressione fallosa sulla trequarti difensiva",
+          "prob": 42
         }
       ],
       "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 56,
-        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
       },
-      "affidabilita": 72,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#FFA500",
-          "#000000"
+          "#670E36",
+          "#95BFE5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560670,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Newcastle United FC",
+      "trasf": "Manchester United FC",
+      "score": null,
+      "analisi": "Il Newcastle United affronta il Manchester United in un match di Premier League ad alto voltaggio tattico. I padroni di casa puntano sulla spinta del St James' Park e sulla fisicità del tridente offensivo, mentre i Red Devils rispondono con una manovra avvolgente guidata da Bruno Fernandes e Cunha. Ci si attende una gara intensa e aperta, con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Nick Pope",
+            "Valentino Livramento",
+            "Fabian Schär",
+            "Sven Botman",
+            "Lewis Hall",
+            "Joelinton",
+            "Nico Gonzalez",
+            "Joe Willock",
+            "Anthony Elanga",
+            "Yoane Wissa",
+            "Harvey Barnes"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Senne Lammens",
+            "Noussair Mazraoui",
+            "Matthijs de Ligt",
+            "Lisandro Martínez",
+            "Luke Shaw",
+            "Bryan Mbeumo",
+            "Bruno Fernandes",
+            "Carlos Baleba",
+            "Marcus Rashford",
+            "Matheus Cunha",
+            "Joshua Zirkzee"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 48,
+        "1+O2.5": 34,
+        "2+O1.5": 36,
+        "2+O2.5": 26,
+        "1X+O1.5": 54,
+        "X2+O1.5": 46,
+        "1X+GG": 44,
+        "X2+GG": 38,
+        "GG+O2.5": 45,
+        "1+GG": 24,
+        "2+GG": 20,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Yoane Wissa",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Harvey Barnes",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Matheus Cunha",
+          "ruolo": "Attaccante",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bruno Fernandes",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Joelinton",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli ripetuti a metà campo",
+          "prob": 55
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Fabian Schär",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici con Zirkzee",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lisandro Martínez",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri in scivolata",
+          "prob": 50
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlos Baleba",
+          "ruolo": "Centrocampista",
+          "motivo": "Tempismo fallace in mediana",
+          "prob": 48
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Newcastle forte in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#241F20",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#DD0000",
-          "#FFFFFF"
+          "#DA291C",
+          "#FFE500"
         ],
         "pattern": "solid"
       }
@@ -5625,318 +6093,6 @@
       "stemma_trasf": {
         "colori": [
           "#EF0107",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560670,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Newcastle United FC",
-      "trasf": "Manchester United FC",
-      "score": null,
-      "analisi": "Il Newcastle United affronta il Manchester United in un match di Premier League ad alto voltaggio tattico. I padroni di casa puntano sulla spinta del St James' Park e sulla fisicità del tridente offensivo, mentre i Red Devils rispondono con una manovra avvolgente guidata da Bruno Fernandes e Cunha. Ci si attende una gara intensa e aperta, con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Nick Pope",
-            "Valentino Livramento",
-            "Fabian Schär",
-            "Sven Botman",
-            "Lewis Hall",
-            "Joelinton",
-            "Nico Gonzalez",
-            "Joe Willock",
-            "Anthony Elanga",
-            "Yoane Wissa",
-            "Harvey Barnes"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Senne Lammens",
-            "Noussair Mazraoui",
-            "Matthijs de Ligt",
-            "Lisandro Martínez",
-            "Luke Shaw",
-            "Bryan Mbeumo",
-            "Bruno Fernandes",
-            "Carlos Baleba",
-            "Marcus Rashford",
-            "Matheus Cunha",
-            "Joshua Zirkzee"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 28,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 58,
-        "12": 72,
-        "GG": 56,
-        "NG": 44,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 64,
-        "MG3-5": 38,
-        "1+O1.5": 48,
-        "1+O2.5": 34,
-        "2+O1.5": 36,
-        "2+O2.5": 26,
-        "1X+O1.5": 54,
-        "X2+O1.5": 46,
-        "1X+GG": 44,
-        "X2+GG": 38,
-        "GG+O2.5": 45,
-        "1+GG": 24,
-        "2+GG": 20,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Yoane Wissa",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Harvey Barnes",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Matheus Cunha",
-          "ruolo": "Attaccante",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bruno Fernandes",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Joelinton",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli ripetuti a metà campo",
-          "prob": 55
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Fabian Schär",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici con Zirkzee",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lisandro Martínez",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri in scivolata",
-          "prob": 50
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlos Baleba",
-          "ruolo": "Centrocampista",
-          "motivo": "Tempismo fallace in mediana",
-          "prob": 48
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Newcastle forte in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#241F20",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DA291C",
-          "#FFE500"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560666,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Aston Villa FC",
-      "trasf": "Everton FC",
-      "score": null,
-      "analisi": "L'Aston Villa sfrutta il fattore campo grazie a un organico tecnico e verticale, guidato da giocatori di grande qualità come Alejandro Garnacho e Tammy Abraham. L'Everton si presenta con un blocco prudente in 4-4-2, affidandosi all'esperienza di James Tarkowski e alla creatività di Jack Grealish. I duelli sulle fasce saranno decisivi per sbloccare l'incontro a favore dei padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Zion Suzuki",
-            "Matty Cash",
-            "Pau Torres",
-            "Tyrone Mings",
-            "Ian Maatsen",
-            "Leon Goretzka",
-            "Boubacar Kamara",
-            "John McGinn",
-            "Alejandro Garnacho",
-            "Tammy Abraham",
-            "Nicolas Jackson"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jordan Pickford",
-            "Ainsley Maitland-Niles",
-            "James Tarkowski",
-            "Jarrad Branthwaite",
-            "Vitalii Mykolenko",
-            "Jack Grealish",
-            "James Garner",
-            "Christian Nørgaard",
-            "Brennan Johnson",
-            "Carlos Alcaraz",
-            "Thierno Barry"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 60,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 30,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 15,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tammy Abraham",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alejandro Garnacho",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Grealish",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thierno Barry",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Kamara",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi di interdizione costante a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Matty Cash",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in fascia contro Jack Grealish",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "James Tarkowski",
-          "ruolo": "Difensore",
-          "motivo": "Falli tattici per arginare la velocità di Abraham",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Christian Nørgaard",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressione fallosa sulla trequarti difensiva",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Villa superiore in casa con attacco prolifico."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#670E36",
-          "#95BFE5"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -6382,6 +6538,162 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 902605682,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-01T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Inter Milan",
+      "trasf": "Genoa",
+      "score": null,
+      "analisi": "L'Inter Milan affronta il Genoa in Coppa Italia con una rosa profonda e di qualità superiore guidata da Cristian Chivu. I nerazzurri gestiscono il possesso grazie alla qualità in mezzo al campo di Curtis Jones e alla spinta sulle fasce di Federico Dimarco. Il Genoa, con elementi come Djibril Sow e Cody Drameh, prova a chiudere gli spazi in un compatto 4-4-2 ma rischia di subire la pressione offensiva dei padroni di casa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aleksandar Stankovic",
+            "Djed Spence",
+            "Benjamin Pavard",
+            "Alessandro Bastoni",
+            "Federico Dimarco",
+            "Curtis Jones",
+            "Andy Diouf",
+            "Carlos Neves",
+            "Ange-Yoan Bonny",
+            "Cristian Chivu",
+            "Aleksandar Stankovic"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Franz Stolz",
+            "Cody Drameh",
+            "Alessandro Marcandalli",
+            "Alexsandro Amorim de Freitas Filho",
+            "David Puczka",
+            "Franz-Ethan Meichtry",
+            "Djibril Sow",
+            "Daniele Sommariva",
+            "Elias Havel",
+            "Daniele De Rossi",
+            "Franz Stolz"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 65,
+        "X": 22,
+        "2": 13
+      },
+      "mercati_completi": {
+        "1X": 87,
+        "X2": 35,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 79,
+        "O3.5": 21,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 52,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 58,
+        "1+O2.5": 38,
+        "2+O1.5": 11,
+        "2+O2.5": 8,
+        "1X+O1.5": 62,
+        "X2+O1.5": 28,
+        "1X+GG": 40,
+        "X2+GG": 20,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 12,
+        "2+U3.5": 13
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ange-Yoan Bonny",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Curtis Jones",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elias Havel",
+          "ruolo": "Attaccante",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Djibril Sow",
+          "ruolo": "Centrocampista",
+          "prob": 14
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Djed Spence",
+          "ruolo": "Difensore",
+          "motivo": "Duelli veloci sulle fasce contro gli esterni avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Andy Diouf",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Marcandalli",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante degli attaccanti di casa",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Puczka",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento sulle incursioni laterali",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Inter favorita per tasso tecnico, ci si attende un match con almeno due reti totali."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#0000FF",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#0000FF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
