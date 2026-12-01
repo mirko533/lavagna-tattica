@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T16:00:26.559258+00:00",
-  "aggiornato": "2026-12-01T16:00:26.559258+00:00",
+  "updated_at": "2026-12-01T19:43:12.942963+00:00",
+  "aggiornato": "2026-12-01T19:43:12.942963+00:00",
   "matches": [
     {
       "id": 560668,
@@ -315,159 +315,159 @@
       }
     },
     {
-      "id": 560665,
+      "id": 560664,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-02T19:30:00Z",
       "stato": "TIMED",
-      "casa": "Chelsea FC",
-      "trasf": "Crystal Palace FC",
+      "casa": "Hull City AFC",
+      "trasf": "Nottingham Forest FC",
       "score": null,
-      "analisi": "Il Chelsea affronta il Crystal Palace in un derby londinese che promette grande intensità a centrocampo. I Blues possono contare su una rosa profonda e di qualità superiore guidata da Cole Palmer. Il Crystal Palace, ben organizzato tatticamente, si affida alla fisicità di Mateta e alla qualità in mezzo di Wharton. Ci attendiamo una gara aperta con il Chelsea favorito per il controllo del gioco.",
+      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Emiliano Martínez",
-            "Reece James",
-            "Wesley Fofana",
-            "Levi Colwill",
-            "Malo Gusto",
-            "Moisés Caicedo",
-            "Romeo Lavia",
-            "Cole Palmer",
-            "Pedro Neto",
-            "João Pedro",
-            "Danny Welbeck"
+            "Konstantinos Tzolakis",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Kieran Dowell",
+            "Sorba Thomas",
+            "Oliver McBurnie",
+            "Ryan John Giles"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Dean Henderson",
-            "Takehiro Tomiyasu",
-            "Axel Disasi",
-            "Chris Richards",
-            "Tyrick Mitchell",
-            "Ismaïla Sarr",
-            "Adam Wharton",
-            "Jefferson Lerma",
-            "Dwight McNeil",
-            "Eddie Nketiah",
-            "Jean-Philippe Mateta"
+            "Matz Sels",
+            "Ola Aina",
+            "Nikola Milenković",
+            "Murillo",
+            "Luca Netz",
+            "Dan Ndoye",
+            "Morgan Gibbs-White",
+            "Ibrahim Sangaré",
+            "Callum Hudson-Odoi",
+            "Chris Wood",
+            "Liam Delap"
           ]
         }
       },
       "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
+        "1": 28,
+        "X": 32,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
+        "1X": 60,
+        "X2": 72,
+        "12": 68,
         "GG": 52,
         "NG": 48,
         "U1.5": 34,
         "O1.5": 66,
-        "U2.5": 54,
-        "O2.5": 46,
+        "U2.5": 55,
+        "O2.5": 45,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
+        "MG1-2": 42,
+        "MG1-3": 68,
         "MG2-3": 50,
-        "MG2-4": 68,
+        "MG2-4": 62,
         "MG3-5": 38,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 46,
-        "X2+GG": 30,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 48,
+        "X2+O1.5": 56,
+        "1X+GG": 38,
+        "X2+GG": 44,
         "GG+O2.5": 42,
-        "1+GG": 28,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 46
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Cole Palmer",
-          "ruolo": "Centrocampista",
-          "prob": 38
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 26
         },
         {
           "squadra": "casa",
-          "giocatore": "João Pedro",
+          "giocatore": "Sorba Thomas",
           "ruolo": "Attaccante",
-          "prob": 32
+          "prob": 18
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jean-Philippe Mateta",
+          "giocatore": "Chris Wood",
           "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Morgan Gibbs-White",
+          "ruolo": "Centrocampista",
           "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Eddie Nketiah",
-          "ruolo": "Attaccante",
-          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Moisés Caicedo",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi fallosi sistematici per fermare le ripartenze avversarie",
-          "prob": 42
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Romeo Lavia",
+          "giocatore": "Regan Slater",
           "ruolo": "Centrocampista",
-          "motivo": "Duelli intensi a centrocampo contro i mediani ospiti",
-          "prob": 35
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 34
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jefferson Lerma",
+          "giocatore": "Ibrahim Sangaré",
           "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri e gestione fallosa dei duelli con i trequartisti",
-          "prob": 45
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Tyrick Mitchell",
+          "giocatore": "Murillo",
           "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli inserimenti rapidi sulla fascia",
-          "prob": 38
+          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
+          "prob": 32
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive nel match."
+        "esito": "X2+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
       },
-      "affidabilita": 78,
+      "affidabilita": 72,
       "stemma_casa": {
         "colori": [
-          "#034694",
-          "#DB0A5B"
+          "#FFA500",
+          "#000000"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#1B458F",
-          "#C41230"
+          "#DD0000",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     },
     {
@@ -783,471 +783,159 @@
       }
     },
     {
-      "id": 560664,
+      "id": 560665,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-02T19:30:00Z",
       "stato": "TIMED",
-      "casa": "Hull City AFC",
-      "trasf": "Nottingham Forest FC",
+      "casa": "Chelsea FC",
+      "trasf": "Crystal Palace FC",
       "score": null,
-      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "analisi": "Il Chelsea affronta il Crystal Palace in un derby londinese che promette grande intensità a centrocampo. I Blues possono contare su una rosa profonda e di qualità superiore guidata da Cole Palmer. Il Crystal Palace, ben organizzato tatticamente, si affida alla fisicità di Mateta e alla qualità in mezzo di Wharton. Ci attendiamo una gara aperta con il Chelsea favorito per il controllo del gioco.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Konstantinos Tzolakis",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Kieran Dowell",
-            "Sorba Thomas",
-            "Oliver McBurnie",
-            "Ryan John Giles"
+            "Emiliano Martínez",
+            "Reece James",
+            "Wesley Fofana",
+            "Levi Colwill",
+            "Malo Gusto",
+            "Moisés Caicedo",
+            "Romeo Lavia",
+            "Cole Palmer",
+            "Pedro Neto",
+            "João Pedro",
+            "Danny Welbeck"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Matz Sels",
-            "Ola Aina",
-            "Nikola Milenković",
-            "Murillo",
-            "Luca Netz",
-            "Dan Ndoye",
-            "Morgan Gibbs-White",
-            "Ibrahim Sangaré",
-            "Callum Hudson-Odoi",
-            "Chris Wood",
-            "Liam Delap"
+            "Dean Henderson",
+            "Takehiro Tomiyasu",
+            "Axel Disasi",
+            "Chris Richards",
+            "Tyrick Mitchell",
+            "Ismaïla Sarr",
+            "Adam Wharton",
+            "Jefferson Lerma",
+            "Dwight McNeil",
+            "Eddie Nketiah",
+            "Jean-Philippe Mateta"
           ]
         }
       },
       "prob_1x2": {
-        "1": 28,
-        "X": 32,
-        "2": 40
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 60,
-        "X2": 72,
-        "12": 68,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
         "U1.5": 34,
         "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U2.5": 54,
+        "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 48,
-        "X2+O1.5": 56,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 42,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 46
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Oliver McBurnie",
-          "ruolo": "Attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sorba Thomas",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Chris Wood",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Morgan Gibbs-White",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ibrahim Sangaré",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri a centrocampo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Murillo",
-          "ruolo": "Difensore",
-          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 56,
-        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#FFA500",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DD0000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560671,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "AFC Bournemouth",
-      "trasf": "Brighton & Hove Albion FC",
-      "score": null,
-      "analisi": "Il Bournemouth affronta il Brighton in una sfida di Premier League caratterizzata da un grande equilibrio tattico e intensità a centrocampo. I padroni di casa puntano sulla velocità degli esterni, mentre il Brighton risponde con una manovra fluida e organizzata. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Michele Di Gregorio",
-            "Adam Smith",
-            "Antonio Silva",
-            "Bafodé Diakité",
-            "Adrien Truffert",
-            "Lewis Cook",
-            "Tyler Adams",
-            "Alex Scott",
-            "Justin Kluivert",
-            "Evanilson",
-            "Marcus Tavernier"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Bart Verbruggen",
-            "Costinha",
-            "Lewis Dunk",
-            "Olivier Boscagli",
-            "Ferdi Kadıoğlu",
-            "Mats Wieffer",
-            "Matt O'Riley",
-            "Kaoru Mitoma",
-            "Yankubah Minteh",
-            "Georginio Rutter",
-            "Evan Ferguson"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 32,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 68,
-        "X2": 62,
-        "12": 68,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 64,
+        "MG1-2": 40,
+        "MG1-3": 65,
         "MG2-3": 50,
         "MG2-4": 68,
         "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 24,
-        "2+O1.5": 38,
-        "2+O2.5": 20,
-        "1X+O1.5": 48,
-        "X2+O1.5": 45,
-        "1X+GG": 42,
-        "X2+GG": 40,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 18,
-        "2+U3.5": 26
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 46,
+        "X2+GG": 30,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 18
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Evanilson",
-          "ruolo": "Attaccante",
-          "prob": 34
+          "giocatore": "Cole Palmer",
+          "ruolo": "Centrocampista",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Justin Kluivert",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evan Ferguson",
+          "giocatore": "João Pedro",
           "ruolo": "Attaccante",
           "prob": 32
         },
         {
           "squadra": "trasferta",
-          "giocatore": "KaoruMitoma",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Adam Smith",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento delle incursioni di Mitoma sulla fascia",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Tyler Adams",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lewis Dunk",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con Evanilson in area",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mats Wieffer",
-          "ruolo": "Centrocampista",
-          "motivo": "Spigne falli sistematici per interrompere la manovra",
-          "prob": 38
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "GG",
-        "probabilita": 54,
-        "motivazione_breve": "Entrambe le squadre dispongono di reparti offensivi prolifici e difese vulnerabili."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#DA291C",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0057B8",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 560667,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Brentford FC",
-      "trasf": "Arsenal FC",
-      "score": null,
-      "analisi": "Il Brentford affronta l'Arsenal in un derby londinese ad alto voltaggio tattico. I Gunners vantano una rosa superiore e una solidità difensiva notevole guidata da William Saliba e Gabriel Magalhães. I Bees proveranno a sfruttare le ripartenze con Kevin Schade e la fisicità di Thiago in attacco. La profondità della rosa dell'Arsenal dovrebbe comunque fare la differenza nei novanta minuti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Caoimhin Kelleher",
-            "Michael Kayode",
-            "Nathan Collins",
-            "Sepp van den Berg",
-            "Rico Henry",
-            "Vitaly Janelt",
-            "Mathias Jensen",
-            "Mikkel Damsgaard",
-            "Kevin Schade",
-            "Thiago",
-            "Fabio Carvalho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "David Raya",
-            "Ben White",
-            "William Saliba",
-            "Gabriel Magalhães",
-            "Riccardo Calafiori",
-            "Bukayo Saka",
-            "Declan Rice",
-            "Martin Ødegaard",
-            "Eberechi Eze",
-            "Kai Havertz",
-            "Viktor Gyökeres"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 22,
-        "X": 28,
-        "2": 50
-      },
-      "mercati_completi": {
-        "1X": 50,
-        "X2": 78,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 52,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 25,
-        "1+O2.5": 18,
-        "2+O1.5": 48,
-        "2+O2.5": 38,
-        "1X+O1.5": 38,
-        "X2+O1.5": 62,
-        "1X+GG": 34,
-        "X2+GG": 46,
-        "GG+O2.5": 48,
-        "1+GG": 20,
-        "2+GG": 32,
-        "2+U3.5": 44
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "trasferta",
-          "giocatore": "Viktor Gyökeres",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bukayo Saka",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Thiago",
+          "giocatore": "Jean-Philippe Mateta",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
-          "squadra": "casa",
-          "giocatore": "Kevin Schade",
+          "squadra": "trasferta",
+          "giocatore": "Eddie Nketiah",
           "ruolo": "Attaccante",
-          "prob": 24
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Nathan Collins",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 38
+          "giocatore": "Moisés Caicedo",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi fallosi sistematici per fermare le ripartenze avversarie",
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Vitaly Janelt",
+          "giocatore": "Romeo Lavia",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi di contenimento sulla trequarti",
+          "motivo": "Duelli intensi a centrocampo contro i mediani ospiti",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Declan Rice",
+          "giocatore": "Jefferson Lerma",
           "ruolo": "Centrocampista",
-          "motivo": "Speso in interdizione per fermare le ripartenze",
-          "prob": 30
+          "motivo": "Contrasti duri e gestione fallosa dei duelli con i trequartisti",
+          "prob": 45
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ben White",
+          "giocatore": "Tyrick Mitchell",
           "ruolo": "Difensore",
-          "motivo": "Duelli esterni rapidi contro gli esterni di casa",
-          "prob": 27
+          "motivo": "Difficoltà nel contenere gli inserimenti rapidi sulla fascia",
+          "prob": 38
         }
       ],
       "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 62,
-        "motivazione_breve": "Arsenal favorito in trasferta in un match con almeno due reti."
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive nel match."
       },
       "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#E30613",
-          "#FFFFFF"
+          "#034694",
+          "#DB0A5B"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#EF0107",
-          "#FFFFFF"
+          "#1B458F",
+          "#C41230"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -1563,6 +1251,318 @@
       }
     },
     {
+      "id": 560667,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Brentford FC",
+      "trasf": "Arsenal FC",
+      "score": null,
+      "analisi": "Il Brentford affronta l'Arsenal in un derby londinese ad alto voltaggio tattico. I Gunners vantano una rosa superiore e una solidità difensiva notevole guidata da William Saliba e Gabriel Magalhães. I Bees proveranno a sfruttare le ripartenze con Kevin Schade e la fisicità di Thiago in attacco. La profondità della rosa dell'Arsenal dovrebbe comunque fare la differenza nei novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Caoimhin Kelleher",
+            "Michael Kayode",
+            "Nathan Collins",
+            "Sepp van den Berg",
+            "Rico Henry",
+            "Vitaly Janelt",
+            "Mathias Jensen",
+            "Mikkel Damsgaard",
+            "Kevin Schade",
+            "Thiago",
+            "Fabio Carvalho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "David Raya",
+            "Ben White",
+            "William Saliba",
+            "Gabriel Magalhães",
+            "Riccardo Calafiori",
+            "Bukayo Saka",
+            "Declan Rice",
+            "Martin Ødegaard",
+            "Eberechi Eze",
+            "Kai Havertz",
+            "Viktor Gyökeres"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 50,
+        "X2": 78,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 25,
+        "1+O2.5": 18,
+        "2+O1.5": 48,
+        "2+O2.5": 38,
+        "1X+O1.5": 38,
+        "X2+O1.5": 62,
+        "1X+GG": 34,
+        "X2+GG": 46,
+        "GG+O2.5": 48,
+        "1+GG": 20,
+        "2+GG": 32,
+        "2+U3.5": 44
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "trasferta",
+          "giocatore": "Viktor Gyökeres",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bukayo Saka",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Thiago",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kevin Schade",
+          "ruolo": "Attaccante",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Nathan Collins",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Vitaly Janelt",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di contenimento sulla trequarti",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Declan Rice",
+          "ruolo": "Centrocampista",
+          "motivo": "Speso in interdizione per fermare le ripartenze",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ben White",
+          "ruolo": "Difensore",
+          "motivo": "Duelli esterni rapidi contro gli esterni di casa",
+          "prob": 27
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "Arsenal favorito in trasferta in un match con almeno due reti."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#EF0107",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560671,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "AFC Bournemouth",
+      "trasf": "Brighton & Hove Albion FC",
+      "score": null,
+      "analisi": "Il Bournemouth affronta il Brighton in una sfida di Premier League caratterizzata da un grande equilibrio tattico e intensità a centrocampo. I padroni di casa puntano sulla velocità degli esterni, mentre il Brighton risponde con una manovra fluida e organizzata. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Michele Di Gregorio",
+            "Adam Smith",
+            "Antonio Silva",
+            "Bafodé Diakité",
+            "Adrien Truffert",
+            "Lewis Cook",
+            "Tyler Adams",
+            "Alex Scott",
+            "Justin Kluivert",
+            "Evanilson",
+            "Marcus Tavernier"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Bart Verbruggen",
+            "Costinha",
+            "Lewis Dunk",
+            "Olivier Boscagli",
+            "Ferdi Kadıoğlu",
+            "Mats Wieffer",
+            "Matt O'Riley",
+            "Kaoru Mitoma",
+            "Yankubah Minteh",
+            "Georginio Rutter",
+            "Evan Ferguson"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 68,
+        "X2": 62,
+        "12": 68,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 50,
+        "MG2-4": 68,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 24,
+        "2+O1.5": 38,
+        "2+O2.5": 20,
+        "1X+O1.5": 48,
+        "X2+O1.5": 45,
+        "1X+GG": 42,
+        "X2+GG": 40,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Evanilson",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Justin Kluivert",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evan Ferguson",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "KaoruMitoma",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Adam Smith",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento delle incursioni di Mitoma sulla fascia",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tyler Adams",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lewis Dunk",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con Evanilson in area",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mats Wieffer",
+          "ruolo": "Centrocampista",
+          "motivo": "Spigne falli sistematici per interrompere la manovra",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "GG",
+        "probabilita": 54,
+        "motivazione_breve": "Entrambe le squadre dispongono di reparti offensivi prolifici e difese vulnerabili."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#DA291C",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0057B8",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 564857,
       "comp": "PD",
       "compNome": "La Liga",
@@ -1716,1099 +1716,6 @@
           "#ffffff"
         ],
         "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555115,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Grêmio FBPA",
-      "trasf": "Mirassol FC",
-      "score": null,
-      "analisi": "Il Grêmio arriva a questa sfida forte di un rendimento interno costante, puntando sull'esperienza difensiva di Kannemann e la creatività di Tetê. Il Mirassol, squadra organizzata e ostica in trasferta, cercherà di limitare i danni con un blocco basso guidato da Alex Muralha e ripartenze affidate a Shaylon. Il duello a centrocampo tra Villasanti e Lucas Mugni sarà determinante per il controllo del ritmo di gioco, con i padroni di casa favoriti dal fattore campo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Weverton",
-            "Marcos Rocha",
-            "Walter Kannemann",
-            "Fabián Balbuena",
-            "Marlon",
-            "Mathías Villasanti",
-            "Dodi",
-            "Felipe Carballo",
-            "Tetê",
-            "José Enamorado",
-            "Caio Paulista"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Alex Muralha",
-            "Daniel Borges",
-            "Luiz Fernando",
-            "Willian Machado",
-            "Victor Luis",
-            "Gabriel",
-            "Shaylon",
-            "Lucas Mugni",
-            "Chico",
-            "Alesson",
-            "Carlos Eduardo"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 64,
-        "X": 22,
-        "2": 14
-      },
-      "mercati_completi": {
-        "1X": 86,
-        "X2": 36,
-        "12": 78,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 38,
-        "MG3-5": 21,
-        "1+O1.5": 52,
-        "1+O2.5": 38,
-        "2+O1.5": 10,
-        "2+O2.5": 7,
-        "1X+O1.5": 65,
-        "X2+O1.5": 25,
-        "1X+GG": 40,
-        "X2+GG": 20,
-        "GG+O2.5": 35,
-        "1+GG": 30,
-        "2+GG": 8,
-        "2+U3.5": 12
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tetê",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Caio Paulista",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alesson",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Shaylon",
-          "ruolo": "Centrocampista",
-          "prob": 15
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Walter Kannemann",
-          "ruolo": "Difensore",
-          "motivo": "Intervento irruento in marcatura preventiva",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mathías Villasanti",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico per interrompere ripartenza",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Luiz Fernando",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Daniel Borges",
-          "ruolo": "Difensore",
-          "motivo": "Fallo sistematico sull'esterno d'attacco",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Grêmio superiore tecnicamente e molto solido tra le mura amiche."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#00AEEF",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFD700",
-          "#008000"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555111,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "EC Bahia",
-      "trasf": "CA Mineiro",
-      "score": null,
-      "analisi": "L'EC Bahia affronta il CA Mineiro in un match cruciale per le posizioni di vertice, puntando sulla solidità interna e sulla creatività di Éverton Ribeiro a centrocampo. Il CA Mineiro risponde con una rosa di grande qualità tecnica, guidata dall'estro di Gustavo Scarpa e dalla finalizzazione di Mateo Cassierra. Entrambe le squadre prediligono un calcio propositivo, il che suggerisce una partita aperta con frequenti ribaltamenti di fronte e duelli fisici sulla mediana.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Ronaldo",
-            "Román Gómez",
-            "Kanu",
-            "David Duarte",
-            "Luciano Juba",
-            "Caio Alexandre",
-            "Jean Lucas",
-            "Éverton Ribeiro",
-            "Ademir Santos",
-            "Willian José",
-            "Everaldo"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Everson",
-            "Ángelo Preciado",
-            "Lyanco",
-            "Vitor Hugo",
-            "Renan Lodi",
-            "Alan Franco",
-            "Maycon",
-            "Gustavo Scarpa",
-            "Reinier",
-            "Igor Gomes",
-            "Mateo Cassierra"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 34,
-        "X": 31,
-        "2": 35
-      },
-      "mercati_completi": {
-        "1X": 65,
-        "X2": 66,
-        "12": 69,
-        "GG": 58,
-        "NG": 42,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 48,
-        "O2.5": 52,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 46,
-        "MG3-5": 22,
-        "1+O1.5": 26,
-        "1+O2.5": 18,
-        "2+O1.5": 27,
-        "2+O2.5": 19,
-        "1X+O1.5": 48,
-        "X2+O1.5": 49,
-        "1X+GG": 44,
-        "X2+GG": 45,
-        "GG+O2.5": 42,
-        "1+GG": 22,
-        "2+GG": 23,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Willian José",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Everaldo",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mateo Cassierra",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Gustavo Scarpa",
-          "ruolo": "Centrocampista",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Kanu",
-          "ruolo": "Difensore",
-          "motivo": "Intervento tattico per fermare contropiede",
-          "prob": 25
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Caio Alexandre",
-          "ruolo": "Centrocampista",
-          "motivo": "Eccesso di foga nel pressing",
-          "prob": 20
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lyanco",
-          "ruolo": "Difensore",
-          "motivo": "Gioco scorretto su inserimento avversario",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alan Franco",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "GG",
-        "probabilita": 58,
-        "motivazione_breve": "Entrambe le squadre dispongono di attacchi prolifici e difese non sempre ermetiche."
-      },
-      "affidabilita": 68,
-      "stemma_casa": {
-        "colori": [
-          "#005696",
-          "#ED1C24"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555117,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Clube do Remo",
-      "trasf": "SC Corinthians Paulista",
-      "score": null,
-      "analisi": "Il Clube do Remo affronta il blasonato SC Corinthians Paulista in una sfida chiave di Serie A brasiliana. I padroni di casa fanno affidamento sul fattore campo e su una mediana fisica guidata da Víctor Cantillo. Il Corinthians risponde con la qualità tecnica di Rodrigo Garro e la stella Jesse Lingard sulla trequarti. Ci si attende una gara tattica ma con diverse opportunità da rete per entrambe le compagini.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Marcelo Rangel",
-            "Yago Pikachu",
-            "Marllon",
-            "Léo Andrade",
-            "Braian Cufré",
-            "Víctor Cantillo",
-            "Zé Ricardo",
-            "Panagiotis Tachtsidis",
-            "Gabriel Taliari",
-            "Kayki",
-            "Marcelinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Hugo Souza",
-            "Matheuzinho",
-            "André Ramalho",
-            "Raniele",
-            "Bidu",
-            "Alex Santana",
-            "Charles",
-            "André Carrillo",
-            "Rodrigo Garro",
-            "Jesse Lingard",
-            "Zakaria Labyad"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 31,
-        "2": 31
-      },
-      "mercati_completi": {
-        "1X": 69,
-        "X2": 62,
-        "12": 69,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 31,
-        "1+O2.5": 22,
-        "2+O1.5": 26,
-        "2+O2.5": 19,
-        "1X+O1.5": 48,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 37,
-        "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Taliari",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kayki",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Garro",
-          "ruolo": "Centrocampista",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jesse Lingard",
-          "ruolo": "Centrocampista",
-          "prob": 30
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Víctor Cantillo",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri in mediana per arginare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Braian Cufré",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti sugli esterni contro i trequartisti ospiti",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Raniele",
-          "ruolo": "Centrocampista",
-          "motivo": "Spesi falli tattici per fermare le transizioni offensive",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "André Ramalho",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi al limite dell'area di rigore",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Il Remo sfrutta il fattore campo in un match con almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#003366",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555113,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Cruzeiro EC",
-      "trasf": "SC Internacional",
-      "score": null,
-      "analisi": "Il Cruzeiro arriva a questa sfida di fine stagione con un rendimento interno molto solido, trascinato dalla creatività di Matheus Pereira e dalla solidità difensiva di Fabrício Bruno. L'Internacional, guidato dall'esperienza di Alan Patrick, predilige una fase di possesso palla ragionata ma fatica spesso a mantenere la porta inviolata nelle trasferte più impegnative. Il duello tattico si deciderà a centrocampo, dove la fisicità di Lucas Romero dovrà arginare le geometrie di Thiago Maia.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Cássio",
-            "William",
-            "Fabrício Bruno",
-            "João Marcelo",
-            "Matías Viña",
-            "Lucas Romero",
-            "Matheus Henrique",
-            "Matheus Pereira",
-            "Luis Sinisterra",
-            "Gabriel Pec",
-            "Kaio Jorge"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Sergio Rochet",
-            "Bruno Gomes",
-            "Guillermo Maripán",
-            "Félix Torres",
-            "Alexandro Bernabei",
-            "Thiago Maia",
-            "Bruno Henrique",
-            "Niclas Eliasson",
-            "Alan Patrick",
-            "Paulinho",
-            "Antonio Sanabria"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 25,
-        "O1.5": 75,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 78,
-        "MG2-3": 50,
-        "MG2-4": 48,
-        "MG3-5": 20,
-        "1+O1.5": 35,
-        "1+O2.5": 25,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 55,
-        "X2+O1.5": 45,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 30,
-        "1+GG": 28,
-        "2+GG": 20,
-        "2+U3.5": 22
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Matheus Pereira",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kaio Jorge",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Antonio Sanabria",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alan Patrick",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Lucas Romero",
-          "ruolo": "Centrocampista",
-          "motivo": "Interruzione di contropiede sistematico",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "William",
-          "ruolo": "Difensore",
-          "motivo": "Eccesso di foga nei contrasti sulla fascia",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thiago Maia",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Guillermo Maripán",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 55,
-        "motivazione_breve": "Cruzeiro favorito in casa; attacchi prolifici suggeriscono almeno due reti."
-      },
-      "affidabilita": 70,
-      "stemma_casa": {
-        "colori": [
-          "#005BA3",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E20E0E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555119,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "CR Vasco da Gama",
-      "trasf": "EC Vitória",
-      "score": null,
-      "analisi": "Il CR Vasco da Gama affronta l'EC Vitória in una sfida cruciale del campionato brasiliano. I padroni di casa puntano sul fattore campo e su una maggiore solidità difensiva per imporre il proprio ritmo. Gli ospiti, guidati da un blocco compatto, cercheranno di sfruttare le ripartenze rapide per sorprendere la retroguardia avversaria. Ci si attende una gara tatticamente intensa e decisa dai dettagli nei duelli a centrocampo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Léo Jardim",
-            "Paulo Henrique",
-            "Carlos Cuesta",
-            "Lucas Piton",
-            "Robert",
-            "Tchê Tchê",
-            "Thiago Mendes",
-            "Jair",
-            "David",
-            "Cuiabano",
-            "Gustavinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Lucas Arcanjo",
-            "Neris",
-            "Camutanga",
-            "Luan Cândido",
-            "Jamerson",
-            "Matheusinho",
-            "Ronald",
-            "Marinho",
-            "Carlos Eduardo",
-            "João Marques",
-            "Claudinho"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 52,
-        "X": 28,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 48,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 42,
-        "1+O2.5": 26,
-        "2+O1.5": 18,
-        "2+O2.5": 11,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 32,
-        "GG+O2.5": 40,
-        "1+GG": 28,
-        "2+GG": 16,
-        "2+U3.5": 19
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "David",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gustavinho",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marinho",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlos Eduardo",
-          "ruolo": "Attaccante",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tchê Tchê",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jair",
-          "ruolo": "Centrocampista",
-          "motivo": "Molteplici falli tattici nella zona mediana",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Neris",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti di casa",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamerson",
-          "ruolo": "Difensore",
-          "motivo": "Ritardo nei interventi sugli esterni offensivi avversari",
-          "prob": 40
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Vasco favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "diagonal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FF0000",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555110,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "CA Paranaense",
-      "trasf": "São Paulo FC",
-      "score": null,
-      "analisi": "Il CA Paranaense affronta il São Paulo FC in un match di Serie A caratterizzato da un grande equilibrio tattico e difensivo. I padroni di casa sfruttano il fattore campo e la solidità del proprio 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2. Ci si attende una partita bloccata a centrocampo, con poche occasioni nitide e una forte attenzione alla fase difensiva da parte di entrambe le compagini.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Santos",
-            "Gastón Benavídez",
-            "Carlos Terán",
-            "Lucas Esquivel",
-            "Gilberto",
-            "Bruno Zapelli",
-            "Juan Portilla",
-            "Jádson",
-            "Stiven Mendoza",
-            "Dudu",
-            "Chiqueti"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Rafael",
-            "João Pedro",
-            "Robert Arboleda",
-            "Iago Borduchi",
-            "Wendell",
-            "Marcos Antônio",
-            "Damian Bobadilla",
-            "Pablo Maia",
-            "Cauly",
-            "Danielzinho",
-            "Cédric"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 33,
-        "2": 25
-      },
-      "mercati_completi": {
-        "1X": 75,
-        "X2": 58,
-        "12": 67,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 20,
-        "2+O2.5": 14,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 45,
-        "1+GG": 24,
-        "2+GG": 18,
-        "2+U3.5": 23
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Bruno Zapelli",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Stiven Mendoza",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cauly",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Damian Bobadilla",
-          "ruolo": "Centrocampista",
-          "prob": 20
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Juan Portilla",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Carlos Terán",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Pablo Maia",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese tattiche per argonare la trequarti avversaria",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Iago Borduchi",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti frequenti sugli esterni",
-          "prob": 38
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Paranaense favorito in casa in una gara da almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#E20613",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFFFFF",
-          "#FF0000",
-          "#000000"
-        ],
-        "pattern": "horizontal"
-      }
-    },
-    {
-      "id": 555116,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "SE Palmeiras",
-      "trasf": "Coritiba FBC",
-      "score": null,
-      "analisi": "Il Palmeiras arriva a questa sfida con un rendimento interno dominante, sfruttando la velocità di Jhon Arias e la finalizzazione di Vítor Roque. Il Coritiba FBC fatica storicamente in trasferta contro le big, puntando su una difesa bassa guidata da Rodrigo Moledo e sulle ripartenze di Keno. Il duello a centrocampo tra Andreas Pereira e Sebastián Gómez sarà decisivo per il controllo del ritmo di gioco.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Carlos Miguel",
-            "Khellven",
-            "Gustavo Gómez",
-            "Murilo Cerqueira",
-            "Joaquín Piquerez",
-            "Marlon Freitas",
-            "Andreas Pereira",
-            "Lucas Evangelista",
-            "Felipe Anderson",
-            "Vítor Roque",
-            "Jhon Arias"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Keiller",
-            "Fabricio Bustos",
-            "Rodrigo Moledo",
-            "Bruno Melo",
-            "Felipe Jonatan",
-            "Sebastián Gómez",
-            "Nicolas Fonseca",
-            "Vini Paulista",
-            "Josué",
-            "Keno",
-            "Rodrigo Rodrigues"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 72,
-        "X": 18,
-        "2": 10
-      },
-      "mercati_completi": {
-        "1X": 90,
-        "X2": 28,
-        "12": 82,
-        "GG": 45,
-        "NG": 55,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 48,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 45,
-        "MG3-5": 35,
-        "1+O1.5": 65,
-        "1+O2.5": 52,
-        "2+O1.5": 8,
-        "2+O2.5": 5,
-        "1X+O1.5": 78,
-        "X2+O1.5": 20,
-        "1X+GG": 40,
-        "X2+GG": 15,
-        "GG+O2.5": 40,
-        "1+GG": 35,
-        "2+GG": 8,
-        "2+U3.5": 7
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Vítor Roque",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jhon Arias",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Rodrigues",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Keno",
-          "ruolo": "Attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Gustavo Gómez",
-          "ruolo": "Difensore",
-          "motivo": "Intervento tattico su ripartenza",
-          "prob": 25
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Marlon Freitas",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo sistematico a centrocampo",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Moledo",
-          "ruolo": "Difensore",
-          "motivo": "Fallo su inserimento centrale",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sebastián Gómez",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste o ostruzionismo",
-          "prob": 28
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Palmeiras superiore tecnicamente e molto solido tra le mura amiche."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#006437",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#008040",
-          "#FFFFFF"
-        ],
-        "pattern": "horizontal"
       }
     },
     {
@@ -3280,6 +2187,1099 @@
       }
     },
     {
+      "id": 555110,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "CA Paranaense",
+      "trasf": "São Paulo FC",
+      "score": null,
+      "analisi": "Il CA Paranaense affronta il São Paulo FC in un match di Serie A caratterizzato da un grande equilibrio tattico e difensivo. I padroni di casa sfruttano il fattore campo e la solidità del proprio 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2. Ci si attende una partita bloccata a centrocampo, con poche occasioni nitide e una forte attenzione alla fase difensiva da parte di entrambe le compagini.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Santos",
+            "Gastón Benavídez",
+            "Carlos Terán",
+            "Lucas Esquivel",
+            "Gilberto",
+            "Bruno Zapelli",
+            "Juan Portilla",
+            "Jádson",
+            "Stiven Mendoza",
+            "Dudu",
+            "Chiqueti"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Rafael",
+            "João Pedro",
+            "Robert Arboleda",
+            "Iago Borduchi",
+            "Wendell",
+            "Marcos Antônio",
+            "Damian Bobadilla",
+            "Pablo Maia",
+            "Cauly",
+            "Danielzinho",
+            "Cédric"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 50,
+        "NG": 50,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 14,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 45,
+        "1+GG": 24,
+        "2+GG": 18,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bruno Zapelli",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Stiven Mendoza",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Cauly",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Damian Bobadilla",
+          "ruolo": "Centrocampista",
+          "prob": 20
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Juan Portilla",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Carlos Terán",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Pablo Maia",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese tattiche per argonare la trequarti avversaria",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Iago Borduchi",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti frequenti sugli esterni",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Paranaense favorito in casa in una gara da almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#E20613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#FF0000",
+          "#000000"
+        ],
+        "pattern": "horizontal"
+      }
+    },
+    {
+      "id": 555116,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "SE Palmeiras",
+      "trasf": "Coritiba FBC",
+      "score": null,
+      "analisi": "Il Palmeiras arriva a questa sfida con un rendimento interno dominante, sfruttando la velocità di Jhon Arias e la finalizzazione di Vítor Roque. Il Coritiba FBC fatica storicamente in trasferta contro le big, puntando su una difesa bassa guidata da Rodrigo Moledo e sulle ripartenze di Keno. Il duello a centrocampo tra Andreas Pereira e Sebastián Gómez sarà decisivo per il controllo del ritmo di gioco.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Carlos Miguel",
+            "Khellven",
+            "Gustavo Gómez",
+            "Murilo Cerqueira",
+            "Joaquín Piquerez",
+            "Marlon Freitas",
+            "Andreas Pereira",
+            "Lucas Evangelista",
+            "Felipe Anderson",
+            "Vítor Roque",
+            "Jhon Arias"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Keiller",
+            "Fabricio Bustos",
+            "Rodrigo Moledo",
+            "Bruno Melo",
+            "Felipe Jonatan",
+            "Sebastián Gómez",
+            "Nicolas Fonseca",
+            "Vini Paulista",
+            "Josué",
+            "Keno",
+            "Rodrigo Rodrigues"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 72,
+        "X": 18,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 90,
+        "X2": 28,
+        "12": 82,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 48,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 45,
+        "MG3-5": 35,
+        "1+O1.5": 65,
+        "1+O2.5": 52,
+        "2+O1.5": 8,
+        "2+O2.5": 5,
+        "1X+O1.5": 78,
+        "X2+O1.5": 20,
+        "1X+GG": 40,
+        "X2+GG": 15,
+        "GG+O2.5": 40,
+        "1+GG": 35,
+        "2+GG": 8,
+        "2+U3.5": 7
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Vítor Roque",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jhon Arias",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Rodrigues",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Keno",
+          "ruolo": "Attaccante",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Gustavo Gómez",
+          "ruolo": "Difensore",
+          "motivo": "Intervento tattico su ripartenza",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Marlon Freitas",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo sistematico a centrocampo",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Moledo",
+          "ruolo": "Difensore",
+          "motivo": "Fallo su inserimento centrale",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sebastián Gómez",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste o ostruzionismo",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 65,
+        "motivazione_breve": "Palmeiras superiore tecnicamente e molto solido tra le mura amiche."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#006437",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#008040",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      }
+    },
+    {
+      "id": 555117,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Clube do Remo",
+      "trasf": "SC Corinthians Paulista",
+      "score": null,
+      "analisi": "Il Clube do Remo affronta il blasonato SC Corinthians Paulista in una sfida chiave di Serie A brasiliana. I padroni di casa fanno affidamento sul fattore campo e su una mediana fisica guidata da Víctor Cantillo. Il Corinthians risponde con la qualità tecnica di Rodrigo Garro e la stella Jesse Lingard sulla trequarti. Ci si attende una gara tattica ma con diverse opportunità da rete per entrambe le compagini.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Marcelo Rangel",
+            "Yago Pikachu",
+            "Marllon",
+            "Léo Andrade",
+            "Braian Cufré",
+            "Víctor Cantillo",
+            "Zé Ricardo",
+            "Panagiotis Tachtsidis",
+            "Gabriel Taliari",
+            "Kayki",
+            "Marcelinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Hugo Souza",
+            "Matheuzinho",
+            "André Ramalho",
+            "Raniele",
+            "Bidu",
+            "Alex Santana",
+            "Charles",
+            "André Carrillo",
+            "Rodrigo Garro",
+            "Jesse Lingard",
+            "Zakaria Labyad"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 31,
+        "2": 31
+      },
+      "mercati_completi": {
+        "1X": 69,
+        "X2": 62,
+        "12": 69,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 31,
+        "1+O2.5": 22,
+        "2+O1.5": 26,
+        "2+O2.5": 19,
+        "1X+O1.5": 48,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 37,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Gabriel Taliari",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kayki",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Garro",
+          "ruolo": "Centrocampista",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jesse Lingard",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Víctor Cantillo",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri in mediana per arginare le ripartenze avversarie",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Braian Cufré",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti sugli esterni contro i trequartisti ospiti",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Raniele",
+          "ruolo": "Centrocampista",
+          "motivo": "Spesi falli tattici per fermare le transizioni offensive",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "André Ramalho",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti vigorosi al limite dell'area di rigore",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Il Remo sfrutta il fattore campo in un match con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#003366",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555113,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Cruzeiro EC",
+      "trasf": "SC Internacional",
+      "score": null,
+      "analisi": "Il Cruzeiro arriva a questa sfida di fine stagione con un rendimento interno molto solido, trascinato dalla creatività di Matheus Pereira e dalla solidità difensiva di Fabrício Bruno. L'Internacional, guidato dall'esperienza di Alan Patrick, predilige una fase di possesso palla ragionata ma fatica spesso a mantenere la porta inviolata nelle trasferte più impegnative. Il duello tattico si deciderà a centrocampo, dove la fisicità di Lucas Romero dovrà arginare le geometrie di Thiago Maia.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Cássio",
+            "William",
+            "Fabrício Bruno",
+            "João Marcelo",
+            "Matías Viña",
+            "Lucas Romero",
+            "Matheus Henrique",
+            "Matheus Pereira",
+            "Luis Sinisterra",
+            "Gabriel Pec",
+            "Kaio Jorge"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Sergio Rochet",
+            "Bruno Gomes",
+            "Guillermo Maripán",
+            "Félix Torres",
+            "Alexandro Bernabei",
+            "Thiago Maia",
+            "Bruno Henrique",
+            "Niclas Eliasson",
+            "Alan Patrick",
+            "Paulinho",
+            "Antonio Sanabria"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 48,
+        "MG3-5": 20,
+        "1+O1.5": 35,
+        "1+O2.5": 25,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 55,
+        "X2+O1.5": 45,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 30,
+        "1+GG": 28,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Matheus Pereira",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kaio Jorge",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Sanabria",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alan Patrick",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Lucas Romero",
+          "ruolo": "Centrocampista",
+          "motivo": "Interruzione di contropiede sistematico",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "William",
+          "ruolo": "Difensore",
+          "motivo": "Eccesso di foga nei contrasti sulla fascia",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thiago Maia",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Guillermo Maripán",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Cruzeiro favorito in casa; attacchi prolifici suggeriscono almeno due reti."
+      },
+      "affidabilita": 70,
+      "stemma_casa": {
+        "colori": [
+          "#005BA3",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E20E0E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555119,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "CR Vasco da Gama",
+      "trasf": "EC Vitória",
+      "score": null,
+      "analisi": "Il CR Vasco da Gama affronta l'EC Vitória in una sfida cruciale del campionato brasiliano. I padroni di casa puntano sul fattore campo e su una maggiore solidità difensiva per imporre il proprio ritmo. Gli ospiti, guidati da un blocco compatto, cercheranno di sfruttare le ripartenze rapide per sorprendere la retroguardia avversaria. Ci si attende una gara tatticamente intensa e decisa dai dettagli nei duelli a centrocampo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Léo Jardim",
+            "Paulo Henrique",
+            "Carlos Cuesta",
+            "Lucas Piton",
+            "Robert",
+            "Tchê Tchê",
+            "Thiago Mendes",
+            "Jair",
+            "David",
+            "Cuiabano",
+            "Gustavinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Lucas Arcanjo",
+            "Neris",
+            "Camutanga",
+            "Luan Cândido",
+            "Jamerson",
+            "Matheusinho",
+            "Ronald",
+            "Marinho",
+            "Carlos Eduardo",
+            "João Marques",
+            "Claudinho"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 28,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 48,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 42,
+        "1+O2.5": 26,
+        "2+O1.5": 18,
+        "2+O2.5": 11,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 32,
+        "GG+O2.5": 40,
+        "1+GG": 28,
+        "2+GG": 16,
+        "2+U3.5": 19
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "David",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Gustavinho",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marinho",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlos Eduardo",
+          "ruolo": "Attaccante",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tchê Tchê",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jair",
+          "ruolo": "Centrocampista",
+          "motivo": "Molteplici falli tattici nella zona mediana",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Neris",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti di casa",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jamerson",
+          "ruolo": "Difensore",
+          "motivo": "Ritardo nei interventi sugli esterni offensivi avversari",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 42,
+        "motivazione_breve": "Vasco favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "diagonal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 555115,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Grêmio FBPA",
+      "trasf": "Mirassol FC",
+      "score": null,
+      "analisi": "Il Grêmio arriva a questa sfida forte di un rendimento interno costante, puntando sull'esperienza difensiva di Kannemann e la creatività di Tetê. Il Mirassol, squadra organizzata e ostica in trasferta, cercherà di limitare i danni con un blocco basso guidato da Alex Muralha e ripartenze affidate a Shaylon. Il duello a centrocampo tra Villasanti e Lucas Mugni sarà determinante per il controllo del ritmo di gioco, con i padroni di casa favoriti dal fattore campo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Weverton",
+            "Marcos Rocha",
+            "Walter Kannemann",
+            "Fabián Balbuena",
+            "Marlon",
+            "Mathías Villasanti",
+            "Dodi",
+            "Felipe Carballo",
+            "Tetê",
+            "José Enamorado",
+            "Caio Paulista"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alex Muralha",
+            "Daniel Borges",
+            "Luiz Fernando",
+            "Willian Machado",
+            "Victor Luis",
+            "Gabriel",
+            "Shaylon",
+            "Lucas Mugni",
+            "Chico",
+            "Alesson",
+            "Carlos Eduardo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 64,
+        "X": 22,
+        "2": 14
+      },
+      "mercati_completi": {
+        "1X": 86,
+        "X2": 36,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 38,
+        "MG3-5": 21,
+        "1+O1.5": 52,
+        "1+O2.5": 38,
+        "2+O1.5": 10,
+        "2+O2.5": 7,
+        "1X+O1.5": 65,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 20,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 8,
+        "2+U3.5": 12
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tetê",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Caio Paulista",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alesson",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Shaylon",
+          "ruolo": "Centrocampista",
+          "prob": 15
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Walter Kannemann",
+          "ruolo": "Difensore",
+          "motivo": "Intervento irruento in marcatura preventiva",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mathías Villasanti",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico per interrompere ripartenza",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luiz Fernando",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniel Borges",
+          "ruolo": "Difensore",
+          "motivo": "Fallo sistematico sull'esterno d'attacco",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Grêmio superiore tecnicamente e molto solido tra le mura amiche."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00AEEF",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFD700",
+          "#008000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555111,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "EC Bahia",
+      "trasf": "CA Mineiro",
+      "score": null,
+      "analisi": "L'EC Bahia affronta il CA Mineiro in un match cruciale per le posizioni di vertice, puntando sulla solidità interna e sulla creatività di Éverton Ribeiro a centrocampo. Il CA Mineiro risponde con una rosa di grande qualità tecnica, guidata dall'estro di Gustavo Scarpa e dalla finalizzazione di Mateo Cassierra. Entrambe le squadre prediligono un calcio propositivo, il che suggerisce una partita aperta con frequenti ribaltamenti di fronte e duelli fisici sulla mediana.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Ronaldo",
+            "Román Gómez",
+            "Kanu",
+            "David Duarte",
+            "Luciano Juba",
+            "Caio Alexandre",
+            "Jean Lucas",
+            "Éverton Ribeiro",
+            "Ademir Santos",
+            "Willian José",
+            "Everaldo"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Everson",
+            "Ángelo Preciado",
+            "Lyanco",
+            "Vitor Hugo",
+            "Renan Lodi",
+            "Alan Franco",
+            "Maycon",
+            "Gustavo Scarpa",
+            "Reinier",
+            "Igor Gomes",
+            "Mateo Cassierra"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 34,
+        "X": 31,
+        "2": 35
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 66,
+        "12": 69,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 46,
+        "MG3-5": 22,
+        "1+O1.5": 26,
+        "1+O2.5": 18,
+        "2+O1.5": 27,
+        "2+O2.5": 19,
+        "1X+O1.5": 48,
+        "X2+O1.5": 49,
+        "1X+GG": 44,
+        "X2+GG": 45,
+        "GG+O2.5": 42,
+        "1+GG": 22,
+        "2+GG": 23,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Willian José",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Everaldo",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mateo Cassierra",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Gustavo Scarpa",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Kanu",
+          "ruolo": "Difensore",
+          "motivo": "Intervento tattico per fermare contropiede",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Caio Alexandre",
+          "ruolo": "Centrocampista",
+          "motivo": "Eccesso di foga nel pressing",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lyanco",
+          "ruolo": "Difensore",
+          "motivo": "Gioco scorretto su inserimento avversario",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alan Franco",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 22
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "GG",
+        "probabilita": 58,
+        "motivazione_breve": "Entrambe le squadre dispongono di attacchi prolifici e difese non sempre ermetiche."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#005696",
+          "#ED1C24"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 560662,
       "comp": "PL",
       "compNome": "Premier League",
@@ -3433,6 +3433,162 @@
           "#000000"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 902547821,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-04T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Pisa",
+      "trasf": "Sampdoria",
+      "score": null,
+      "analisi": "Il Pisa affronta la Sampdoria in un match di Serie B molto equilibrato, caratterizzato da grande densità a centrocampo e duelli fisici sulle fasce. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla vena realizzativa dei propri attaccanti, mentre la Sampdoria risponde con una retroguardia solida e ripartenze veloci. Ci si attende una gara tattica ma aperta a diverse soluzioni offensive.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Adrian Šemper",
+            "Alessandro Confente",
+            "Antonio Caracciolo",
+            "Arturo Calabresi",
+            "Andrea Primasso",
+            "Ante Vuković",
+            "Emanuele Rao",
+            "Daniel Denoon",
+            "Andrea Petagna",
+            "Adrian Šemper",
+            "Arturo Calabresi"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alex Ferrari",
+            "Alessandro Di Pardo",
+            "Bjorn Meijer",
+            "Alessandro Bellemo",
+            "Antonin Barak",
+            "Antoine Makoumbou",
+            "Antonino La Gumina",
+            "Bernardo Corradi",
+            "Alberico Evani",
+            "Andrey Nikolaev Krastev",
+            "Alex Ferrari"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 40,
+        "1+O2.5": 28,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 42,
+        "X2+GG": 38,
+        "GG+O2.5": 42,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andrea Petagna",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Emanuele Rao",
+          "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonino La Gumina",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonin Barak",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Antonio Caracciolo",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi ripetuti su rapidi contropiede avversari",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Arturo Calabresi",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri lungo la fascia laterale",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Bellemo",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per interrompere la manovra centrale",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alex Ferrari",
+          "ruolo": "Difensore",
+          "motivo": "Tempistiche di intervento errate contro i centravanti",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 40,
+        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#0055A5"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#002B49",
+          "#FF0000"
+        ],
+        "pattern": "horizontal"
       }
     },
     {
@@ -5132,159 +5288,159 @@
       }
     },
     {
-      "id": 560665,
+      "id": 560664,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-02T19:30:00Z",
       "stato": "TIMED",
-      "casa": "Chelsea FC",
-      "trasf": "Crystal Palace FC",
+      "casa": "Hull City AFC",
+      "trasf": "Nottingham Forest FC",
       "score": null,
-      "analisi": "Il Chelsea affronta il Crystal Palace in un derby londinese che promette grande intensità a centrocampo. I Blues possono contare su una rosa profonda e di qualità superiore guidata da Cole Palmer. Il Crystal Palace, ben organizzato tatticamente, si affida alla fisicità di Mateta e alla qualità in mezzo di Wharton. Ci attendiamo una gara aperta con il Chelsea favorito per il controllo del gioco.",
+      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Emiliano Martínez",
-            "Reece James",
-            "Wesley Fofana",
-            "Levi Colwill",
-            "Malo Gusto",
-            "Moisés Caicedo",
-            "Romeo Lavia",
-            "Cole Palmer",
-            "Pedro Neto",
-            "João Pedro",
-            "Danny Welbeck"
+            "Konstantinos Tzolakis",
+            "Lewie Coyle",
+            "John Egan",
+            "Charlie Hughes",
+            "Matt Targett",
+            "Regan Slater",
+            "Hidemasa Morita",
+            "Kieran Dowell",
+            "Sorba Thomas",
+            "Oliver McBurnie",
+            "Ryan John Giles"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Dean Henderson",
-            "Takehiro Tomiyasu",
-            "Axel Disasi",
-            "Chris Richards",
-            "Tyrick Mitchell",
-            "Ismaïla Sarr",
-            "Adam Wharton",
-            "Jefferson Lerma",
-            "Dwight McNeil",
-            "Eddie Nketiah",
-            "Jean-Philippe Mateta"
+            "Matz Sels",
+            "Ola Aina",
+            "Nikola Milenković",
+            "Murillo",
+            "Luca Netz",
+            "Dan Ndoye",
+            "Morgan Gibbs-White",
+            "Ibrahim Sangaré",
+            "Callum Hudson-Odoi",
+            "Chris Wood",
+            "Liam Delap"
           ]
         }
       },
       "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
+        "1": 28,
+        "X": 32,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
+        "1X": 60,
+        "X2": 72,
+        "12": 68,
         "GG": 52,
         "NG": 48,
         "U1.5": 34,
         "O1.5": 66,
-        "U2.5": 54,
-        "O2.5": 46,
+        "U2.5": 55,
+        "O2.5": 45,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
+        "MG1-2": 42,
+        "MG1-3": 68,
         "MG2-3": 50,
-        "MG2-4": 68,
+        "MG2-4": 62,
         "MG3-5": 38,
-        "1+O1.5": 48,
-        "1+O2.5": 32,
-        "2+O1.5": 18,
-        "2+O2.5": 12,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 46,
-        "X2+GG": 30,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 44,
+        "2+O2.5": 32,
+        "1X+O1.5": 48,
+        "X2+O1.5": 56,
+        "1X+GG": 38,
+        "X2+GG": 44,
         "GG+O2.5": 42,
-        "1+GG": 28,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "1+GG": 20,
+        "2+GG": 26,
+        "2+U3.5": 46
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Cole Palmer",
-          "ruolo": "Centrocampista",
-          "prob": 38
+          "giocatore": "Oliver McBurnie",
+          "ruolo": "Attaccante",
+          "prob": 26
         },
         {
           "squadra": "casa",
-          "giocatore": "João Pedro",
+          "giocatore": "Sorba Thomas",
           "ruolo": "Attaccante",
-          "prob": 32
+          "prob": 18
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jean-Philippe Mateta",
+          "giocatore": "Chris Wood",
           "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Morgan Gibbs-White",
+          "ruolo": "Centrocampista",
           "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Eddie Nketiah",
-          "ruolo": "Attaccante",
-          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Moisés Caicedo",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi fallosi sistematici per fermare le ripartenze avversarie",
-          "prob": 42
+          "giocatore": "John Egan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Romeo Lavia",
+          "giocatore": "Regan Slater",
           "ruolo": "Centrocampista",
-          "motivo": "Duelli intensi a centrocampo contro i mediani ospiti",
-          "prob": 35
+          "motivo": "Interventi tattici per fermare le ripartenze",
+          "prob": 34
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jefferson Lerma",
+          "giocatore": "Ibrahim Sangaré",
           "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri e gestione fallosa dei duelli con i trequartisti",
-          "prob": 45
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Tyrick Mitchell",
+          "giocatore": "Murillo",
           "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli inserimenti rapidi sulla fascia",
-          "prob": 38
+          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
+          "prob": 32
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive nel match."
+        "esito": "X2+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
       },
-      "affidabilita": 78,
+      "affidabilita": 72,
       "stemma_casa": {
         "colori": [
-          "#034694",
-          "#DB0A5B"
+          "#FFA500",
+          "#000000"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#1B458F",
-          "#C41230"
+          "#DD0000",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     },
     {
@@ -5600,471 +5756,159 @@
       }
     },
     {
-      "id": 560664,
+      "id": 560665,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-02T19:30:00Z",
       "stato": "TIMED",
-      "casa": "Hull City AFC",
-      "trasf": "Nottingham Forest FC",
+      "casa": "Chelsea FC",
+      "trasf": "Crystal Palace FC",
       "score": null,
-      "analisi": "L'Hull City affronta il Nottingham Forest in un match di Premier League caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza puntando sulla compattezza e sul fattore campo, mentre gli ospiti vantano maggiore qualità tecnica e spinta offensiva. Ci si attende una gara tattica ed equilibrata, in cui il Nottingham Forest cercherà di imporre il proprio ritmo.",
+      "analisi": "Il Chelsea affronta il Crystal Palace in un derby londinese che promette grande intensità a centrocampo. I Blues possono contare su una rosa profonda e di qualità superiore guidata da Cole Palmer. Il Crystal Palace, ben organizzato tatticamente, si affida alla fisicità di Mateta e alla qualità in mezzo di Wharton. Ci attendiamo una gara aperta con il Chelsea favorito per il controllo del gioco.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Konstantinos Tzolakis",
-            "Lewie Coyle",
-            "John Egan",
-            "Charlie Hughes",
-            "Matt Targett",
-            "Regan Slater",
-            "Hidemasa Morita",
-            "Kieran Dowell",
-            "Sorba Thomas",
-            "Oliver McBurnie",
-            "Ryan John Giles"
+            "Emiliano Martínez",
+            "Reece James",
+            "Wesley Fofana",
+            "Levi Colwill",
+            "Malo Gusto",
+            "Moisés Caicedo",
+            "Romeo Lavia",
+            "Cole Palmer",
+            "Pedro Neto",
+            "João Pedro",
+            "Danny Welbeck"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Matz Sels",
-            "Ola Aina",
-            "Nikola Milenković",
-            "Murillo",
-            "Luca Netz",
-            "Dan Ndoye",
-            "Morgan Gibbs-White",
-            "Ibrahim Sangaré",
-            "Callum Hudson-Odoi",
-            "Chris Wood",
-            "Liam Delap"
+            "Dean Henderson",
+            "Takehiro Tomiyasu",
+            "Axel Disasi",
+            "Chris Richards",
+            "Tyrick Mitchell",
+            "Ismaïla Sarr",
+            "Adam Wharton",
+            "Jefferson Lerma",
+            "Dwight McNeil",
+            "Eddie Nketiah",
+            "Jean-Philippe Mateta"
           ]
         }
       },
       "prob_1x2": {
-        "1": 28,
-        "X": 32,
-        "2": 40
+        "1": 55,
+        "X": 25,
+        "2": 20
       },
       "mercati_completi": {
-        "1X": 60,
-        "X2": 72,
-        "12": 68,
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
         "GG": 52,
         "NG": 48,
         "U1.5": 34,
         "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
+        "U2.5": 54,
+        "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 44,
-        "2+O2.5": 32,
-        "1X+O1.5": 48,
-        "X2+O1.5": 56,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 42,
-        "1+GG": 20,
-        "2+GG": 26,
-        "2+U3.5": 46
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Oliver McBurnie",
-          "ruolo": "Attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sorba Thomas",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Chris Wood",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Morgan Gibbs-White",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "John Egan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Regan Slater",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ibrahim Sangaré",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti duri a centrocampo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Murillo",
-          "ruolo": "Difensore",
-          "motivo": "Spinto al fallo per contenere le verticalizzazioni",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 56,
-        "motivazione_breve": "Ospiti favoriti in un match con almeno due reti complessive"
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#FFA500",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DD0000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560671,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "AFC Bournemouth",
-      "trasf": "Brighton & Hove Albion FC",
-      "score": null,
-      "analisi": "Il Bournemouth affronta il Brighton in una sfida di Premier League caratterizzata da un grande equilibrio tattico e intensità a centrocampo. I padroni di casa puntano sulla velocità degli esterni, mentre il Brighton risponde con una manovra fluida e organizzata. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Michele Di Gregorio",
-            "Adam Smith",
-            "Antonio Silva",
-            "Bafodé Diakité",
-            "Adrien Truffert",
-            "Lewis Cook",
-            "Tyler Adams",
-            "Alex Scott",
-            "Justin Kluivert",
-            "Evanilson",
-            "Marcus Tavernier"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Bart Verbruggen",
-            "Costinha",
-            "Lewis Dunk",
-            "Olivier Boscagli",
-            "Ferdi Kadıoğlu",
-            "Mats Wieffer",
-            "Matt O'Riley",
-            "Kaoru Mitoma",
-            "Yankubah Minteh",
-            "Georginio Rutter",
-            "Evan Ferguson"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 32,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 68,
-        "X2": 62,
-        "12": 68,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 64,
+        "MG1-2": 40,
+        "MG1-3": 65,
         "MG2-3": 50,
         "MG2-4": 68,
         "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 24,
-        "2+O1.5": 38,
-        "2+O2.5": 20,
-        "1X+O1.5": 48,
-        "X2+O1.5": 45,
-        "1X+GG": 42,
-        "X2+GG": 40,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 18,
-        "2+U3.5": 26
+        "1+O1.5": 48,
+        "1+O2.5": 32,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 46,
+        "X2+GG": 30,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 18
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Evanilson",
-          "ruolo": "Attaccante",
-          "prob": 34
+          "giocatore": "Cole Palmer",
+          "ruolo": "Centrocampista",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Justin Kluivert",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evan Ferguson",
+          "giocatore": "João Pedro",
           "ruolo": "Attaccante",
           "prob": 32
         },
         {
           "squadra": "trasferta",
-          "giocatore": "KaoruMitoma",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Adam Smith",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento delle incursioni di Mitoma sulla fascia",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Tyler Adams",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lewis Dunk",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con Evanilson in area",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mats Wieffer",
-          "ruolo": "Centrocampista",
-          "motivo": "Spigne falli sistematici per interrompere la manovra",
-          "prob": 38
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "GG",
-        "probabilita": 54,
-        "motivazione_breve": "Entrambe le squadre dispongono di reparti offensivi prolifici e difese vulnerabili."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#DA291C",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0057B8",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 560667,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T20:15:00Z",
-      "stato": "TIMED",
-      "casa": "Brentford FC",
-      "trasf": "Arsenal FC",
-      "score": null,
-      "analisi": "Il Brentford affronta l'Arsenal in un derby londinese ad alto voltaggio tattico. I Gunners vantano una rosa superiore e una solidità difensiva notevole guidata da William Saliba e Gabriel Magalhães. I Bees proveranno a sfruttare le ripartenze con Kevin Schade e la fisicità di Thiago in attacco. La profondità della rosa dell'Arsenal dovrebbe comunque fare la differenza nei novanta minuti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Caoimhin Kelleher",
-            "Michael Kayode",
-            "Nathan Collins",
-            "Sepp van den Berg",
-            "Rico Henry",
-            "Vitaly Janelt",
-            "Mathias Jensen",
-            "Mikkel Damsgaard",
-            "Kevin Schade",
-            "Thiago",
-            "Fabio Carvalho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "David Raya",
-            "Ben White",
-            "William Saliba",
-            "Gabriel Magalhães",
-            "Riccardo Calafiori",
-            "Bukayo Saka",
-            "Declan Rice",
-            "Martin Ødegaard",
-            "Eberechi Eze",
-            "Kai Havertz",
-            "Viktor Gyökeres"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 22,
-        "X": 28,
-        "2": 50
-      },
-      "mercati_completi": {
-        "1X": 50,
-        "X2": 78,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 52,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 25,
-        "1+O2.5": 18,
-        "2+O1.5": 48,
-        "2+O2.5": 38,
-        "1X+O1.5": 38,
-        "X2+O1.5": 62,
-        "1X+GG": 34,
-        "X2+GG": 46,
-        "GG+O2.5": 48,
-        "1+GG": 20,
-        "2+GG": 32,
-        "2+U3.5": 44
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "trasferta",
-          "giocatore": "Viktor Gyökeres",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bukayo Saka",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Thiago",
+          "giocatore": "Jean-Philippe Mateta",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
-          "squadra": "casa",
-          "giocatore": "Kevin Schade",
+          "squadra": "trasferta",
+          "giocatore": "Eddie Nketiah",
           "ruolo": "Attaccante",
-          "prob": 24
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Nathan Collins",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 38
+          "giocatore": "Moisés Caicedo",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi fallosi sistematici per fermare le ripartenze avversarie",
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Vitaly Janelt",
+          "giocatore": "Romeo Lavia",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi di contenimento sulla trequarti",
+          "motivo": "Duelli intensi a centrocampo contro i mediani ospiti",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Declan Rice",
+          "giocatore": "Jefferson Lerma",
           "ruolo": "Centrocampista",
-          "motivo": "Speso in interdizione per fermare le ripartenze",
-          "prob": 30
+          "motivo": "Contrasti duri e gestione fallosa dei duelli con i trequartisti",
+          "prob": 45
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ben White",
+          "giocatore": "Tyrick Mitchell",
           "ruolo": "Difensore",
-          "motivo": "Duelli esterni rapidi contro gli esterni di casa",
-          "prob": 27
+          "motivo": "Difficoltà nel contenere gli inserimenti rapidi sulla fascia",
+          "prob": 38
         }
       ],
       "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 62,
-        "motivazione_breve": "Arsenal favorito in trasferta in un match con almeno due reti."
+        "esito": "1+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive nel match."
       },
       "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#E30613",
-          "#FFFFFF"
+          "#034694",
+          "#DB0A5B"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#EF0107",
-          "#FFFFFF"
+          "#1B458F",
+          "#C41230"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -6380,6 +6224,318 @@
       }
     },
     {
+      "id": 560667,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "Brentford FC",
+      "trasf": "Arsenal FC",
+      "score": null,
+      "analisi": "Il Brentford affronta l'Arsenal in un derby londinese ad alto voltaggio tattico. I Gunners vantano una rosa superiore e una solidità difensiva notevole guidata da William Saliba e Gabriel Magalhães. I Bees proveranno a sfruttare le ripartenze con Kevin Schade e la fisicità di Thiago in attacco. La profondità della rosa dell'Arsenal dovrebbe comunque fare la differenza nei novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Caoimhin Kelleher",
+            "Michael Kayode",
+            "Nathan Collins",
+            "Sepp van den Berg",
+            "Rico Henry",
+            "Vitaly Janelt",
+            "Mathias Jensen",
+            "Mikkel Damsgaard",
+            "Kevin Schade",
+            "Thiago",
+            "Fabio Carvalho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "David Raya",
+            "Ben White",
+            "William Saliba",
+            "Gabriel Magalhães",
+            "Riccardo Calafiori",
+            "Bukayo Saka",
+            "Declan Rice",
+            "Martin Ødegaard",
+            "Eberechi Eze",
+            "Kai Havertz",
+            "Viktor Gyökeres"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 50,
+        "X2": 78,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 25,
+        "1+O2.5": 18,
+        "2+O1.5": 48,
+        "2+O2.5": 38,
+        "1X+O1.5": 38,
+        "X2+O1.5": 62,
+        "1X+GG": 34,
+        "X2+GG": 46,
+        "GG+O2.5": 48,
+        "1+GG": 20,
+        "2+GG": 32,
+        "2+U3.5": 44
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "trasferta",
+          "giocatore": "Viktor Gyökeres",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bukayo Saka",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Thiago",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kevin Schade",
+          "ruolo": "Attaccante",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Nathan Collins",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Vitaly Janelt",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi di contenimento sulla trequarti",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Declan Rice",
+          "ruolo": "Centrocampista",
+          "motivo": "Speso in interdizione per fermare le ripartenze",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ben White",
+          "ruolo": "Difensore",
+          "motivo": "Duelli esterni rapidi contro gli esterni di casa",
+          "prob": 27
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "Arsenal favorito in trasferta in un match con almeno due reti."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#EF0107",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560671,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T20:15:00Z",
+      "stato": "TIMED",
+      "casa": "AFC Bournemouth",
+      "trasf": "Brighton & Hove Albion FC",
+      "score": null,
+      "analisi": "Il Bournemouth affronta il Brighton in una sfida di Premier League caratterizzata da un grande equilibrio tattico e intensità a centrocampo. I padroni di casa puntano sulla velocità degli esterni, mentre il Brighton risponde con una manovra fluida e organizzata. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Michele Di Gregorio",
+            "Adam Smith",
+            "Antonio Silva",
+            "Bafodé Diakité",
+            "Adrien Truffert",
+            "Lewis Cook",
+            "Tyler Adams",
+            "Alex Scott",
+            "Justin Kluivert",
+            "Evanilson",
+            "Marcus Tavernier"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Bart Verbruggen",
+            "Costinha",
+            "Lewis Dunk",
+            "Olivier Boscagli",
+            "Ferdi Kadıoğlu",
+            "Mats Wieffer",
+            "Matt O'Riley",
+            "Kaoru Mitoma",
+            "Yankubah Minteh",
+            "Georginio Rutter",
+            "Evan Ferguson"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 68,
+        "X2": 62,
+        "12": 68,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 50,
+        "MG2-4": 68,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 24,
+        "2+O1.5": 38,
+        "2+O2.5": 20,
+        "1X+O1.5": 48,
+        "X2+O1.5": 45,
+        "1X+GG": 42,
+        "X2+GG": 40,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Evanilson",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Justin Kluivert",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evan Ferguson",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "KaoruMitoma",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Adam Smith",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento delle incursioni di Mitoma sulla fascia",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tyler Adams",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lewis Dunk",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con Evanilson in area",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mats Wieffer",
+          "ruolo": "Centrocampista",
+          "motivo": "Spigne falli sistematici per interrompere la manovra",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "GG",
+        "probabilita": 54,
+        "motivazione_breve": "Entrambe le squadre dispongono di reparti offensivi prolifici e difese vulnerabili."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#DA291C",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0057B8",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 564857,
       "comp": "PD",
       "compNome": "La Liga",
@@ -6533,1099 +6689,6 @@
           "#ffffff"
         ],
         "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555115,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Grêmio FBPA",
-      "trasf": "Mirassol FC",
-      "score": null,
-      "analisi": "Il Grêmio arriva a questa sfida forte di un rendimento interno costante, puntando sull'esperienza difensiva di Kannemann e la creatività di Tetê. Il Mirassol, squadra organizzata e ostica in trasferta, cercherà di limitare i danni con un blocco basso guidato da Alex Muralha e ripartenze affidate a Shaylon. Il duello a centrocampo tra Villasanti e Lucas Mugni sarà determinante per il controllo del ritmo di gioco, con i padroni di casa favoriti dal fattore campo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Weverton",
-            "Marcos Rocha",
-            "Walter Kannemann",
-            "Fabián Balbuena",
-            "Marlon",
-            "Mathías Villasanti",
-            "Dodi",
-            "Felipe Carballo",
-            "Tetê",
-            "José Enamorado",
-            "Caio Paulista"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Alex Muralha",
-            "Daniel Borges",
-            "Luiz Fernando",
-            "Willian Machado",
-            "Victor Luis",
-            "Gabriel",
-            "Shaylon",
-            "Lucas Mugni",
-            "Chico",
-            "Alesson",
-            "Carlos Eduardo"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 64,
-        "X": 22,
-        "2": 14
-      },
-      "mercati_completi": {
-        "1X": 86,
-        "X2": 36,
-        "12": 78,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 38,
-        "MG3-5": 21,
-        "1+O1.5": 52,
-        "1+O2.5": 38,
-        "2+O1.5": 10,
-        "2+O2.5": 7,
-        "1X+O1.5": 65,
-        "X2+O1.5": 25,
-        "1X+GG": 40,
-        "X2+GG": 20,
-        "GG+O2.5": 35,
-        "1+GG": 30,
-        "2+GG": 8,
-        "2+U3.5": 12
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tetê",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Caio Paulista",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alesson",
-          "ruolo": "Attaccante",
-          "prob": 18
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Shaylon",
-          "ruolo": "Centrocampista",
-          "prob": 15
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Walter Kannemann",
-          "ruolo": "Difensore",
-          "motivo": "Intervento irruento in marcatura preventiva",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mathías Villasanti",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico per interrompere ripartenza",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Luiz Fernando",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Daniel Borges",
-          "ruolo": "Difensore",
-          "motivo": "Fallo sistematico sull'esterno d'attacco",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Grêmio superiore tecnicamente e molto solido tra le mura amiche."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#00AEEF",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFD700",
-          "#008000"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555111,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "EC Bahia",
-      "trasf": "CA Mineiro",
-      "score": null,
-      "analisi": "L'EC Bahia affronta il CA Mineiro in un match cruciale per le posizioni di vertice, puntando sulla solidità interna e sulla creatività di Éverton Ribeiro a centrocampo. Il CA Mineiro risponde con una rosa di grande qualità tecnica, guidata dall'estro di Gustavo Scarpa e dalla finalizzazione di Mateo Cassierra. Entrambe le squadre prediligono un calcio propositivo, il che suggerisce una partita aperta con frequenti ribaltamenti di fronte e duelli fisici sulla mediana.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Ronaldo",
-            "Román Gómez",
-            "Kanu",
-            "David Duarte",
-            "Luciano Juba",
-            "Caio Alexandre",
-            "Jean Lucas",
-            "Éverton Ribeiro",
-            "Ademir Santos",
-            "Willian José",
-            "Everaldo"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Everson",
-            "Ángelo Preciado",
-            "Lyanco",
-            "Vitor Hugo",
-            "Renan Lodi",
-            "Alan Franco",
-            "Maycon",
-            "Gustavo Scarpa",
-            "Reinier",
-            "Igor Gomes",
-            "Mateo Cassierra"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 34,
-        "X": 31,
-        "2": 35
-      },
-      "mercati_completi": {
-        "1X": 65,
-        "X2": 66,
-        "12": 69,
-        "GG": 58,
-        "NG": 42,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 48,
-        "O2.5": 52,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 46,
-        "MG3-5": 22,
-        "1+O1.5": 26,
-        "1+O2.5": 18,
-        "2+O1.5": 27,
-        "2+O2.5": 19,
-        "1X+O1.5": 48,
-        "X2+O1.5": 49,
-        "1X+GG": 44,
-        "X2+GG": 45,
-        "GG+O2.5": 42,
-        "1+GG": 22,
-        "2+GG": 23,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Willian José",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Everaldo",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mateo Cassierra",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Gustavo Scarpa",
-          "ruolo": "Centrocampista",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Kanu",
-          "ruolo": "Difensore",
-          "motivo": "Intervento tattico per fermare contropiede",
-          "prob": 25
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Caio Alexandre",
-          "ruolo": "Centrocampista",
-          "motivo": "Eccesso di foga nel pressing",
-          "prob": 20
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lyanco",
-          "ruolo": "Difensore",
-          "motivo": "Gioco scorretto su inserimento avversario",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alan Franco",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "GG",
-        "probabilita": 58,
-        "motivazione_breve": "Entrambe le squadre dispongono di attacchi prolifici e difese non sempre ermetiche."
-      },
-      "affidabilita": 68,
-      "stemma_casa": {
-        "colori": [
-          "#005696",
-          "#ED1C24"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555117,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Clube do Remo",
-      "trasf": "SC Corinthians Paulista",
-      "score": null,
-      "analisi": "Il Clube do Remo affronta il blasonato SC Corinthians Paulista in una sfida chiave di Serie A brasiliana. I padroni di casa fanno affidamento sul fattore campo e su una mediana fisica guidata da Víctor Cantillo. Il Corinthians risponde con la qualità tecnica di Rodrigo Garro e la stella Jesse Lingard sulla trequarti. Ci si attende una gara tattica ma con diverse opportunità da rete per entrambe le compagini.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Marcelo Rangel",
-            "Yago Pikachu",
-            "Marllon",
-            "Léo Andrade",
-            "Braian Cufré",
-            "Víctor Cantillo",
-            "Zé Ricardo",
-            "Panagiotis Tachtsidis",
-            "Gabriel Taliari",
-            "Kayki",
-            "Marcelinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Hugo Souza",
-            "Matheuzinho",
-            "André Ramalho",
-            "Raniele",
-            "Bidu",
-            "Alex Santana",
-            "Charles",
-            "André Carrillo",
-            "Rodrigo Garro",
-            "Jesse Lingard",
-            "Zakaria Labyad"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 38,
-        "X": 31,
-        "2": 31
-      },
-      "mercati_completi": {
-        "1X": 69,
-        "X2": 62,
-        "12": 69,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 31,
-        "1+O2.5": 22,
-        "2+O1.5": 26,
-        "2+O2.5": 19,
-        "1X+O1.5": 48,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 37,
-        "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Taliari",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kayki",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Garro",
-          "ruolo": "Centrocampista",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jesse Lingard",
-          "ruolo": "Centrocampista",
-          "prob": 30
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Víctor Cantillo",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri in mediana per arginare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Braian Cufré",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti sugli esterni contro i trequartisti ospiti",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Raniele",
-          "ruolo": "Centrocampista",
-          "motivo": "Spesi falli tattici per fermare le transizioni offensive",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "André Ramalho",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi al limite dell'area di rigore",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Il Remo sfrutta il fattore campo in un match con almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#003366",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555113,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "Cruzeiro EC",
-      "trasf": "SC Internacional",
-      "score": null,
-      "analisi": "Il Cruzeiro arriva a questa sfida di fine stagione con un rendimento interno molto solido, trascinato dalla creatività di Matheus Pereira e dalla solidità difensiva di Fabrício Bruno. L'Internacional, guidato dall'esperienza di Alan Patrick, predilige una fase di possesso palla ragionata ma fatica spesso a mantenere la porta inviolata nelle trasferte più impegnative. Il duello tattico si deciderà a centrocampo, dove la fisicità di Lucas Romero dovrà arginare le geometrie di Thiago Maia.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Cássio",
-            "William",
-            "Fabrício Bruno",
-            "João Marcelo",
-            "Matías Viña",
-            "Lucas Romero",
-            "Matheus Henrique",
-            "Matheus Pereira",
-            "Luis Sinisterra",
-            "Gabriel Pec",
-            "Kaio Jorge"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Sergio Rochet",
-            "Bruno Gomes",
-            "Guillermo Maripán",
-            "Félix Torres",
-            "Alexandro Bernabei",
-            "Thiago Maia",
-            "Bruno Henrique",
-            "Niclas Eliasson",
-            "Alan Patrick",
-            "Paulinho",
-            "Antonio Sanabria"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 25,
-        "O1.5": 75,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 78,
-        "MG2-3": 50,
-        "MG2-4": 48,
-        "MG3-5": 20,
-        "1+O1.5": 35,
-        "1+O2.5": 25,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 55,
-        "X2+O1.5": 45,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 30,
-        "1+GG": 28,
-        "2+GG": 20,
-        "2+U3.5": 22
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Matheus Pereira",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kaio Jorge",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Antonio Sanabria",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alan Patrick",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Lucas Romero",
-          "ruolo": "Centrocampista",
-          "motivo": "Interruzione di contropiede sistematico",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "William",
-          "ruolo": "Difensore",
-          "motivo": "Eccesso di foga nei contrasti sulla fascia",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Thiago Maia",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Guillermo Maripán",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate verso il direttore di gara",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 55,
-        "motivazione_breve": "Cruzeiro favorito in casa; attacchi prolifici suggeriscono almeno due reti."
-      },
-      "affidabilita": 70,
-      "stemma_casa": {
-        "colori": [
-          "#005BA3",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E20E0E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 555119,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "CR Vasco da Gama",
-      "trasf": "EC Vitória",
-      "score": null,
-      "analisi": "Il CR Vasco da Gama affronta l'EC Vitória in una sfida cruciale del campionato brasiliano. I padroni di casa puntano sul fattore campo e su una maggiore solidità difensiva per imporre il proprio ritmo. Gli ospiti, guidati da un blocco compatto, cercheranno di sfruttare le ripartenze rapide per sorprendere la retroguardia avversaria. Ci si attende una gara tatticamente intensa e decisa dai dettagli nei duelli a centrocampo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Léo Jardim",
-            "Paulo Henrique",
-            "Carlos Cuesta",
-            "Lucas Piton",
-            "Robert",
-            "Tchê Tchê",
-            "Thiago Mendes",
-            "Jair",
-            "David",
-            "Cuiabano",
-            "Gustavinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Lucas Arcanjo",
-            "Neris",
-            "Camutanga",
-            "Luan Cândido",
-            "Jamerson",
-            "Matheusinho",
-            "Ronald",
-            "Marinho",
-            "Carlos Eduardo",
-            "João Marques",
-            "Claudinho"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 52,
-        "X": 28,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 48,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 42,
-        "1+O2.5": 26,
-        "2+O1.5": 18,
-        "2+O2.5": 11,
-        "1X+O1.5": 58,
-        "X2+O1.5": 38,
-        "1X+GG": 44,
-        "X2+GG": 32,
-        "GG+O2.5": 40,
-        "1+GG": 28,
-        "2+GG": 16,
-        "2+U3.5": 19
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "David",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gustavinho",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marinho",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlos Eduardo",
-          "ruolo": "Attaccante",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Tchê Tchê",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jair",
-          "ruolo": "Centrocampista",
-          "motivo": "Molteplici falli tattici nella zona mediana",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Neris",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti di casa",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamerson",
-          "ruolo": "Difensore",
-          "motivo": "Ritardo nei interventi sugli esterni offensivi avversari",
-          "prob": 40
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Vasco favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "diagonal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FF0000",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 555110,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "CA Paranaense",
-      "trasf": "São Paulo FC",
-      "score": null,
-      "analisi": "Il CA Paranaense affronta il São Paulo FC in un match di Serie A caratterizzato da un grande equilibrio tattico e difensivo. I padroni di casa sfruttano il fattore campo e la solidità del proprio 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2. Ci si attende una partita bloccata a centrocampo, con poche occasioni nitide e una forte attenzione alla fase difensiva da parte di entrambe le compagini.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Santos",
-            "Gastón Benavídez",
-            "Carlos Terán",
-            "Lucas Esquivel",
-            "Gilberto",
-            "Bruno Zapelli",
-            "Juan Portilla",
-            "Jádson",
-            "Stiven Mendoza",
-            "Dudu",
-            "Chiqueti"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Rafael",
-            "João Pedro",
-            "Robert Arboleda",
-            "Iago Borduchi",
-            "Wendell",
-            "Marcos Antônio",
-            "Damian Bobadilla",
-            "Pablo Maia",
-            "Cauly",
-            "Danielzinho",
-            "Cédric"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 33,
-        "2": 25
-      },
-      "mercati_completi": {
-        "1X": 75,
-        "X2": 58,
-        "12": 67,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 32,
-        "1+O2.5": 22,
-        "2+O1.5": 20,
-        "2+O2.5": 14,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 45,
-        "1+GG": 24,
-        "2+GG": 18,
-        "2+U3.5": 23
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Bruno Zapelli",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Stiven Mendoza",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cauly",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Damian Bobadilla",
-          "ruolo": "Centrocampista",
-          "prob": 20
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Juan Portilla",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Carlos Terán",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Pablo Maia",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese tattiche per argonare la trequarti avversaria",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Iago Borduchi",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti frequenti sugli esterni",
-          "prob": 38
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Paranaense favorito in casa in una gara da almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#E20613",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFFFFF",
-          "#FF0000",
-          "#000000"
-        ],
-        "pattern": "horizontal"
-      }
-    },
-    {
-      "id": 555116,
-      "comp": "BSA",
-      "compNome": "Serie A Brasile",
-      "data": "2026-12-03T00:30:00Z",
-      "stato": "TIMED",
-      "casa": "SE Palmeiras",
-      "trasf": "Coritiba FBC",
-      "score": null,
-      "analisi": "Il Palmeiras arriva a questa sfida con un rendimento interno dominante, sfruttando la velocità di Jhon Arias e la finalizzazione di Vítor Roque. Il Coritiba FBC fatica storicamente in trasferta contro le big, puntando su una difesa bassa guidata da Rodrigo Moledo e sulle ripartenze di Keno. Il duello a centrocampo tra Andreas Pereira e Sebastián Gómez sarà decisivo per il controllo del ritmo di gioco.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Carlos Miguel",
-            "Khellven",
-            "Gustavo Gómez",
-            "Murilo Cerqueira",
-            "Joaquín Piquerez",
-            "Marlon Freitas",
-            "Andreas Pereira",
-            "Lucas Evangelista",
-            "Felipe Anderson",
-            "Vítor Roque",
-            "Jhon Arias"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Keiller",
-            "Fabricio Bustos",
-            "Rodrigo Moledo",
-            "Bruno Melo",
-            "Felipe Jonatan",
-            "Sebastián Gómez",
-            "Nicolas Fonseca",
-            "Vini Paulista",
-            "Josué",
-            "Keno",
-            "Rodrigo Rodrigues"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 72,
-        "X": 18,
-        "2": 10
-      },
-      "mercati_completi": {
-        "1X": 90,
-        "X2": 28,
-        "12": 82,
-        "GG": 45,
-        "NG": 55,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 48,
-        "MG1-3": 62,
-        "MG2-3": 50,
-        "MG2-4": 45,
-        "MG3-5": 35,
-        "1+O1.5": 65,
-        "1+O2.5": 52,
-        "2+O1.5": 8,
-        "2+O2.5": 5,
-        "1X+O1.5": 78,
-        "X2+O1.5": 20,
-        "1X+GG": 40,
-        "X2+GG": 15,
-        "GG+O2.5": 40,
-        "1+GG": 35,
-        "2+GG": 8,
-        "2+U3.5": 7
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Vítor Roque",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jhon Arias",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Rodrigues",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Keno",
-          "ruolo": "Attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Gustavo Gómez",
-          "ruolo": "Difensore",
-          "motivo": "Intervento tattico su ripartenza",
-          "prob": 25
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Marlon Freitas",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo sistematico a centrocampo",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Moledo",
-          "ruolo": "Difensore",
-          "motivo": "Fallo su inserimento centrale",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sebastián Gómez",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste o ostruzionismo",
-          "prob": 28
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Palmeiras superiore tecnicamente e molto solido tra le mura amiche."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#006437",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#008040",
-          "#FFFFFF"
-        ],
-        "pattern": "horizontal"
       }
     },
     {
@@ -8097,6 +7160,1099 @@
       }
     },
     {
+      "id": 555110,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "CA Paranaense",
+      "trasf": "São Paulo FC",
+      "score": null,
+      "analisi": "Il CA Paranaense affronta il São Paulo FC in un match di Serie A caratterizzato da un grande equilibrio tattico e difensivo. I padroni di casa sfruttano il fattore campo e la solidità del proprio 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2. Ci si attende una partita bloccata a centrocampo, con poche occasioni nitide e una forte attenzione alla fase difensiva da parte di entrambe le compagini.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Santos",
+            "Gastón Benavídez",
+            "Carlos Terán",
+            "Lucas Esquivel",
+            "Gilberto",
+            "Bruno Zapelli",
+            "Juan Portilla",
+            "Jádson",
+            "Stiven Mendoza",
+            "Dudu",
+            "Chiqueti"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Rafael",
+            "João Pedro",
+            "Robert Arboleda",
+            "Iago Borduchi",
+            "Wendell",
+            "Marcos Antônio",
+            "Damian Bobadilla",
+            "Pablo Maia",
+            "Cauly",
+            "Danielzinho",
+            "Cédric"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 50,
+        "NG": 50,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 32,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 14,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 45,
+        "1+GG": 24,
+        "2+GG": 18,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bruno Zapelli",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Stiven Mendoza",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Cauly",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Damian Bobadilla",
+          "ruolo": "Centrocampista",
+          "prob": 20
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Juan Portilla",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Carlos Terán",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Pablo Maia",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese tattiche per argonare la trequarti avversaria",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Iago Borduchi",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti frequenti sugli esterni",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Paranaense favorito in casa in una gara da almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#E20613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#FF0000",
+          "#000000"
+        ],
+        "pattern": "horizontal"
+      }
+    },
+    {
+      "id": 555116,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "SE Palmeiras",
+      "trasf": "Coritiba FBC",
+      "score": null,
+      "analisi": "Il Palmeiras arriva a questa sfida con un rendimento interno dominante, sfruttando la velocità di Jhon Arias e la finalizzazione di Vítor Roque. Il Coritiba FBC fatica storicamente in trasferta contro le big, puntando su una difesa bassa guidata da Rodrigo Moledo e sulle ripartenze di Keno. Il duello a centrocampo tra Andreas Pereira e Sebastián Gómez sarà decisivo per il controllo del ritmo di gioco.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Carlos Miguel",
+            "Khellven",
+            "Gustavo Gómez",
+            "Murilo Cerqueira",
+            "Joaquín Piquerez",
+            "Marlon Freitas",
+            "Andreas Pereira",
+            "Lucas Evangelista",
+            "Felipe Anderson",
+            "Vítor Roque",
+            "Jhon Arias"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Keiller",
+            "Fabricio Bustos",
+            "Rodrigo Moledo",
+            "Bruno Melo",
+            "Felipe Jonatan",
+            "Sebastián Gómez",
+            "Nicolas Fonseca",
+            "Vini Paulista",
+            "Josué",
+            "Keno",
+            "Rodrigo Rodrigues"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 72,
+        "X": 18,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 90,
+        "X2": 28,
+        "12": 82,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 48,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 45,
+        "MG3-5": 35,
+        "1+O1.5": 65,
+        "1+O2.5": 52,
+        "2+O1.5": 8,
+        "2+O2.5": 5,
+        "1X+O1.5": 78,
+        "X2+O1.5": 20,
+        "1X+GG": 40,
+        "X2+GG": 15,
+        "GG+O2.5": 40,
+        "1+GG": 35,
+        "2+GG": 8,
+        "2+U3.5": 7
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Vítor Roque",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jhon Arias",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Rodrigues",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Keno",
+          "ruolo": "Attaccante",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Gustavo Gómez",
+          "ruolo": "Difensore",
+          "motivo": "Intervento tattico su ripartenza",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Marlon Freitas",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo sistematico a centrocampo",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Moledo",
+          "ruolo": "Difensore",
+          "motivo": "Fallo su inserimento centrale",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sebastián Gómez",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste o ostruzionismo",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 65,
+        "motivazione_breve": "Palmeiras superiore tecnicamente e molto solido tra le mura amiche."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#006437",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#008040",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      }
+    },
+    {
+      "id": 555117,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Clube do Remo",
+      "trasf": "SC Corinthians Paulista",
+      "score": null,
+      "analisi": "Il Clube do Remo affronta il blasonato SC Corinthians Paulista in una sfida chiave di Serie A brasiliana. I padroni di casa fanno affidamento sul fattore campo e su una mediana fisica guidata da Víctor Cantillo. Il Corinthians risponde con la qualità tecnica di Rodrigo Garro e la stella Jesse Lingard sulla trequarti. Ci si attende una gara tattica ma con diverse opportunità da rete per entrambe le compagini.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Marcelo Rangel",
+            "Yago Pikachu",
+            "Marllon",
+            "Léo Andrade",
+            "Braian Cufré",
+            "Víctor Cantillo",
+            "Zé Ricardo",
+            "Panagiotis Tachtsidis",
+            "Gabriel Taliari",
+            "Kayki",
+            "Marcelinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Hugo Souza",
+            "Matheuzinho",
+            "André Ramalho",
+            "Raniele",
+            "Bidu",
+            "Alex Santana",
+            "Charles",
+            "André Carrillo",
+            "Rodrigo Garro",
+            "Jesse Lingard",
+            "Zakaria Labyad"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 31,
+        "2": 31
+      },
+      "mercati_completi": {
+        "1X": 69,
+        "X2": 62,
+        "12": 69,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 31,
+        "1+O2.5": 22,
+        "2+O1.5": 26,
+        "2+O2.5": 19,
+        "1X+O1.5": 48,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 37,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Gabriel Taliari",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kayki",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rodrigo Garro",
+          "ruolo": "Centrocampista",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jesse Lingard",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Víctor Cantillo",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri in mediana per arginare le ripartenze avversarie",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Braian Cufré",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti sugli esterni contro i trequartisti ospiti",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Raniele",
+          "ruolo": "Centrocampista",
+          "motivo": "Spesi falli tattici per fermare le transizioni offensive",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "André Ramalho",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti vigorosi al limite dell'area di rigore",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Il Remo sfrutta il fattore campo in un match con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#003366",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555113,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Cruzeiro EC",
+      "trasf": "SC Internacional",
+      "score": null,
+      "analisi": "Il Cruzeiro arriva a questa sfida di fine stagione con un rendimento interno molto solido, trascinato dalla creatività di Matheus Pereira e dalla solidità difensiva di Fabrício Bruno. L'Internacional, guidato dall'esperienza di Alan Patrick, predilige una fase di possesso palla ragionata ma fatica spesso a mantenere la porta inviolata nelle trasferte più impegnative. Il duello tattico si deciderà a centrocampo, dove la fisicità di Lucas Romero dovrà arginare le geometrie di Thiago Maia.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Cássio",
+            "William",
+            "Fabrício Bruno",
+            "João Marcelo",
+            "Matías Viña",
+            "Lucas Romero",
+            "Matheus Henrique",
+            "Matheus Pereira",
+            "Luis Sinisterra",
+            "Gabriel Pec",
+            "Kaio Jorge"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Sergio Rochet",
+            "Bruno Gomes",
+            "Guillermo Maripán",
+            "Félix Torres",
+            "Alexandro Bernabei",
+            "Thiago Maia",
+            "Bruno Henrique",
+            "Niclas Eliasson",
+            "Alan Patrick",
+            "Paulinho",
+            "Antonio Sanabria"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 48,
+        "MG3-5": 20,
+        "1+O1.5": 35,
+        "1+O2.5": 25,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 55,
+        "X2+O1.5": 45,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 30,
+        "1+GG": 28,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Matheus Pereira",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kaio Jorge",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Sanabria",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alan Patrick",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Lucas Romero",
+          "ruolo": "Centrocampista",
+          "motivo": "Interruzione di contropiede sistematico",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "William",
+          "ruolo": "Difensore",
+          "motivo": "Eccesso di foga nei contrasti sulla fascia",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thiago Maia",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Guillermo Maripán",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Cruzeiro favorito in casa; attacchi prolifici suggeriscono almeno due reti."
+      },
+      "affidabilita": 70,
+      "stemma_casa": {
+        "colori": [
+          "#005BA3",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E20E0E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555119,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "CR Vasco da Gama",
+      "trasf": "EC Vitória",
+      "score": null,
+      "analisi": "Il CR Vasco da Gama affronta l'EC Vitória in una sfida cruciale del campionato brasiliano. I padroni di casa puntano sul fattore campo e su una maggiore solidità difensiva per imporre il proprio ritmo. Gli ospiti, guidati da un blocco compatto, cercheranno di sfruttare le ripartenze rapide per sorprendere la retroguardia avversaria. Ci si attende una gara tatticamente intensa e decisa dai dettagli nei duelli a centrocampo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Léo Jardim",
+            "Paulo Henrique",
+            "Carlos Cuesta",
+            "Lucas Piton",
+            "Robert",
+            "Tchê Tchê",
+            "Thiago Mendes",
+            "Jair",
+            "David",
+            "Cuiabano",
+            "Gustavinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Lucas Arcanjo",
+            "Neris",
+            "Camutanga",
+            "Luan Cândido",
+            "Jamerson",
+            "Matheusinho",
+            "Ronald",
+            "Marinho",
+            "Carlos Eduardo",
+            "João Marques",
+            "Claudinho"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 28,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 48,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 42,
+        "1+O2.5": 26,
+        "2+O1.5": 18,
+        "2+O2.5": 11,
+        "1X+O1.5": 58,
+        "X2+O1.5": 38,
+        "1X+GG": 44,
+        "X2+GG": 32,
+        "GG+O2.5": 40,
+        "1+GG": 28,
+        "2+GG": 16,
+        "2+U3.5": 19
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "David",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Gustavinho",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marinho",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlos Eduardo",
+          "ruolo": "Attaccante",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tchê Tchê",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jair",
+          "ruolo": "Centrocampista",
+          "motivo": "Molteplici falli tattici nella zona mediana",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Neris",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti di casa",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jamerson",
+          "ruolo": "Difensore",
+          "motivo": "Ritardo nei interventi sugli esterni offensivi avversari",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 42,
+        "motivazione_breve": "Vasco favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "diagonal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 555115,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "Grêmio FBPA",
+      "trasf": "Mirassol FC",
+      "score": null,
+      "analisi": "Il Grêmio arriva a questa sfida forte di un rendimento interno costante, puntando sull'esperienza difensiva di Kannemann e la creatività di Tetê. Il Mirassol, squadra organizzata e ostica in trasferta, cercherà di limitare i danni con un blocco basso guidato da Alex Muralha e ripartenze affidate a Shaylon. Il duello a centrocampo tra Villasanti e Lucas Mugni sarà determinante per il controllo del ritmo di gioco, con i padroni di casa favoriti dal fattore campo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Weverton",
+            "Marcos Rocha",
+            "Walter Kannemann",
+            "Fabián Balbuena",
+            "Marlon",
+            "Mathías Villasanti",
+            "Dodi",
+            "Felipe Carballo",
+            "Tetê",
+            "José Enamorado",
+            "Caio Paulista"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alex Muralha",
+            "Daniel Borges",
+            "Luiz Fernando",
+            "Willian Machado",
+            "Victor Luis",
+            "Gabriel",
+            "Shaylon",
+            "Lucas Mugni",
+            "Chico",
+            "Alesson",
+            "Carlos Eduardo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 64,
+        "X": 22,
+        "2": 14
+      },
+      "mercati_completi": {
+        "1X": 86,
+        "X2": 36,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 38,
+        "MG3-5": 21,
+        "1+O1.5": 52,
+        "1+O2.5": 38,
+        "2+O1.5": 10,
+        "2+O2.5": 7,
+        "1X+O1.5": 65,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 20,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 8,
+        "2+U3.5": 12
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Tetê",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Caio Paulista",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alesson",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Shaylon",
+          "ruolo": "Centrocampista",
+          "prob": 15
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Walter Kannemann",
+          "ruolo": "Difensore",
+          "motivo": "Intervento irruento in marcatura preventiva",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mathías Villasanti",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico per interrompere ripartenza",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luiz Fernando",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniel Borges",
+          "ruolo": "Difensore",
+          "motivo": "Fallo sistematico sull'esterno d'attacco",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Grêmio superiore tecnicamente e molto solido tra le mura amiche."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00AEEF",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFD700",
+          "#008000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 555111,
+      "comp": "BSA",
+      "compNome": "Serie A Brasile",
+      "data": "2026-12-03T00:30:00Z",
+      "stato": "TIMED",
+      "casa": "EC Bahia",
+      "trasf": "CA Mineiro",
+      "score": null,
+      "analisi": "L'EC Bahia affronta il CA Mineiro in un match cruciale per le posizioni di vertice, puntando sulla solidità interna e sulla creatività di Éverton Ribeiro a centrocampo. Il CA Mineiro risponde con una rosa di grande qualità tecnica, guidata dall'estro di Gustavo Scarpa e dalla finalizzazione di Mateo Cassierra. Entrambe le squadre prediligono un calcio propositivo, il che suggerisce una partita aperta con frequenti ribaltamenti di fronte e duelli fisici sulla mediana.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Ronaldo",
+            "Román Gómez",
+            "Kanu",
+            "David Duarte",
+            "Luciano Juba",
+            "Caio Alexandre",
+            "Jean Lucas",
+            "Éverton Ribeiro",
+            "Ademir Santos",
+            "Willian José",
+            "Everaldo"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Everson",
+            "Ángelo Preciado",
+            "Lyanco",
+            "Vitor Hugo",
+            "Renan Lodi",
+            "Alan Franco",
+            "Maycon",
+            "Gustavo Scarpa",
+            "Reinier",
+            "Igor Gomes",
+            "Mateo Cassierra"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 34,
+        "X": 31,
+        "2": 35
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 66,
+        "12": 69,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 46,
+        "MG3-5": 22,
+        "1+O1.5": 26,
+        "1+O2.5": 18,
+        "2+O1.5": 27,
+        "2+O2.5": 19,
+        "1X+O1.5": 48,
+        "X2+O1.5": 49,
+        "1X+GG": 44,
+        "X2+GG": 45,
+        "GG+O2.5": 42,
+        "1+GG": 22,
+        "2+GG": 23,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Willian José",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Everaldo",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mateo Cassierra",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Gustavo Scarpa",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Kanu",
+          "ruolo": "Difensore",
+          "motivo": "Intervento tattico per fermare contropiede",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Caio Alexandre",
+          "ruolo": "Centrocampista",
+          "motivo": "Eccesso di foga nel pressing",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lyanco",
+          "ruolo": "Difensore",
+          "motivo": "Gioco scorretto su inserimento avversario",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alan Franco",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste reiterate verso il direttore di gara",
+          "prob": 22
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "GG",
+        "probabilita": 58,
+        "motivazione_breve": "Entrambe le squadre dispongono di attacchi prolifici e difese non sempre ermetiche."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#005696",
+          "#ED1C24"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 560662,
       "comp": "PL",
       "compNome": "Premier League",
@@ -8250,6 +8406,162 @@
           "#000000"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 902547821,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-04T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Pisa",
+      "trasf": "Sampdoria",
+      "score": null,
+      "analisi": "Il Pisa affronta la Sampdoria in un match di Serie B molto equilibrato, caratterizzato da grande densità a centrocampo e duelli fisici sulle fasce. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla vena realizzativa dei propri attaccanti, mentre la Sampdoria risponde con una retroguardia solida e ripartenze veloci. Ci si attende una gara tattica ma aperta a diverse soluzioni offensive.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Adrian Šemper",
+            "Alessandro Confente",
+            "Antonio Caracciolo",
+            "Arturo Calabresi",
+            "Andrea Primasso",
+            "Ante Vuković",
+            "Emanuele Rao",
+            "Daniel Denoon",
+            "Andrea Petagna",
+            "Adrian Šemper",
+            "Arturo Calabresi"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alex Ferrari",
+            "Alessandro Di Pardo",
+            "Bjorn Meijer",
+            "Alessandro Bellemo",
+            "Antonin Barak",
+            "Antoine Makoumbou",
+            "Antonino La Gumina",
+            "Bernardo Corradi",
+            "Alberico Evani",
+            "Andrey Nikolaev Krastev",
+            "Alex Ferrari"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 52,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 40,
+        "1+O2.5": 28,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 42,
+        "X2+GG": 38,
+        "GG+O2.5": 42,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andrea Petagna",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Emanuele Rao",
+          "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonino La Gumina",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonin Barak",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Antonio Caracciolo",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi ripetuti su rapidi contropiede avversari",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Arturo Calabresi",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri lungo la fascia laterale",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Bellemo",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per interrompere la manovra centrale",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alex Ferrari",
+          "ruolo": "Difensore",
+          "motivo": "Tempistiche di intervento errate contro i centravanti",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 40,
+        "motivazione_breve": "Vittoria casalinga probabile con almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#000000",
+          "#0055A5"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#002B49",
+          "#FF0000"
+        ],
+        "pattern": "horizontal"
       }
     },
     {
