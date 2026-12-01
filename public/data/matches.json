@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T09:38:10.262845+00:00",
-  "aggiornato": "2026-12-01T09:38:10.262845+00:00",
+  "updated_at": "2026-12-01T16:00:26.559258+00:00",
+  "aggiornato": "2026-12-01T16:00:26.559258+00:00",
   "matches": [
     {
       "id": 560668,
@@ -315,162 +315,6 @@
       }
     },
     {
-      "id": 560669,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T19:30:00Z",
-      "stato": "TIMED",
-      "casa": "Manchester City FC",
-      "trasf": "Leeds United FC",
-      "score": null,
-      "analisi": "Il Manchester City affronta il Leeds United all'Etihad Stadium con un netto favore nei pronostici grazie a una rosa superiore dal punto di vista tecnico e tattico. Gli ospiti si affideranno a un blocco difensivo compatto guidato da Joe Rodon e Ethan Ampadu per arginare la pressione offensiva dei padroni di casa. La qualità palleggio di Phil Foden e la profondità garantita da Erling Haaland dovrebbero comunque fare la differenza nel corso dei novanta minuti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gianluigi Donnarumma",
-            "Rico Lewis",
-            "Rúben Dias",
-            "Marc Guéhi",
-            "Joško Gvardiol",
-            "Mateo Kovačić",
-            "Enzo Fernández",
-            "Phil Foden",
-            "Antoine Semenyo",
-            "Jeremy Doku",
-            "Erling Haaland"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "James Trafford",
-            "Jayden Bogle",
-            "Nico Elvedi",
-            "Joe Rodon",
-            "Gabriel Gudmundsson",
-            "Daniel James",
-            "Ethan Ampadu",
-            "Sean Longstaff",
-            "Noah Okafor",
-            "Dominic Calvert-Lewin",
-            "Lukas Nmecha"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 75,
-        "X": 18,
-        "2": 7
-      },
-      "mercati_completi": {
-        "1X": 93,
-        "X2": 25,
-        "12": 82,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 70,
-        "O3.5": 30,
-        "MG1-2": 35,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 72,
-        "MG3-5": 45,
-        "1+O1.5": 72,
-        "1+O2.5": 55,
-        "2+O1.5": 7,
-        "2+O2.5": 5,
-        "1X+O1.5": 78,
-        "X2+O1.5": 22,
-        "1X+GG": 44,
-        "X2+GG": 18,
-        "GG+O2.5": 48,
-        "1+GG": 38,
-        "2+GG": 6,
-        "2+U3.5": 7
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Erling Haaland",
-          "ruolo": "Attaccante",
-          "prob": 68
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Phil Foden",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dominic Calvert-Lewin",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Noah Okafor",
-          "ruolo": "Attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rico Lewis",
-          "ruolo": "Difensore",
-          "motivo": "Interventi in ritardo sulle ripartenze esterne di Daniel James",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mateo Kovačić",
-          "ruolo": "Centrocampista",
-          "motivo": "Fattore tattico per interrompere la transizione avversaria",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ethan Ampadu",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di contenimento costante su Foden e linee di trequarti",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Rodon",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti in area di rigore contro Haaland",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 72,
-        "motivazione_breve": "Superiorità tecnica netta del City e attacco prolifico in casa."
-      },
-      "affidabilita": 88,
-      "stemma_casa": {
-        "colori": [
-          "#6CABDD",
-          "#1C2C5B"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFFFFF",
-          "#1D3557"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 560665,
       "comp": "PL",
       "compNome": "Premier League",
@@ -778,6 +622,162 @@
         "colori": [
           "#EB172B",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 560669,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Manchester City FC",
+      "trasf": "Leeds United FC",
+      "score": null,
+      "analisi": "Il Manchester City affronta il Leeds United all'Etihad Stadium con un netto favore nei pronostici grazie a una rosa superiore dal punto di vista tecnico e tattico. Gli ospiti si affideranno a un blocco difensivo compatto guidato da Joe Rodon e Ethan Ampadu per arginare la pressione offensiva dei padroni di casa. La qualità palleggio di Phil Foden e la profondità garantita da Erling Haaland dovrebbero comunque fare la differenza nel corso dei novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Gianluigi Donnarumma",
+            "Rico Lewis",
+            "Rúben Dias",
+            "Marc Guéhi",
+            "Joško Gvardiol",
+            "Mateo Kovačić",
+            "Enzo Fernández",
+            "Phil Foden",
+            "Antoine Semenyo",
+            "Jeremy Doku",
+            "Erling Haaland"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "James Trafford",
+            "Jayden Bogle",
+            "Nico Elvedi",
+            "Joe Rodon",
+            "Gabriel Gudmundsson",
+            "Daniel James",
+            "Ethan Ampadu",
+            "Sean Longstaff",
+            "Noah Okafor",
+            "Dominic Calvert-Lewin",
+            "Lukas Nmecha"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 75,
+        "X": 18,
+        "2": 7
+      },
+      "mercati_completi": {
+        "1X": 93,
+        "X2": 25,
+        "12": 82,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 70,
+        "O3.5": 30,
+        "MG1-2": 35,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 72,
+        "MG3-5": 45,
+        "1+O1.5": 72,
+        "1+O2.5": 55,
+        "2+O1.5": 7,
+        "2+O2.5": 5,
+        "1X+O1.5": 78,
+        "X2+O1.5": 22,
+        "1X+GG": 44,
+        "X2+GG": 18,
+        "GG+O2.5": 48,
+        "1+GG": 38,
+        "2+GG": 6,
+        "2+U3.5": 7
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Erling Haaland",
+          "ruolo": "Attaccante",
+          "prob": 68
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Phil Foden",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Dominic Calvert-Lewin",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Noah Okafor",
+          "ruolo": "Attaccante",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rico Lewis",
+          "ruolo": "Difensore",
+          "motivo": "Interventi in ritardo sulle ripartenze esterne di Daniel James",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mateo Kovačić",
+          "ruolo": "Centrocampista",
+          "motivo": "Fattore tattico per interrompere la transizione avversaria",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ethan Ampadu",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di contenimento costante su Foden e linee di trequarti",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Rodon",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti in area di rigore contro Haaland",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 72,
+        "motivazione_breve": "Superiorità tecnica netta del City e attacco prolifico in casa."
+      },
+      "affidabilita": 88,
+      "stemma_casa": {
+        "colori": [
+          "#6CABDD",
+          "#1C2C5B"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#1D3557"
         ],
         "pattern": "vertical"
       }
@@ -4002,108 +4002,6 @@
       }
     },
     {
-      "id": 800088754,
-      "comp": "DFB",
-      "compNome": "DFB-Pokal",
-      "data": "2026-12-02T17:00:00Z",
-      "stato": "TIMED",
-      "casa": "1. FC Kaiserslautern",
-      "trasf": "SC Freiburg",
-      "score": null,
-      "analisi": "Il Kaiserslautern affronta il Friburgo in questa sfida di DFB-Pokal puntando sul fattore campo per colmare il divario tecnico. Il Friburgo parte favorito grazie a una maggiore solidità difensiva e a un tasso tecnico superiore. Ci si attende una gara tattica ma con gli ospiti capaci di imporre il proprio gioco alla distanza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Giocatore 1",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Giocatore 1",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 30,
-        "2": 45
-      },
-      "mercati_completi": {
-        "1X": 65,
-        "X2": 75,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 80,
-        "O3.5": 20,
-        "MG1-2": 45,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 40,
-        "1+O1.5": 30,
-        "1+O2.5": 22,
-        "2+O1.5": 40,
-        "2+O2.5": 32,
-        "1X+O1.5": 42,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 28,
-        "2+U3.5": 40
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Friburgo favorito con match da almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 800088750,
       "comp": "DFB",
       "compNome": "DFB-Pokal",
@@ -4611,6 +4509,108 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 800088754,
+      "comp": "DFB",
+      "compNome": "DFB-Pokal",
+      "data": "2026-12-02T17:00:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Kaiserslautern",
+      "trasf": "SC Freiburg",
+      "score": null,
+      "analisi": "Il Kaiserslautern affronta il Friburgo in questa sfida di DFB-Pokal puntando sul fattore campo per colmare il divario tecnico. Il Friburgo parte favorito grazie a una maggiore solidità difensiva e a un tasso tecnico superiore. Ci si attende una gara tattica ma con gli ospiti capaci di imporre il proprio gioco alla distanza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Giocatore 1",
+            "Giocatore 2",
+            "Giocatore 3",
+            "Giocatore 4",
+            "Giocatore 5",
+            "Giocatore 6",
+            "Giocatore 7",
+            "Giocatore 8",
+            "Giocatore 9",
+            "Giocatore 10",
+            "Giocatore 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Giocatore 1",
+            "Giocatore 2",
+            "Giocatore 3",
+            "Giocatore 4",
+            "Giocatore 5",
+            "Giocatore 6",
+            "Giocatore 7",
+            "Giocatore 8",
+            "Giocatore 9",
+            "Giocatore 10",
+            "Giocatore 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 25,
+        "X": 30,
+        "2": 45
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 75,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 40,
+        "1+O1.5": 30,
+        "1+O2.5": 22,
+        "2+O1.5": 40,
+        "2+O2.5": 32,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 44,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 28,
+        "2+U3.5": 40
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Friburgo favorito con match da almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
@@ -5132,162 +5132,6 @@
       }
     },
     {
-      "id": 560669,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-02T19:30:00Z",
-      "stato": "TIMED",
-      "casa": "Manchester City FC",
-      "trasf": "Leeds United FC",
-      "score": null,
-      "analisi": "Il Manchester City affronta il Leeds United all'Etihad Stadium con un netto favore nei pronostici grazie a una rosa superiore dal punto di vista tecnico e tattico. Gli ospiti si affideranno a un blocco difensivo compatto guidato da Joe Rodon e Ethan Ampadu per arginare la pressione offensiva dei padroni di casa. La qualità palleggio di Phil Foden e la profondità garantita da Erling Haaland dovrebbero comunque fare la differenza nel corso dei novanta minuti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gianluigi Donnarumma",
-            "Rico Lewis",
-            "Rúben Dias",
-            "Marc Guéhi",
-            "Joško Gvardiol",
-            "Mateo Kovačić",
-            "Enzo Fernández",
-            "Phil Foden",
-            "Antoine Semenyo",
-            "Jeremy Doku",
-            "Erling Haaland"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "James Trafford",
-            "Jayden Bogle",
-            "Nico Elvedi",
-            "Joe Rodon",
-            "Gabriel Gudmundsson",
-            "Daniel James",
-            "Ethan Ampadu",
-            "Sean Longstaff",
-            "Noah Okafor",
-            "Dominic Calvert-Lewin",
-            "Lukas Nmecha"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 75,
-        "X": 18,
-        "2": 7
-      },
-      "mercati_completi": {
-        "1X": 93,
-        "X2": 25,
-        "12": 82,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 70,
-        "O3.5": 30,
-        "MG1-2": 35,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 72,
-        "MG3-5": 45,
-        "1+O1.5": 72,
-        "1+O2.5": 55,
-        "2+O1.5": 7,
-        "2+O2.5": 5,
-        "1X+O1.5": 78,
-        "X2+O1.5": 22,
-        "1X+GG": 44,
-        "X2+GG": 18,
-        "GG+O2.5": 48,
-        "1+GG": 38,
-        "2+GG": 6,
-        "2+U3.5": 7
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Erling Haaland",
-          "ruolo": "Attaccante",
-          "prob": 68
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Phil Foden",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dominic Calvert-Lewin",
-          "ruolo": "Attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Noah Okafor",
-          "ruolo": "Attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rico Lewis",
-          "ruolo": "Difensore",
-          "motivo": "Interventi in ritardo sulle ripartenze esterne di Daniel James",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mateo Kovačić",
-          "ruolo": "Centrocampista",
-          "motivo": "Fattore tattico per interrompere la transizione avversaria",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ethan Ampadu",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di contenimento costante su Foden e linee di trequarti",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Rodon",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti in area di rigore contro Haaland",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 72,
-        "motivazione_breve": "Superiorità tecnica netta del City e attacco prolifico in casa."
-      },
-      "affidabilita": 88,
-      "stemma_casa": {
-        "colori": [
-          "#6CABDD",
-          "#1C2C5B"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFFFFF",
-          "#1D3557"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 560665,
       "comp": "PL",
       "compNome": "Premier League",
@@ -5595,6 +5439,162 @@
         "colori": [
           "#EB172B",
           "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 560669,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-02T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Manchester City FC",
+      "trasf": "Leeds United FC",
+      "score": null,
+      "analisi": "Il Manchester City affronta il Leeds United all'Etihad Stadium con un netto favore nei pronostici grazie a una rosa superiore dal punto di vista tecnico e tattico. Gli ospiti si affideranno a un blocco difensivo compatto guidato da Joe Rodon e Ethan Ampadu per arginare la pressione offensiva dei padroni di casa. La qualità palleggio di Phil Foden e la profondità garantita da Erling Haaland dovrebbero comunque fare la differenza nel corso dei novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Gianluigi Donnarumma",
+            "Rico Lewis",
+            "Rúben Dias",
+            "Marc Guéhi",
+            "Joško Gvardiol",
+            "Mateo Kovačić",
+            "Enzo Fernández",
+            "Phil Foden",
+            "Antoine Semenyo",
+            "Jeremy Doku",
+            "Erling Haaland"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "James Trafford",
+            "Jayden Bogle",
+            "Nico Elvedi",
+            "Joe Rodon",
+            "Gabriel Gudmundsson",
+            "Daniel James",
+            "Ethan Ampadu",
+            "Sean Longstaff",
+            "Noah Okafor",
+            "Dominic Calvert-Lewin",
+            "Lukas Nmecha"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 75,
+        "X": 18,
+        "2": 7
+      },
+      "mercati_completi": {
+        "1X": 93,
+        "X2": 25,
+        "12": 82,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 70,
+        "O3.5": 30,
+        "MG1-2": 35,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 72,
+        "MG3-5": 45,
+        "1+O1.5": 72,
+        "1+O2.5": 55,
+        "2+O1.5": 7,
+        "2+O2.5": 5,
+        "1X+O1.5": 78,
+        "X2+O1.5": 22,
+        "1X+GG": 44,
+        "X2+GG": 18,
+        "GG+O2.5": 48,
+        "1+GG": 38,
+        "2+GG": 6,
+        "2+U3.5": 7
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Erling Haaland",
+          "ruolo": "Attaccante",
+          "prob": 68
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Phil Foden",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Dominic Calvert-Lewin",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Noah Okafor",
+          "ruolo": "Attaccante",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rico Lewis",
+          "ruolo": "Difensore",
+          "motivo": "Interventi in ritardo sulle ripartenze esterne di Daniel James",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mateo Kovačić",
+          "ruolo": "Centrocampista",
+          "motivo": "Fattore tattico per interrompere la transizione avversaria",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ethan Ampadu",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di contenimento costante su Foden e linee di trequarti",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Rodon",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti in area di rigore contro Haaland",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 72,
+        "motivazione_breve": "Superiorità tecnica netta del City e attacco prolifico in casa."
+      },
+      "affidabilita": 88,
+      "stemma_casa": {
+        "colori": [
+          "#6CABDD",
+          "#1C2C5B"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#1D3557"
         ],
         "pattern": "vertical"
       }
@@ -8819,108 +8819,6 @@
       }
     },
     {
-      "id": 800088754,
-      "comp": "DFB",
-      "compNome": "DFB-Pokal",
-      "data": "2026-12-02T17:00:00Z",
-      "stato": "TIMED",
-      "casa": "1. FC Kaiserslautern",
-      "trasf": "SC Freiburg",
-      "score": null,
-      "analisi": "Il Kaiserslautern affronta il Friburgo in questa sfida di DFB-Pokal puntando sul fattore campo per colmare il divario tecnico. Il Friburgo parte favorito grazie a una maggiore solidità difensiva e a un tasso tecnico superiore. Ci si attende una gara tattica ma con gli ospiti capaci di imporre il proprio gioco alla distanza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Giocatore 1",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Giocatore 1",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 30,
-        "2": 45
-      },
-      "mercati_completi": {
-        "1X": 65,
-        "X2": 75,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 34,
-        "O1.5": 66,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 80,
-        "O3.5": 20,
-        "MG1-2": 45,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 40,
-        "1+O1.5": 30,
-        "1+O2.5": 22,
-        "2+O1.5": 40,
-        "2+O2.5": 32,
-        "1X+O1.5": 42,
-        "X2+O1.5": 52,
-        "1X+GG": 38,
-        "X2+GG": 44,
-        "GG+O2.5": 40,
-        "1+GG": 20,
-        "2+GG": 28,
-        "2+U3.5": 40
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Friburgo favorito con match da almeno due reti complessive."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 800088750,
       "comp": "DFB",
       "compNome": "DFB-Pokal",
@@ -9428,6 +9326,108 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 800088754,
+      "comp": "DFB",
+      "compNome": "DFB-Pokal",
+      "data": "2026-12-02T17:00:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Kaiserslautern",
+      "trasf": "SC Freiburg",
+      "score": null,
+      "analisi": "Il Kaiserslautern affronta il Friburgo in questa sfida di DFB-Pokal puntando sul fattore campo per colmare il divario tecnico. Il Friburgo parte favorito grazie a una maggiore solidità difensiva e a un tasso tecnico superiore. Ci si attende una gara tattica ma con gli ospiti capaci di imporre il proprio gioco alla distanza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Giocatore 1",
+            "Giocatore 2",
+            "Giocatore 3",
+            "Giocatore 4",
+            "Giocatore 5",
+            "Giocatore 6",
+            "Giocatore 7",
+            "Giocatore 8",
+            "Giocatore 9",
+            "Giocatore 10",
+            "Giocatore 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Giocatore 1",
+            "Giocatore 2",
+            "Giocatore 3",
+            "Giocatore 4",
+            "Giocatore 5",
+            "Giocatore 6",
+            "Giocatore 7",
+            "Giocatore 8",
+            "Giocatore 9",
+            "Giocatore 10",
+            "Giocatore 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 25,
+        "X": 30,
+        "2": 45
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 75,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 40,
+        "1+O1.5": 30,
+        "1+O2.5": 22,
+        "2+O1.5": 40,
+        "2+O2.5": 32,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 38,
+        "X2+GG": 44,
+        "GG+O2.5": 40,
+        "1+GG": 20,
+        "2+GG": 28,
+        "2+U3.5": 40
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Friburgo favorito con match da almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
