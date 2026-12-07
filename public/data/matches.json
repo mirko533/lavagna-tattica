@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:42:00.296687+00:00",
-  "aggiornato": "2026-12-07T08:42:00.296687+00:00",
+  "updated_at": "2026-12-07T14:56:20.471380+00:00",
+  "aggiornato": "2026-12-07T14:56:20.471380+00:00",
   "matches": [
     {
       "id": 558506,
@@ -2493,6 +2493,162 @@
       }
     },
     {
+      "id": 575415,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-08T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "FC Barcelona",
+      "trasf": "Manchester City FC",
+      "score": null,
+      "analisi": "Il FC Barcelona affronta il Manchester City in un big match di Champions League caratterizzato da un elevato potenziale offensivo da entrambe le parti. I catalani puntano sulla rapidità di Lamine Yamal e la visione di Pedri, mentre gli ospiti rispondono con la fisicità di Erling Haaland e la qualità di Phil Foden. Ci si attende una gara aperta, ricca di duelli a centrocampo e transizioni veloci, con diverse occasioni da rete.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Wojciech Szczęsny",
+            "Jules Koundé",
+            "Pau Cubarsí",
+            "Andreas Christensen",
+            "Álex Balde",
+            "Pedri",
+            "Frenkie de Jong",
+            "Dani Olmo",
+            "Lamine Yamal",
+            "Gabriel Jesus",
+            "Raphinha"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Gianluigi Donnarumma",
+            "Rico Lewis",
+            "Rúben Dias",
+            "Marc Guéhi",
+            "Joško Gvardiol",
+            "Phil Foden",
+            "Enzo Fernández",
+            "Mateo Kovačić",
+            "Jeremy Doku",
+            "Erling Haaland",
+            "Rayan Cherki"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 62,
+        "NG": 38,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 54,
+        "MG2-4": 74,
+        "MG3-5": 38,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 28,
+        "2+O2.5": 18,
+        "1X+O1.5": 52,
+        "X2+O1.5": 46,
+        "1X+GG": 48,
+        "X2+GG": 42,
+        "GG+O2.5": 54,
+        "1+GG": 28,
+        "2+GG": 24,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Lamine Yamal",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Gabriel Jesus",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Erling Haaland",
+          "ruolo": "Attaccante",
+          "prob": 55
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Phil Foden",
+          "ruolo": "Centrocampista",
+          "prob": 34
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andreas Christensen",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento della velocità di Haaland",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Álex Balde",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti con le corsie esterne di Doku",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rúben Dias",
+          "ruolo": "Difensore",
+          "motivo": "Interventi tattici per fermare le ripartenze di Yamal",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mateo Kovačić",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese fallose per interrompere la manovra di Pedri",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Barcellona favorito in casa con gara aperta a più di una rete."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#a50044",
+          "#004d98"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#6cabdd",
+          "#1c2c5b"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 575421,
       "comp": "CL",
       "compNome": "Champions League",
@@ -3114,162 +3270,6 @@
           "#ffffff"
         ],
         "pattern": "vertical"
-      }
-    },
-    {
-      "id": 575415,
-      "comp": "CL",
-      "compNome": "Champions League",
-      "data": "2026-12-08T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "FC Barcelona",
-      "trasf": "Manchester City FC",
-      "score": null,
-      "analisi": "Il FC Barcelona affronta il Manchester City in un big match di Champions League caratterizzato da un elevato potenziale offensivo da entrambe le parti. I catalani puntano sulla rapidità di Lamine Yamal e la visione di Pedri, mentre gli ospiti rispondono con la fisicità di Erling Haaland e la qualità di Phil Foden. Ci si attende una gara aperta, ricca di duelli a centrocampo e transizioni veloci, con diverse occasioni da rete.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Wojciech Szczęsny",
-            "Jules Koundé",
-            "Pau Cubarsí",
-            "Andreas Christensen",
-            "Álex Balde",
-            "Pedri",
-            "Frenkie de Jong",
-            "Dani Olmo",
-            "Lamine Yamal",
-            "Gabriel Jesus",
-            "Raphinha"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Gianluigi Donnarumma",
-            "Rico Lewis",
-            "Rúben Dias",
-            "Marc Guéhi",
-            "Joško Gvardiol",
-            "Phil Foden",
-            "Enzo Fernández",
-            "Mateo Kovačić",
-            "Jeremy Doku",
-            "Erling Haaland",
-            "Rayan Cherki"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 28,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 58,
-        "12": 72,
-        "GG": 62,
-        "NG": 38,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 68,
-        "MG2-3": 54,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 36,
-        "1+O2.5": 24,
-        "2+O1.5": 28,
-        "2+O2.5": 18,
-        "1X+O1.5": 52,
-        "X2+O1.5": 46,
-        "1X+GG": 48,
-        "X2+GG": 42,
-        "GG+O2.5": 54,
-        "1+GG": 28,
-        "2+GG": 24,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Lamine Yamal",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Jesus",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Erling Haaland",
-          "ruolo": "Attaccante",
-          "prob": 55
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Phil Foden",
-          "ruolo": "Centrocampista",
-          "prob": 34
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Andreas Christensen",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento della velocità di Haaland",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Álex Balde",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti con le corsie esterne di Doku",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rúben Dias",
-          "ruolo": "Difensore",
-          "motivo": "Interventi tattici per fermare le ripartenze di Yamal",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mateo Kovačić",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese fallose per interrompere la manovra di Pedri",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Barcellona favorito in casa con gara aperta a più di una rete."
-      },
-      "affidabilita": 80,
-      "stemma_casa": {
-        "colori": [
-          "#a50044",
-          "#004d98"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6cabdd",
-          "#1c2c5b"
-        ],
-        "pattern": "solid"
       }
     },
     {
@@ -4186,6 +4186,162 @@
       }
     },
     {
+      "id": 575315,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-09T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Racing Club de Lens",
+      "trasf": "FK Bodø/Glimt",
+      "score": null,
+      "analisi": "Il Lens affronta il FK Bodø/Glimt in una sfida di Champions League che si preannuncia intensa e tatticamente bloccata. I francesi contano sulla solidità difensiva guidata da Jean-Clair Todibo e sulla qualità offensiva di Florian Thauvin e Odsonne Edouard. Gli ospiti norvegesi rispondono con l'organizzazione e il dinamismo a centrocampo di Patrick Berg e Ulrik Saltnes. Ci si attende una gara equilibrata ma con il Lens favorito dal fattore campo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Mathieu Gorgelin",
+            "Jonathan Gradit",
+            "Jean-Clair Todibo",
+            "Matthieu Udol",
+            "Ruben Aguilar",
+            "Amadou Haïdara",
+            "Yacine Titraoui",
+            "Thorgan Hazard",
+            "Florian Thauvin",
+            "Odsonne Edouard",
+            "Florian Sotoca"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Nikita Haikin",
+            "Fredrik Sjøvold",
+            "Odin Lurås Bjørtuft",
+            "Jostein Gundersen",
+            "Fredrik Bjørkan",
+            "Sondre Fet",
+            "Patrick Berg",
+            "Ulrik Saltnes",
+            "Joshua Kitolano",
+            "Isak Määttä",
+            "Martin Lund Andersen"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 79,
+        "O3.5": 21,
+        "MG1-2": 42,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 30,
+        "2+O1.5": 19,
+        "2+O2.5": 13,
+        "1X+O1.5": 56,
+        "X2+O1.5": 38,
+        "1X+GG": 43,
+        "X2+GG": 32,
+        "GG+O2.5": 48,
+        "1+GG": 28,
+        "2+GG": 17,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Odsonne Edouard",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Florian Thauvin",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ulrik Saltnes",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joshua Kitolano",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Gradit",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per fermare le ripartenze veloci degli esterni ospiti",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Amadou Haïdara",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo per spezzare il palleggio avversario",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Patrick Berg",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro intenso di interdizione contro i trequartisti del Lens",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Fredrik Bjørkan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti sulla fascia contro gli inserimenti offensivi avversari",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 44,
+        "motivazione_breve": "Il Lens sfrutta il fattore campo e la qualità superiore per vincere con almeno due gol."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#C8102E",
+          "#FFCD00"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#F1BE48",
+          "#1C3B2B"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 575280,
       "comp": "CL",
       "compNome": "Champions League",
@@ -4654,159 +4810,159 @@
       }
     },
     {
-      "id": 575315,
-      "comp": "CL",
-      "compNome": "Champions League",
+      "id": 561997,
+      "comp": "ELC",
+      "compNome": "Championship",
       "data": "2026-12-09T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Racing Club de Lens",
-      "trasf": "FK Bodø/Glimt",
+      "stato": "SCHEDULED",
+      "casa": "Southampton FC",
+      "trasf": "Burnley FC",
       "score": null,
-      "analisi": "Il Lens affronta il FK Bodø/Glimt in una sfida di Champions League che si preannuncia intensa e tatticamente bloccata. I francesi contano sulla solidità difensiva guidata da Jean-Clair Todibo e sulla qualità offensiva di Florian Thauvin e Odsonne Edouard. Gli ospiti norvegesi rispondono con l'organizzazione e il dinamismo a centrocampo di Patrick Berg e Ulrik Saltnes. Ci si attende una gara equilibrata ma con il Lens favorito dal fattore campo.",
+      "analisi": "Il Southampton affronta il Burnley in un match di Championship molto equilibrato e tattico. I Saints cercano di sfruttare il fattore casalingo grazie alla qualità del proprio centrocampo, mentre gli ospiti puntano su una difesa solida e ripartenze veloci. Ci si attende una partita intensa con duelli fisici a centrocampo e poche vere occasioni nitide.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Mathieu Gorgelin",
-            "Jonathan Gradit",
-            "Jean-Clair Todibo",
-            "Matthieu Udol",
-            "Ruben Aguilar",
-            "Amadou Haïdara",
-            "Yacine Titraoui",
-            "Thorgan Hazard",
-            "Florian Thauvin",
-            "Odsonne Edouard",
-            "Florian Sotoca"
+            "Aaron Ramsdale",
+            "James Bree",
+            "Jack Stephens",
+            "Keven Schlotterbeck",
+            "Welington",
+            "Flynn Downes",
+            "James Ward-Prowse",
+            "Finn Azaz",
+            "Tom Fellows",
+            "Cyle Larin",
+            "Samuel Edozie"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Nikita Haikin",
-            "Fredrik Sjøvold",
-            "Odin Lurås Bjørtuft",
-            "Jostein Gundersen",
-            "Fredrik Bjørkan",
-            "Sondre Fet",
-            "Patrick Berg",
-            "Ulrik Saltnes",
-            "Joshua Kitolano",
-            "Isak Määttä",
-            "Martin Lund Andersen"
+            "James Trafford",
+            "Kyle Walker",
+            "Anel Ahmedhodzic",
+            "Louis Beyer",
+            "Lucas Pires",
+            "Marcus Edwards",
+            "Josh Cullen",
+            "Reo Hatate",
+            "Jacob Bruun Larsen",
+            "Jamie Vardy",
+            "Michael Obafemi"
           ]
         }
       },
       "prob_1x2": {
-        "1": 52,
-        "X": 26,
-        "2": 22
+        "1": 42,
+        "X": 30,
+        "2": 28
       },
       "mercati_completi": {
-        "1X": 78,
-        "X2": 48,
-        "12": 74,
-        "GG": 54,
-        "NG": 46,
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
         "U1.5": 33,
         "O1.5": 67,
         "U2.5": 55,
         "O2.5": 45,
-        "U3.5": 79,
-        "O3.5": 21,
+        "U3.5": 78,
+        "O3.5": 22,
         "MG1-2": 42,
-        "MG1-3": 69,
+        "MG1-3": 68,
         "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 30,
-        "2+O1.5": 19,
-        "2+O2.5": 13,
-        "1X+O1.5": 56,
-        "X2+O1.5": 38,
-        "1X+GG": 43,
-        "X2+GG": 32,
-        "GG+O2.5": 48,
-        "1+GG": 28,
-        "2+GG": 17,
-        "2+U3.5": 20
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 45,
+        "1X+GG": 41,
+        "X2+GG": 35,
+        "GG+O2.5": 40,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 26
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Odsonne Edouard",
+          "giocatore": "Cyle Larin",
           "ruolo": "Attaccante",
-          "prob": 38
+          "prob": 34
         },
         {
           "squadra": "casa",
-          "giocatore": "Florian Thauvin",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ulrik Saltnes",
+          "giocatore": "James Ward-Prowse",
           "ruolo": "Centrocampista",
           "prob": 26
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Joshua Kitolano",
-          "ruolo": "Centrocampista",
-          "prob": 22
+          "giocatore": "Jamie Vardy",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Edwards",
+          "ruolo": "Attaccante",
+          "prob": 24
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Gradit",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per fermare le ripartenze veloci degli esterni ospiti",
-          "prob": 35
+          "giocatore": "Flynn Downes",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per bloccare le ripartenze avversarie",
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Amadou Haïdara",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo per spezzare il palleggio avversario",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Patrick Berg",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro intenso di interdizione contro i trequartisti del Lens",
+          "giocatore": "Jack Stephens",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
           "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Fredrik Bjørkan",
+          "giocatore": "Josh Cullen",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese fallose tattiche a centrocampo",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kyle Walker",
           "ruolo": "Difensore",
-          "motivo": "Duelli costanti sulla fascia contro gli inserimenti offensivi avversari",
-          "prob": 32
+          "motivo": "Contrasti intensi sulle fasce laterali",
+          "prob": 36
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 44,
-        "motivazione_breve": "Il Lens sfrutta il fattore campo e la qualità superiore per vincere con almeno due gol."
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Il fattore casa e la spinta offensiva danno vantaggio al Southampton."
       },
-      "affidabilita": 78,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#C8102E",
-          "#FFCD00"
+          "#D71920",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#F1BE48",
-          "#1C3B2B"
+          "#6C1D45",
+          "#99D6FF"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -5278,162 +5434,6 @@
       }
     },
     {
-      "id": 561997,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-09T20:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Southampton FC",
-      "trasf": "Burnley FC",
-      "score": null,
-      "analisi": "Il Southampton affronta il Burnley in un match di Championship molto equilibrato e tattico. I Saints cercano di sfruttare il fattore casalingo grazie alla qualità del proprio centrocampo, mentre gli ospiti puntano su una difesa solida e ripartenze veloci. Ci si attende una partita intensa con duelli fisici a centrocampo e poche vere occasioni nitide.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aaron Ramsdale",
-            "James Bree",
-            "Jack Stephens",
-            "Keven Schlotterbeck",
-            "Welington",
-            "Flynn Downes",
-            "James Ward-Prowse",
-            "Finn Azaz",
-            "Tom Fellows",
-            "Cyle Larin",
-            "Samuel Edozie"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "James Trafford",
-            "Kyle Walker",
-            "Anel Ahmedhodzic",
-            "Louis Beyer",
-            "Lucas Pires",
-            "Marcus Edwards",
-            "Josh Cullen",
-            "Reo Hatate",
-            "Jacob Bruun Larsen",
-            "Jamie Vardy",
-            "Michael Obafemi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 36,
-        "1+O2.5": 24,
-        "2+O1.5": 24,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 45,
-        "1X+GG": 41,
-        "X2+GG": 35,
-        "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Cyle Larin",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "James Ward-Prowse",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamie Vardy",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marcus Edwards",
-          "ruolo": "Attaccante",
-          "prob": 24
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Flynn Downes",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per bloccare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jack Stephens",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Josh Cullen",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese fallose tattiche a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kyle Walker",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti intensi sulle fasce laterali",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Il fattore casa e la spinta offensiva danno vantaggio al Southampton."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6C1D45",
-          "#99D6FF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 902547828,
       "comp": "SB",
       "compNome": "Serie B",
@@ -5857,160 +5857,6 @@
       "stemma_trasf": {
         "colori": [
           "#87CEEB",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902594765,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-10T15:30:00Z",
-      "stato": "TIMED",
-      "casa": "Kairat Almaty",
-      "trasf": "Universitatea Craiova",
-      "score": null,
-      "analisi": "Il Kairat Almaty sfrutta il fattore campo in Kazakistan affrontando una trasferta complessa per l'Universitatea Craiova. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Danil Ustimenko",
-            "Alexander Mrynskiy",
-            "Aleksandr Martynovich",
-            "Aleksandr Shirobokov",
-            "Damir Kasabulat",
-            "Adilet Sadybekov",
-            "Arsen Buranchiev",
-            "Anton Krachkovskiy",
-            "Abulkhaiyr Abdrakhmanov",
-            "Azamat Tuyakbayev"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Laurențiu Popescu",
-            "Basilio Ndong",
-            "Adrián Rus",
-            "Claude Dielna",
-            "Alexandru Maxim",
-            "Alexandru Cicâldău",
-            "Carlos Mora",
-            "Alexandru Ionuț Mitriță",
-            "Elvir Koljić",
-            "Assad Al-Hamlawi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 52,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 50,
-        "1+O2.5": 30,
-        "2+O1.5": 35,
-        "2+O2.5": 22,
-        "1X+O1.5": 55,
-        "X2+O1.5": 48,
-        "1X+GG": 44,
-        "X2+GG": 40,
-        "GG+O2.5": 45,
-        "1+GG": 22,
-        "2+GG": 19,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Adilet Sadybekov",
-          "ruolo": "centrocampista",
-          "prob": 22
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Abulkhaiyr Abdrakhmanov",
-          "ruolo": "attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alexandru Ionuț Mitriță",
-          "ruolo": "attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Elvir Koljić",
-          "ruolo": "attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Anton Krachkovskiy",
-          "ruolo": "centrocampista",
-          "motivo": "Interventi fallosi per interrompere le ripartenze avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Martynovich",
-          "ruolo": "difensore",
-          "motivo": "Duelli fisici con gli attaccanti ospiti",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Basilio Ndong",
-          "ruolo": "difensore",
-          "motivo": "Ritardo nei recuperi sulla fascia",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adrián Rus",
-          "ruolo": "difensore",
-          "motivo": "Trattenute prolungate in area di rigore",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 55,
-        "motivazione_breve": "Kairat favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#FFCC00",
-          "#003366"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -8509,6 +8355,162 @@
       }
     },
     {
+      "id": 575415,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-08T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "FC Barcelona",
+      "trasf": "Manchester City FC",
+      "score": null,
+      "analisi": "Il FC Barcelona affronta il Manchester City in un big match di Champions League caratterizzato da un elevato potenziale offensivo da entrambe le parti. I catalani puntano sulla rapidità di Lamine Yamal e la visione di Pedri, mentre gli ospiti rispondono con la fisicità di Erling Haaland e la qualità di Phil Foden. Ci si attende una gara aperta, ricca di duelli a centrocampo e transizioni veloci, con diverse occasioni da rete.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Wojciech Szczęsny",
+            "Jules Koundé",
+            "Pau Cubarsí",
+            "Andreas Christensen",
+            "Álex Balde",
+            "Pedri",
+            "Frenkie de Jong",
+            "Dani Olmo",
+            "Lamine Yamal",
+            "Gabriel Jesus",
+            "Raphinha"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Gianluigi Donnarumma",
+            "Rico Lewis",
+            "Rúben Dias",
+            "Marc Guéhi",
+            "Joško Gvardiol",
+            "Phil Foden",
+            "Enzo Fernández",
+            "Mateo Kovačić",
+            "Jeremy Doku",
+            "Erling Haaland",
+            "Rayan Cherki"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 62,
+        "NG": 38,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 54,
+        "MG2-4": 74,
+        "MG3-5": 38,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 28,
+        "2+O2.5": 18,
+        "1X+O1.5": 52,
+        "X2+O1.5": 46,
+        "1X+GG": 48,
+        "X2+GG": 42,
+        "GG+O2.5": 54,
+        "1+GG": 28,
+        "2+GG": 24,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Lamine Yamal",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Gabriel Jesus",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Erling Haaland",
+          "ruolo": "Attaccante",
+          "prob": 55
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Phil Foden",
+          "ruolo": "Centrocampista",
+          "prob": 34
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andreas Christensen",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento della velocità di Haaland",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Álex Balde",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti con le corsie esterne di Doku",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rúben Dias",
+          "ruolo": "Difensore",
+          "motivo": "Interventi tattici per fermare le ripartenze di Yamal",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mateo Kovačić",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese fallose per interrompere la manovra di Pedri",
+          "prob": 42
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Barcellona favorito in casa con gara aperta a più di una rete."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#a50044",
+          "#004d98"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#6cabdd",
+          "#1c2c5b"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 575421,
       "comp": "CL",
       "compNome": "Champions League",
@@ -9130,162 +9132,6 @@
           "#ffffff"
         ],
         "pattern": "vertical"
-      }
-    },
-    {
-      "id": 575415,
-      "comp": "CL",
-      "compNome": "Champions League",
-      "data": "2026-12-08T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "FC Barcelona",
-      "trasf": "Manchester City FC",
-      "score": null,
-      "analisi": "Il FC Barcelona affronta il Manchester City in un big match di Champions League caratterizzato da un elevato potenziale offensivo da entrambe le parti. I catalani puntano sulla rapidità di Lamine Yamal e la visione di Pedri, mentre gli ospiti rispondono con la fisicità di Erling Haaland e la qualità di Phil Foden. Ci si attende una gara aperta, ricca di duelli a centrocampo e transizioni veloci, con diverse occasioni da rete.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Wojciech Szczęsny",
-            "Jules Koundé",
-            "Pau Cubarsí",
-            "Andreas Christensen",
-            "Álex Balde",
-            "Pedri",
-            "Frenkie de Jong",
-            "Dani Olmo",
-            "Lamine Yamal",
-            "Gabriel Jesus",
-            "Raphinha"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Gianluigi Donnarumma",
-            "Rico Lewis",
-            "Rúben Dias",
-            "Marc Guéhi",
-            "Joško Gvardiol",
-            "Phil Foden",
-            "Enzo Fernández",
-            "Mateo Kovačić",
-            "Jeremy Doku",
-            "Erling Haaland",
-            "Rayan Cherki"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 28,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 58,
-        "12": 72,
-        "GG": 62,
-        "NG": 38,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 68,
-        "MG2-3": 54,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 36,
-        "1+O2.5": 24,
-        "2+O1.5": 28,
-        "2+O2.5": 18,
-        "1X+O1.5": 52,
-        "X2+O1.5": 46,
-        "1X+GG": 48,
-        "X2+GG": 42,
-        "GG+O2.5": 54,
-        "1+GG": 28,
-        "2+GG": 24,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Lamine Yamal",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Jesus",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Erling Haaland",
-          "ruolo": "Attaccante",
-          "prob": 55
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Phil Foden",
-          "ruolo": "Centrocampista",
-          "prob": 34
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Andreas Christensen",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento della velocità di Haaland",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Álex Balde",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti con le corsie esterne di Doku",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rúben Dias",
-          "ruolo": "Difensore",
-          "motivo": "Interventi tattici per fermare le ripartenze di Yamal",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mateo Kovačić",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese fallose per interrompere la manovra di Pedri",
-          "prob": 42
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Barcellona favorito in casa con gara aperta a più di una rete."
-      },
-      "affidabilita": 80,
-      "stemma_casa": {
-        "colori": [
-          "#a50044",
-          "#004d98"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6cabdd",
-          "#1c2c5b"
-        ],
-        "pattern": "solid"
       }
     },
     {
@@ -10202,6 +10048,162 @@
       }
     },
     {
+      "id": 575315,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-09T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Racing Club de Lens",
+      "trasf": "FK Bodø/Glimt",
+      "score": null,
+      "analisi": "Il Lens affronta il FK Bodø/Glimt in una sfida di Champions League che si preannuncia intensa e tatticamente bloccata. I francesi contano sulla solidità difensiva guidata da Jean-Clair Todibo e sulla qualità offensiva di Florian Thauvin e Odsonne Edouard. Gli ospiti norvegesi rispondono con l'organizzazione e il dinamismo a centrocampo di Patrick Berg e Ulrik Saltnes. Ci si attende una gara equilibrata ma con il Lens favorito dal fattore campo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Mathieu Gorgelin",
+            "Jonathan Gradit",
+            "Jean-Clair Todibo",
+            "Matthieu Udol",
+            "Ruben Aguilar",
+            "Amadou Haïdara",
+            "Yacine Titraoui",
+            "Thorgan Hazard",
+            "Florian Thauvin",
+            "Odsonne Edouard",
+            "Florian Sotoca"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Nikita Haikin",
+            "Fredrik Sjøvold",
+            "Odin Lurås Bjørtuft",
+            "Jostein Gundersen",
+            "Fredrik Bjørkan",
+            "Sondre Fet",
+            "Patrick Berg",
+            "Ulrik Saltnes",
+            "Joshua Kitolano",
+            "Isak Määttä",
+            "Martin Lund Andersen"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 79,
+        "O3.5": 21,
+        "MG1-2": 42,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 44,
+        "1+O2.5": 30,
+        "2+O1.5": 19,
+        "2+O2.5": 13,
+        "1X+O1.5": 56,
+        "X2+O1.5": 38,
+        "1X+GG": 43,
+        "X2+GG": 32,
+        "GG+O2.5": 48,
+        "1+GG": 28,
+        "2+GG": 17,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Odsonne Edouard",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Florian Thauvin",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ulrik Saltnes",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joshua Kitolano",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Gradit",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per fermare le ripartenze veloci degli esterni ospiti",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Amadou Haïdara",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo per spezzare il palleggio avversario",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Patrick Berg",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro intenso di interdizione contro i trequartisti del Lens",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Fredrik Bjørkan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti sulla fascia contro gli inserimenti offensivi avversari",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 44,
+        "motivazione_breve": "Il Lens sfrutta il fattore campo e la qualità superiore per vincere con almeno due gol."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#C8102E",
+          "#FFCD00"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#F1BE48",
+          "#1C3B2B"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 575280,
       "comp": "CL",
       "compNome": "Champions League",
@@ -10670,159 +10672,159 @@
       }
     },
     {
-      "id": 575315,
-      "comp": "CL",
-      "compNome": "Champions League",
+      "id": 561997,
+      "comp": "ELC",
+      "compNome": "Championship",
       "data": "2026-12-09T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Racing Club de Lens",
-      "trasf": "FK Bodø/Glimt",
+      "stato": "SCHEDULED",
+      "casa": "Southampton FC",
+      "trasf": "Burnley FC",
       "score": null,
-      "analisi": "Il Lens affronta il FK Bodø/Glimt in una sfida di Champions League che si preannuncia intensa e tatticamente bloccata. I francesi contano sulla solidità difensiva guidata da Jean-Clair Todibo e sulla qualità offensiva di Florian Thauvin e Odsonne Edouard. Gli ospiti norvegesi rispondono con l'organizzazione e il dinamismo a centrocampo di Patrick Berg e Ulrik Saltnes. Ci si attende una gara equilibrata ma con il Lens favorito dal fattore campo.",
+      "analisi": "Il Southampton affronta il Burnley in un match di Championship molto equilibrato e tattico. I Saints cercano di sfruttare il fattore casalingo grazie alla qualità del proprio centrocampo, mentre gli ospiti puntano su una difesa solida e ripartenze veloci. Ci si attende una partita intensa con duelli fisici a centrocampo e poche vere occasioni nitide.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Mathieu Gorgelin",
-            "Jonathan Gradit",
-            "Jean-Clair Todibo",
-            "Matthieu Udol",
-            "Ruben Aguilar",
-            "Amadou Haïdara",
-            "Yacine Titraoui",
-            "Thorgan Hazard",
-            "Florian Thauvin",
-            "Odsonne Edouard",
-            "Florian Sotoca"
+            "Aaron Ramsdale",
+            "James Bree",
+            "Jack Stephens",
+            "Keven Schlotterbeck",
+            "Welington",
+            "Flynn Downes",
+            "James Ward-Prowse",
+            "Finn Azaz",
+            "Tom Fellows",
+            "Cyle Larin",
+            "Samuel Edozie"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Nikita Haikin",
-            "Fredrik Sjøvold",
-            "Odin Lurås Bjørtuft",
-            "Jostein Gundersen",
-            "Fredrik Bjørkan",
-            "Sondre Fet",
-            "Patrick Berg",
-            "Ulrik Saltnes",
-            "Joshua Kitolano",
-            "Isak Määttä",
-            "Martin Lund Andersen"
+            "James Trafford",
+            "Kyle Walker",
+            "Anel Ahmedhodzic",
+            "Louis Beyer",
+            "Lucas Pires",
+            "Marcus Edwards",
+            "Josh Cullen",
+            "Reo Hatate",
+            "Jacob Bruun Larsen",
+            "Jamie Vardy",
+            "Michael Obafemi"
           ]
         }
       },
       "prob_1x2": {
-        "1": 52,
-        "X": 26,
-        "2": 22
+        "1": 42,
+        "X": 30,
+        "2": 28
       },
       "mercati_completi": {
-        "1X": 78,
-        "X2": 48,
-        "12": 74,
-        "GG": 54,
-        "NG": 46,
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
         "U1.5": 33,
         "O1.5": 67,
         "U2.5": 55,
         "O2.5": 45,
-        "U3.5": 79,
-        "O3.5": 21,
+        "U3.5": 78,
+        "O3.5": 22,
         "MG1-2": 42,
-        "MG1-3": 69,
+        "MG1-3": 68,
         "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 44,
-        "1+O2.5": 30,
-        "2+O1.5": 19,
-        "2+O2.5": 13,
-        "1X+O1.5": 56,
-        "X2+O1.5": 38,
-        "1X+GG": 43,
-        "X2+GG": 32,
-        "GG+O2.5": 48,
-        "1+GG": 28,
-        "2+GG": 17,
-        "2+U3.5": 20
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 45,
+        "1X+GG": 41,
+        "X2+GG": 35,
+        "GG+O2.5": 40,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 26
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Odsonne Edouard",
+          "giocatore": "Cyle Larin",
           "ruolo": "Attaccante",
-          "prob": 38
+          "prob": 34
         },
         {
           "squadra": "casa",
-          "giocatore": "Florian Thauvin",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ulrik Saltnes",
+          "giocatore": "James Ward-Prowse",
           "ruolo": "Centrocampista",
           "prob": 26
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Joshua Kitolano",
-          "ruolo": "Centrocampista",
-          "prob": 22
+          "giocatore": "Jamie Vardy",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Edwards",
+          "ruolo": "Attaccante",
+          "prob": 24
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Gradit",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per fermare le ripartenze veloci degli esterni ospiti",
-          "prob": 35
+          "giocatore": "Flynn Downes",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per bloccare le ripartenze avversarie",
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Amadou Haïdara",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo per spezzare il palleggio avversario",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Patrick Berg",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro intenso di interdizione contro i trequartisti del Lens",
+          "giocatore": "Jack Stephens",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
           "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Fredrik Bjørkan",
+          "giocatore": "Josh Cullen",
+          "ruolo": "Centrocampista",
+          "motivo": "Spese fallose tattiche a centrocampo",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kyle Walker",
           "ruolo": "Difensore",
-          "motivo": "Duelli costanti sulla fascia contro gli inserimenti offensivi avversari",
-          "prob": 32
+          "motivo": "Contrasti intensi sulle fasce laterali",
+          "prob": 36
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 44,
-        "motivazione_breve": "Il Lens sfrutta il fattore campo e la qualità superiore per vincere con almeno due gol."
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Il fattore casa e la spinta offensiva danno vantaggio al Southampton."
       },
-      "affidabilita": 78,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#C8102E",
-          "#FFCD00"
+          "#D71920",
+          "#FFFFFF"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#F1BE48",
-          "#1C3B2B"
+          "#6C1D45",
+          "#99D6FF"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -11294,162 +11296,6 @@
       }
     },
     {
-      "id": 561997,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-09T20:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Southampton FC",
-      "trasf": "Burnley FC",
-      "score": null,
-      "analisi": "Il Southampton affronta il Burnley in un match di Championship molto equilibrato e tattico. I Saints cercano di sfruttare il fattore casalingo grazie alla qualità del proprio centrocampo, mentre gli ospiti puntano su una difesa solida e ripartenze veloci. Ci si attende una partita intensa con duelli fisici a centrocampo e poche vere occasioni nitide.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aaron Ramsdale",
-            "James Bree",
-            "Jack Stephens",
-            "Keven Schlotterbeck",
-            "Welington",
-            "Flynn Downes",
-            "James Ward-Prowse",
-            "Finn Azaz",
-            "Tom Fellows",
-            "Cyle Larin",
-            "Samuel Edozie"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "James Trafford",
-            "Kyle Walker",
-            "Anel Ahmedhodzic",
-            "Louis Beyer",
-            "Lucas Pires",
-            "Marcus Edwards",
-            "Josh Cullen",
-            "Reo Hatate",
-            "Jacob Bruun Larsen",
-            "Jamie Vardy",
-            "Michael Obafemi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 36,
-        "1+O2.5": 24,
-        "2+O1.5": 24,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 45,
-        "1X+GG": 41,
-        "X2+GG": 35,
-        "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Cyle Larin",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "James Ward-Prowse",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamie Vardy",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marcus Edwards",
-          "ruolo": "Attaccante",
-          "prob": 24
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Flynn Downes",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per bloccare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Jack Stephens",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti ospiti",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Josh Cullen",
-          "ruolo": "Centrocampista",
-          "motivo": "Spese fallose tattiche a centrocampo",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kyle Walker",
-          "ruolo": "Difensore",
-          "motivo": "Contrasti intensi sulle fasce laterali",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Il fattore casa e la spinta offensiva danno vantaggio al Southampton."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6C1D45",
-          "#99D6FF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 902547828,
       "comp": "SB",
       "compNome": "Serie B",
@@ -11873,160 +11719,6 @@
       "stemma_trasf": {
         "colori": [
           "#87CEEB",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902594765,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-10T15:30:00Z",
-      "stato": "TIMED",
-      "casa": "Kairat Almaty",
-      "trasf": "Universitatea Craiova",
-      "score": null,
-      "analisi": "Il Kairat Almaty sfrutta il fattore campo in Kazakistan affrontando una trasferta complessa per l'Universitatea Craiova. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Danil Ustimenko",
-            "Alexander Mrynskiy",
-            "Aleksandr Martynovich",
-            "Aleksandr Shirobokov",
-            "Damir Kasabulat",
-            "Adilet Sadybekov",
-            "Arsen Buranchiev",
-            "Anton Krachkovskiy",
-            "Abulkhaiyr Abdrakhmanov",
-            "Azamat Tuyakbayev"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Laurențiu Popescu",
-            "Basilio Ndong",
-            "Adrián Rus",
-            "Claude Dielna",
-            "Alexandru Maxim",
-            "Alexandru Cicâldău",
-            "Carlos Mora",
-            "Alexandru Ionuț Mitriță",
-            "Elvir Koljić",
-            "Assad Al-Hamlawi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 52,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 50,
-        "1+O2.5": 30,
-        "2+O1.5": 35,
-        "2+O2.5": 22,
-        "1X+O1.5": 55,
-        "X2+O1.5": 48,
-        "1X+GG": 44,
-        "X2+GG": 40,
-        "GG+O2.5": 45,
-        "1+GG": 22,
-        "2+GG": 19,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Adilet Sadybekov",
-          "ruolo": "centrocampista",
-          "prob": 22
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Abulkhaiyr Abdrakhmanov",
-          "ruolo": "attaccante",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Alexandru Ionuț Mitriță",
-          "ruolo": "attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Elvir Koljić",
-          "ruolo": "attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Anton Krachkovskiy",
-          "ruolo": "centrocampista",
-          "motivo": "Interventi fallosi per interrompere le ripartenze avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Martynovich",
-          "ruolo": "difensore",
-          "motivo": "Duelli fisici con gli attaccanti ospiti",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Basilio Ndong",
-          "ruolo": "difensore",
-          "motivo": "Ritardo nei recuperi sulla fascia",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adrián Rus",
-          "ruolo": "difensore",
-          "motivo": "Trattenute prolungate in area di rigore",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 55,
-        "motivazione_breve": "Kairat favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#FFCC00",
-          "#003366"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#003399",
           "#FFFFFF"
         ],
         "pattern": "solid"
