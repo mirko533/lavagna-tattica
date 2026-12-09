@@ -1,16 +1,19 @@
 {
-  "updated_at": "2026-12-09T15:39:33.165448+00:00",
-  "aggiornato": "2026-12-09T15:39:33.165448+00:00",
+  "updated_at": "2026-12-09T18:50:44.260182+00:00",
+  "aggiornato": "2026-12-09T18:50:44.260182+00:00",
   "matches": [
     {
       "id": 575422,
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T17:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Real Betis Balompié",
       "trasf": "Como 1907",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Gli spagnoli puntano sulla qualità tecnica di Isco e sulla velocità di Antony per scardinare la difesa avversaria.  Gli ospiti rispondono con un blocco compatto guidato da Nico Paz e la fisicità di Moise Kean in attacco.  Si preannuncia una partita tattica, decisa dai dettagli nei duelli sulle fasce.",
       "formazioni": {
         "casa": {
@@ -163,10 +166,13 @@
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T17:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "ŠK Slovan Bratislava",
       "trasf": "FK Shakhtar Donetsk",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Lo Slovan Bratislava affronta lo Shakhtar Donetsk in questa sfida di Champions League affidandosi al limitato organico a disposizione. Gli ospiti ucraini vantano una rosa tecnica di spessore internazionale guidata da elementi di qualità come Traoré e Eguinaldo. Tatticamente lo Shakhtar cercherà di imporre il proprio palleggio sfruttando le fasce, mentre i padroni di casa punteranno sulle ripartenze.",
       "formazioni": {
         "casa": {
@@ -916,162 +922,6 @@
       }
     },
     {
-      "id": 575317,
-      "comp": "CL",
-      "compNome": "Champions League",
-      "data": "2026-12-09T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "LASK Linz",
-      "trasf": "Fenerbahçe SK",
-      "score": null,
-      "analisi": "Il LASK Linz affronta il Fenerbahçe in questa delicata sfida di Champions League puntando sul fattore campo e su una solida organizzazione tattica. La squadra turca vanta tuttavia un tasso tecnico superiore, guidata da stelle internazionali in ogni reparto e favorita dal pronostico. Ci si attende una partita intensa, con gli ospiti votati al controllo del gioco e i padroni di casa pronti a colpire in ripartenza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Tobias Schützenauer",
-            "George Bello",
-            "Andrés Andrade",
-            "Xavier Mbuyamba",
-            "Kasper Mølgaard Jørgensen",
-            "Sascha Horvath",
-            "Robert Ljubicic",
-            "Alessandro Schöpf",
-            "Moses Usor",
-            "Saša Kalajdžić",
-            "Christoph Lang"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Ederson",
-            "Mert Müldür",
-            "Rodrigo Becão",
-            "Milan Škriniar",
-            "Nathan Aké",
-            "Marco Asensio",
-            "N'Golo Kanté",
-            "Mattéo Guendouzi",
-            "İrfan Kahveci",
-            "Romelu Lukaku",
-            "Talisca"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 30,
-        "2": 45
-      },
-      "mercati_completi": {
-        "1X": 55,
-        "X2": 75,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 30,
-        "1+O2.5": 20,
-        "2+O1.5": 52,
-        "2+O2.5": 38,
-        "1X+O1.5": 40,
-        "X2+O1.5": 60,
-        "1X+GG": 35,
-        "X2+GG": 45,
-        "GG+O2.5": 38,
-        "1+GG": 22,
-        "2+GG": 32,
-        "2+U3.5": 40
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Saša Kalajdžić",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Moses Usor",
-          "ruolo": "Attaccante",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Romelu Lukaku",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marco Asensio",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Andrés Andrade",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento delle avanzate centrali avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sascha Horvath",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "N'Golo Kanté",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici di interruzione",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Becão",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici aerei con l'attacco di casa",
-          "prob": 40
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Fenerbahçe superiore, vittoria con almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#002b49",
-          "#ffed00"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 575286,
       "comp": "CL",
       "compNome": "Champions League",
@@ -1540,159 +1390,159 @@
       }
     },
     {
-      "id": 575280,
+      "id": 575317,
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Arsenal FC",
-      "trasf": "Real Madrid CF",
+      "casa": "LASK Linz",
+      "trasf": "Fenerbahçe SK",
       "score": null,
-      "analisi": "L'Arsenal affronta il Real Madrid in una supersfida di Champions League caratterizzata da un'alta intensità tattica a centrocampo. I Gunners sfruttano il fattore campo e la spinta sugli esterni, mentre i Blancos rispondono con la qualità e la velocità letale del tridente offensivo. Ci si attende una gara aperta e ricca di duelli spettacolari tra reparti di altissimo livello europeo.",
+      "analisi": "Il LASK Linz affronta il Fenerbahçe in questa delicata sfida di Champions League puntando sul fattore campo e su una solida organizzazione tattica. La squadra turca vanta tuttavia un tasso tecnico superiore, guidata da stelle internazionali in ogni reparto e favorita dal pronostico. Ci si attende una partita intensa, con gli ospiti votati al controllo del gioco e i padroni di casa pronti a colpire in ripartenza.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "David Raya",
-            "Ben White",
-            "William Saliba",
-            "Gabriel Magalhães",
-            "Riccardo Calafiori",
-            "Declan Rice",
-            "Martin Ødegaard",
-            "Mikel Merino",
-            "Bukayo Saka",
-            "Viktor Gyökeres",
-            "Kai Havertz"
+            "Tobias Schützenauer",
+            "George Bello",
+            "Andrés Andrade",
+            "Xavier Mbuyamba",
+            "Kasper Mølgaard Jørgensen",
+            "Sascha Horvath",
+            "Robert Ljubicic",
+            "Alessandro Schöpf",
+            "Moses Usor",
+            "Saša Kalajdžić",
+            "Christoph Lang"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Thibaut Courtois",
-            "Trent Alexander-Arnold",
-            "Antonio Rüdiger",
-            "Éder Militão",
-            "Ferland Mendy",
-            "Federico Valverde",
-            "Aurélien Tchouameni",
-            "Jude Bellingham",
-            "Vinicius Junior",
-            "Kylian Mbappé",
-            "Rodrygo"
+            "Ederson",
+            "Mert Müldür",
+            "Rodrigo Becão",
+            "Milan Škriniar",
+            "Nathan Aké",
+            "Marco Asensio",
+            "N'Golo Kanté",
+            "Mattéo Guendouzi",
+            "İrfan Kahveci",
+            "Romelu Lukaku",
+            "Talisca"
           ]
         }
       },
       "prob_1x2": {
-        "1": 38,
-        "X": 27,
-        "2": 35
+        "1": 25,
+        "X": 30,
+        "2": 45
       },
       "mercati_completi": {
-        "1X": 65,
-        "X2": 62,
-        "12": 73,
-        "GG": 58,
-        "NG": 42,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 52,
-        "O2.5": 48,
+        "1X": 55,
+        "X2": 75,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 58,
+        "O2.5": 42,
         "U3.5": 78,
         "O3.5": 22,
         "MG1-2": 45,
-        "MG1-3": 70,
+        "MG1-3": 72,
         "MG2-3": 50,
         "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 44,
-        "1+O2.5": 30,
-        "2+O1.5": 41,
-        "2+O2.5": 28,
-        "1X+O1.5": 52,
-        "X2+O1.5": 50,
-        "1X+GG": 45,
-        "X2+GG": 43,
-        "GG+O2.5": 52,
-        "1+GG": 25,
-        "2+GG": 24,
-        "2+U3.5": 33
+        "MG3-5": 38,
+        "1+O1.5": 30,
+        "1+O2.5": 20,
+        "2+O1.5": 52,
+        "2+O2.5": 38,
+        "1X+O1.5": 40,
+        "X2+O1.5": 60,
+        "1X+GG": 35,
+        "X2+GG": 45,
+        "GG+O2.5": 38,
+        "1+GG": 22,
+        "2+GG": 32,
+        "2+U3.5": 40
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Viktor Gyökeres",
+          "giocatore": "Saša Kalajdžić",
           "ruolo": "Attaccante",
-          "prob": 42
+          "prob": 30
         },
         {
           "squadra": "casa",
-          "giocatore": "Bukayo Saka",
+          "giocatore": "Moses Usor",
           "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Romelu Lukaku",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marco Asensio",
+          "ruolo": "Centrocampista",
           "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kylian Mbappé",
-          "ruolo": "Attaccante",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Vinicius Junior",
-          "ruolo": "Attaccante",
-          "prob": 38
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Declan Rice",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze di Bellingham",
+          "giocatore": "Andrés Andrade",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento delle avanzate centrali avversarie",
           "prob": 40
         },
         {
           "squadra": "casa",
-          "giocatore": "Riccardo Calafiori",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti in velocità contro Rodrygo",
+          "giocatore": "Sascha Horvath",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici a centrocampo",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Aurélien Tchouameni",
+          "giocatore": "N'Golo Kanté",
           "ruolo": "Centrocampista",
-          "motivo": "Pressing e chiusure sulle linee di passaggio di Ødegaard",
-          "prob": 45
+          "motivo": "Falli sistematici di interruzione",
+          "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Antonio Rüdiger",
+          "giocatore": "Rodrigo Becão",
           "ruolo": "Difensore",
-          "motivo": "Contrasti duri e marcatura stretta su Gyökeres",
-          "prob": 38
+          "motivo": "Duelli fisici aerei con l'attacco di casa",
+          "prob": 40
         }
       ],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
+        "esito": "2+O1.5",
         "probabilita": 52,
-        "motivazione_breve": "Arsenal solido in casa, match con almeno due reti complessive."
+        "motivazione_breve": "Fenerbahçe superiore, vittoria con almeno due reti complessive."
       },
-      "affidabilita": 80,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#EF0107",
-          "#FFFFFF"
+          "#000000",
+          "#ffffff"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FEBE10",
-          "#FFFFFF"
+          "#002b49",
+          "#ffed00"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -2159,6 +2009,162 @@
         "colori": [
           "#F1BE48",
           "#1C3B2B"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 575280,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-09T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Arsenal FC",
+      "trasf": "Real Madrid CF",
+      "score": null,
+      "analisi": "L'Arsenal affronta il Real Madrid in una supersfida di Champions League caratterizzata da un'alta intensità tattica a centrocampo. I Gunners sfruttano il fattore campo e la spinta sugli esterni, mentre i Blancos rispondono con la qualità e la velocità letale del tridente offensivo. Ci si attende una gara aperta e ricca di duelli spettacolari tra reparti di altissimo livello europeo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "David Raya",
+            "Ben White",
+            "William Saliba",
+            "Gabriel Magalhães",
+            "Riccardo Calafiori",
+            "Declan Rice",
+            "Martin Ødegaard",
+            "Mikel Merino",
+            "Bukayo Saka",
+            "Viktor Gyökeres",
+            "Kai Havertz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Thibaut Courtois",
+            "Trent Alexander-Arnold",
+            "Antonio Rüdiger",
+            "Éder Militão",
+            "Ferland Mendy",
+            "Federico Valverde",
+            "Aurélien Tchouameni",
+            "Jude Bellingham",
+            "Vinicius Junior",
+            "Kylian Mbappé",
+            "Rodrygo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 27,
+        "2": 35
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 62,
+        "12": 73,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 44,
+        "1+O2.5": 30,
+        "2+O1.5": 41,
+        "2+O2.5": 28,
+        "1X+O1.5": 52,
+        "X2+O1.5": 50,
+        "1X+GG": 45,
+        "X2+GG": 43,
+        "GG+O2.5": 52,
+        "1+GG": 25,
+        "2+GG": 24,
+        "2+U3.5": 33
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Viktor Gyökeres",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Bukayo Saka",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kylian Mbappé",
+          "ruolo": "Attaccante",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vinicius Junior",
+          "ruolo": "Attaccante",
+          "prob": 38
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Declan Rice",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze di Bellingham",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Riccardo Calafiori",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti in velocità contro Rodrygo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aurélien Tchouameni",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressing e chiusure sulle linee di passaggio di Ødegaard",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Rüdiger",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti duri e marcatura stretta su Gyökeres",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Arsenal solido in casa, match con almeno due reti complessive."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#EF0107",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FEBE10",
+          "#FFFFFF"
         ],
         "pattern": "solid"
       }
@@ -3100,14 +3106,173 @@
       }
     },
     {
+      "id": 902547830,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-09T19:00:00Z",
+      "stato": "TIMED",
+      "casa": "Empoli",
+      "trasf": "Südtirol",
+      "score": null,
+      "analisi": "L'Empoli affronta il Südtirol in un match di Serie B che si preannuncia equilibrato dal punto di vista tattico. I padroni di casa cercano di sfruttare il fattore campo grazie a una manovra offensiva rapida, mentre la formazione ospite punta a chiudere gli spazi e ripartire. La solidità difensiva del Südtirol potrebbe imbrigliare la qualità tecnica della trequarti toscana.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessio Baralla",
+            "Anders Bølling Asmussen",
+            "Andrea Orlandi",
+            "Bohdan Popov",
+            "Cristian Cauz",
+            "Danilo Busiello",
+            "Dawid Bembnista",
+            "Duccio Degli Innocenti",
+            "Edoardo Saporiti",
+            "Andrea Orlandi",
+            "Cristian Cauz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alessandro Plizzari",
+            "Alberto Barison",
+            "Alessandro Mallamo",
+            "Aljoša Vasić",
+            "Alvin Obinna Okoro",
+            "Andrea Giorgini",
+            "Andrea Masiello",
+            "Andrea Schiavone",
+            "Bjarki Steinn Bjarkason",
+            "Daniele Casiraghi",
+            "Alessandro Mallamo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 35,
+        "2": 23
+      },
+      "mercati_completi": {
+        "1X": 77,
+        "X2": 58,
+        "12": 65,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 30,
+        "1+O1.5": 34,
+        "1+O2.5": 20,
+        "2+O1.5": 18,
+        "2+O2.5": 10,
+        "1X+O1.5": 52,
+        "X2+O1.5": 42,
+        "1X+GG": 42,
+        "X2+GG": 36,
+        "GG+O2.5": 45,
+        "1+GG": 22,
+        "2+GG": 14,
+        "2+U3.5": 21
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bohdan Popov",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Edoardo Saporiti",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniele Casiraghi",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aljoša Vasić",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Cristian Cauz",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Danilo Busiello",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici a metacampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrea Masiello",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici intensi con gli attaccanti di casa",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrea Giorgini",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso sugli esterni",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Empoli favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#ED1C24"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 902547827,
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-12-09T18:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Hellas Verona",
       "trasf": "Avellino",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "L'Hellas Verona affronta l'Avellino in una sfida di Serie B caratterizzata da grande equilibrio tattico e agonistico. I padroni di terra cercano di sfruttare il fattore stadio per imporre il proprio ritmo, mentre gli ospiti puntano su una solida fase difensiva e ripartenze veloci. I duelli a centrocampo saranno decisivi per sbloccare il risultato in un match che si preannuncia combattuto fino all'ultimo minuto.",
       "formazioni": {
         "casa": {
@@ -3943,6 +4108,594 @@
       "stemma_trasf": {
         "colori": [
           "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083747,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-11T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "DSC Arminia Bielefeld",
+      "trasf": "1. FC Kaiserslautern",
+      "score": null,
+      "analisi": "L'Arminia Bielefeld affronta il Kaiserslautern in un match di 2. Bundesliga caratterizzato da grande equilibrio tattico e difese solide. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di classifica con una manovra prudente. Ci si attende una gara combattuta a centrocampo con poche vere occasioni da rete nei primi minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 81,
+        "O3.5": 19,
+        "MG1-2": 44,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 28,
+        "1+O2.5": 19,
+        "2+O1.5": 20,
+        "2+O2.5": 13,
+        "1X+O1.5": 49,
+        "X2+O1.5": 42,
+        "1X+GG": 41,
+        "X2+GG": 36,
+        "GG+O2.5": 40,
+        "1+GG": 23,
+        "2+GG": 19,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 64,
+        "motivazione_breve": "Gara tattica con margini di reti contenuti tra due squadre solide."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#0051ba",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#dc031e",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083748,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-11T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Magdeburg",
+      "trasf": "1. FC Nürnberg",
+      "score": null,
+      "analisi": "Il Magdeburg mostra buone trame offensive nelle gare casalinghe, ma concede spesso ripartenze sanguinose agli avversari. Il Norimberga tende ad alzare i ritmi in trasferta, favorendo partite aperte con capovolgimenti di fronte continui. I precedenti e il trend attuale di 2. Bundesliga suggeriscono un match ricco di occasioni da rete e gol da ambo le parti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 73,
+        "O3.5": 27,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 34,
+        "1+O2.5": 26,
+        "2+O1.5": 24,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 46,
+        "1X+GG": 48,
+        "X2+GG": 42,
+        "GG+O2.5": 45,
+        "1+GG": 28,
+        "2+GG": 22,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "GG+O2.5",
+        "probabilita": 45,
+        "motivazione_breve": "Entrambe le squadre mostrano propensione offensiva e concedono molto dietro."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#0054A6",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#800020",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083743,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Hertha BSC",
+      "trasf": "SV Darmstadt 98",
+      "score": null,
+      "analisi": "L'Hertha BSC affronta l'SV Darmstadt 98 in un match di 2. Bundesliga caratterizzato da grande equilibrio tattico e ambizioni di classifica. I padroni di casa cercano di sfruttare il fattore campo imponendo un ritmo elevato, mentre gli ospiti puntano su una solida organizzazione difensiva e ripartenze veloci. Ci si attende una gara combattuta a centrocampo con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 32,
+        "1+O1.5": 36,
+        "1+O2.5": 26,
+        "2+O1.5": 28,
+        "2+O2.5": 20,
+        "1X+O1.5": 50,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 24,
+        "2+GG": 20,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 62,
+        "motivazione_breve": "Partita equilibrata con numero di reti compreso tra 2 e 4."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#005A9C",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083746,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Holstein Kiel",
+      "trasf": "Hannover 96",
+      "score": null,
+      "analisi": "La sfida di 2. Bundesliga tra Holstein Kiel e Hannover 96 si prospetta equilibrata e tatticamente bloccata. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la posizione di alta classifica con un 4-4-2 solido. Ci si attende una gara combattuta a centrocampo con poche vere occasioni nitide.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Driton Mehmeti",
+            "Eyjolfur Karlsson",
+            "Lasse Rosenboom",
+            "Marvin Schulz",
+            "Patrick Erras",
+            "Timo Becker",
+            "Lewis Holtby",
+            "Steven Skrzybski",
+            "Shuto Machino",
+            "Fiete Arp",
+            "Benedikt Pichler"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Ron-Robert Zieler",
+            "Phil Neumann",
+            "Marcel Halstenberg",
+            "Seikou Kobe",
+            "Bright Arrey-Mbi",
+            "Enzo Leopold",
+            "Fabian Kunze",
+            "Max Christiansen",
+            "Louis Schaub",
+            "Havard Nielsen",
+            "Andreas Voglsammer"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 62,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 26,
+        "2+O1.5": 38,
+        "2+O2.5": 22,
+        "1X+O1.5": 54,
+        "X2+O1.5": 49,
+        "1X+GG": 42,
+        "X2+GG": 39,
+        "GG+O2.5": 44,
+        "1+GG": 14,
+        "2+GG": 12,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-3",
+        "probabilita": 50,
+        "motivazione_breve": "Partita equilibrata con poche reti, pronosticabili tra 2 e 3 gol totali."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083749,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Eintracht Braunschweig",
+      "trasf": "Karlsruher SC",
+      "score": null,
+      "analisi": "L'Eintracht Braunschweig cerca di sfruttare il fattore casalingo per arginare un Karlsruher SC tecnicamente superiore e in lotta per le posizioni di vertice. La squadra ospite predilige un calcio propositivo, esponendosi però spesso ai contropiedi avversari, scenario ideale per le punte locali. La solidità difensiva dei padroni di casa sarà messa a dura prova dalla varietà di soluzioni offensive del Karlsruhe. Si prevede un match combattuto dove il pareggio o la vittoria esterna appaiono gli esiti più probabili.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 45,
+        "O2.5": 55,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 35,
+        "MG1-3": 48,
+        "MG2-3": 45,
+        "MG2-4": 48,
+        "MG3-5": 30,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 26,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 40,
+        "X2+GG": 45,
+        "GG+O2.5": 48,
+        "1+GG": 18,
+        "2+GG": 25,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Il Karlsruhe ha maggior qualità; i precedenti suggeriscono un match con almeno due reti."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FDE100",
+          "#005293"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005293",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083745,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Dynamo Dresden",
+      "trasf": "Energie Cottbus",
+      "score": null,
+      "analisi": "La sfida tra Dynamo Dresden ed Energie Cottbus si preannuncia molto equilibrata e intensa, tipica di un derby della Germania orientale in 2. Bundesliga. La Dynamo Dresden cerca di sfruttare il fattore campo con un gioco propositivo, mentre l'Energie Cottbus punta su una difesa solida e ripartenze veloci. I duelli a centrocampo saranno decisivi per sbloccare l'incontro.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 26,
+        "2+O2.5": 18,
+        "1X+O1.5": 48,
+        "X2+O1.5": 42,
+        "1X+GG": 38,
+        "X2+GG": 34,
+        "GG+O2.5": 44,
+        "1+GG": 20,
+        "2+GG": 16,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Dresda favorita in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FFCC00",
+          "#000000"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#CC0000",
           "#FFFFFF"
         ],
         "pattern": "vertical"
@@ -4573,10 +5326,13 @@
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T17:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Real Betis Balompié",
       "trasf": "Como 1907",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Gli spagnoli puntano sulla qualità tecnica di Isco e sulla velocità di Antony per scardinare la difesa avversaria.  Gli ospiti rispondono con un blocco compatto guidato da Nico Paz e la fisicità di Moise Kean in attacco.  Si preannuncia una partita tattica, decisa dai dettagli nei duelli sulle fasce.",
       "formazioni": {
         "casa": {
@@ -4729,10 +5485,13 @@
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T17:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "ŠK Slovan Bratislava",
       "trasf": "FK Shakhtar Donetsk",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Lo Slovan Bratislava affronta lo Shakhtar Donetsk in questa sfida di Champions League affidandosi al limitato organico a disposizione. Gli ospiti ucraini vantano una rosa tecnica di spessore internazionale guidata da elementi di qualità come Traoré e Eguinaldo. Tatticamente lo Shakhtar cercherà di imporre il proprio palleggio sfruttando le fasce, mentre i padroni di casa punteranno sulle ripartenze.",
       "formazioni": {
         "casa": {
@@ -5482,162 +6241,6 @@
       }
     },
     {
-      "id": 575317,
-      "comp": "CL",
-      "compNome": "Champions League",
-      "data": "2026-12-09T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "LASK Linz",
-      "trasf": "Fenerbahçe SK",
-      "score": null,
-      "analisi": "Il LASK Linz affronta il Fenerbahçe in questa delicata sfida di Champions League puntando sul fattore campo e su una solida organizzazione tattica. La squadra turca vanta tuttavia un tasso tecnico superiore, guidata da stelle internazionali in ogni reparto e favorita dal pronostico. Ci si attende una partita intensa, con gli ospiti votati al controllo del gioco e i padroni di casa pronti a colpire in ripartenza.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Tobias Schützenauer",
-            "George Bello",
-            "Andrés Andrade",
-            "Xavier Mbuyamba",
-            "Kasper Mølgaard Jørgensen",
-            "Sascha Horvath",
-            "Robert Ljubicic",
-            "Alessandro Schöpf",
-            "Moses Usor",
-            "Saša Kalajdžić",
-            "Christoph Lang"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Ederson",
-            "Mert Müldür",
-            "Rodrigo Becão",
-            "Milan Škriniar",
-            "Nathan Aké",
-            "Marco Asensio",
-            "N'Golo Kanté",
-            "Mattéo Guendouzi",
-            "İrfan Kahveci",
-            "Romelu Lukaku",
-            "Talisca"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 30,
-        "2": 45
-      },
-      "mercati_completi": {
-        "1X": 55,
-        "X2": 75,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 30,
-        "1+O2.5": 20,
-        "2+O1.5": 52,
-        "2+O2.5": 38,
-        "1X+O1.5": 40,
-        "X2+O1.5": 60,
-        "1X+GG": 35,
-        "X2+GG": 45,
-        "GG+O2.5": 38,
-        "1+GG": 22,
-        "2+GG": 32,
-        "2+U3.5": 40
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Saša Kalajdžić",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Moses Usor",
-          "ruolo": "Attaccante",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Romelu Lukaku",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marco Asensio",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Andrés Andrade",
-          "ruolo": "Difensore",
-          "motivo": "Contenimento delle avanzate centrali avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sascha Horvath",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "N'Golo Kanté",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici di interruzione",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Rodrigo Becão",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici aerei con l'attacco di casa",
-          "prob": 40
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Fenerbahçe superiore, vittoria con almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#ffffff"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#002b49",
-          "#ffed00"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 575286,
       "comp": "CL",
       "compNome": "Champions League",
@@ -6106,159 +6709,159 @@
       }
     },
     {
-      "id": 575280,
+      "id": 575317,
       "comp": "CL",
       "compNome": "Champions League",
       "data": "2026-12-09T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Arsenal FC",
-      "trasf": "Real Madrid CF",
+      "casa": "LASK Linz",
+      "trasf": "Fenerbahçe SK",
       "score": null,
-      "analisi": "L'Arsenal affronta il Real Madrid in una supersfida di Champions League caratterizzata da un'alta intensità tattica a centrocampo. I Gunners sfruttano il fattore campo e la spinta sugli esterni, mentre i Blancos rispondono con la qualità e la velocità letale del tridente offensivo. Ci si attende una gara aperta e ricca di duelli spettacolari tra reparti di altissimo livello europeo.",
+      "analisi": "Il LASK Linz affronta il Fenerbahçe in questa delicata sfida di Champions League puntando sul fattore campo e su una solida organizzazione tattica. La squadra turca vanta tuttavia un tasso tecnico superiore, guidata da stelle internazionali in ogni reparto e favorita dal pronostico. Ci si attende una partita intensa, con gli ospiti votati al controllo del gioco e i padroni di casa pronti a colpire in ripartenza.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "David Raya",
-            "Ben White",
-            "William Saliba",
-            "Gabriel Magalhães",
-            "Riccardo Calafiori",
-            "Declan Rice",
-            "Martin Ødegaard",
-            "Mikel Merino",
-            "Bukayo Saka",
-            "Viktor Gyökeres",
-            "Kai Havertz"
+            "Tobias Schützenauer",
+            "George Bello",
+            "Andrés Andrade",
+            "Xavier Mbuyamba",
+            "Kasper Mølgaard Jørgensen",
+            "Sascha Horvath",
+            "Robert Ljubicic",
+            "Alessandro Schöpf",
+            "Moses Usor",
+            "Saša Kalajdžić",
+            "Christoph Lang"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Thibaut Courtois",
-            "Trent Alexander-Arnold",
-            "Antonio Rüdiger",
-            "Éder Militão",
-            "Ferland Mendy",
-            "Federico Valverde",
-            "Aurélien Tchouameni",
-            "Jude Bellingham",
-            "Vinicius Junior",
-            "Kylian Mbappé",
-            "Rodrygo"
+            "Ederson",
+            "Mert Müldür",
+            "Rodrigo Becão",
+            "Milan Škriniar",
+            "Nathan Aké",
+            "Marco Asensio",
+            "N'Golo Kanté",
+            "Mattéo Guendouzi",
+            "İrfan Kahveci",
+            "Romelu Lukaku",
+            "Talisca"
           ]
         }
       },
       "prob_1x2": {
-        "1": 38,
-        "X": 27,
-        "2": 35
+        "1": 25,
+        "X": 30,
+        "2": 45
       },
       "mercati_completi": {
-        "1X": 65,
-        "X2": 62,
-        "12": 73,
-        "GG": 58,
-        "NG": 42,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 52,
-        "O2.5": 48,
+        "1X": 55,
+        "X2": 75,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 58,
+        "O2.5": 42,
         "U3.5": 78,
         "O3.5": 22,
         "MG1-2": 45,
-        "MG1-3": 70,
+        "MG1-3": 72,
         "MG2-3": 50,
         "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 44,
-        "1+O2.5": 30,
-        "2+O1.5": 41,
-        "2+O2.5": 28,
-        "1X+O1.5": 52,
-        "X2+O1.5": 50,
-        "1X+GG": 45,
-        "X2+GG": 43,
-        "GG+O2.5": 52,
-        "1+GG": 25,
-        "2+GG": 24,
-        "2+U3.5": 33
+        "MG3-5": 38,
+        "1+O1.5": 30,
+        "1+O2.5": 20,
+        "2+O1.5": 52,
+        "2+O2.5": 38,
+        "1X+O1.5": 40,
+        "X2+O1.5": 60,
+        "1X+GG": 35,
+        "X2+GG": 45,
+        "GG+O2.5": 38,
+        "1+GG": 22,
+        "2+GG": 32,
+        "2+U3.5": 40
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Viktor Gyökeres",
+          "giocatore": "Saša Kalajdžić",
           "ruolo": "Attaccante",
-          "prob": 42
+          "prob": 30
         },
         {
           "squadra": "casa",
-          "giocatore": "Bukayo Saka",
+          "giocatore": "Moses Usor",
           "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Romelu Lukaku",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marco Asensio",
+          "ruolo": "Centrocampista",
           "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kylian Mbappé",
-          "ruolo": "Attaccante",
-          "prob": 48
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Vinicius Junior",
-          "ruolo": "Attaccante",
-          "prob": 38
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Declan Rice",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze di Bellingham",
+          "giocatore": "Andrés Andrade",
+          "ruolo": "Difensore",
+          "motivo": "Contenimento delle avanzate centrali avversarie",
           "prob": 40
         },
         {
           "squadra": "casa",
-          "giocatore": "Riccardo Calafiori",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti in velocità contro Rodrygo",
+          "giocatore": "Sascha Horvath",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici a centrocampo",
           "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Aurélien Tchouameni",
+          "giocatore": "N'Golo Kanté",
           "ruolo": "Centrocampista",
-          "motivo": "Pressing e chiusure sulle linee di passaggio di Ødegaard",
-          "prob": 45
+          "motivo": "Falli sistematici di interruzione",
+          "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Antonio Rüdiger",
+          "giocatore": "Rodrigo Becão",
           "ruolo": "Difensore",
-          "motivo": "Contrasti duri e marcatura stretta su Gyökeres",
-          "prob": 38
+          "motivo": "Duelli fisici aerei con l'attacco di casa",
+          "prob": 40
         }
       ],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
+        "esito": "2+O1.5",
         "probabilita": 52,
-        "motivazione_breve": "Arsenal solido in casa, match con almeno due reti complessive."
+        "motivazione_breve": "Fenerbahçe superiore, vittoria con almeno due reti complessive."
       },
-      "affidabilita": 80,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#EF0107",
-          "#FFFFFF"
+          "#000000",
+          "#ffffff"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#FEBE10",
-          "#FFFFFF"
+          "#002b49",
+          "#ffed00"
         ],
-        "pattern": "solid"
+        "pattern": "vertical"
       }
     },
     {
@@ -6725,6 +7328,162 @@
         "colori": [
           "#F1BE48",
           "#1C3B2B"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 575280,
+      "comp": "CL",
+      "compNome": "Champions League",
+      "data": "2026-12-09T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Arsenal FC",
+      "trasf": "Real Madrid CF",
+      "score": null,
+      "analisi": "L'Arsenal affronta il Real Madrid in una supersfida di Champions League caratterizzata da un'alta intensità tattica a centrocampo. I Gunners sfruttano il fattore campo e la spinta sugli esterni, mentre i Blancos rispondono con la qualità e la velocità letale del tridente offensivo. Ci si attende una gara aperta e ricca di duelli spettacolari tra reparti di altissimo livello europeo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "David Raya",
+            "Ben White",
+            "William Saliba",
+            "Gabriel Magalhães",
+            "Riccardo Calafiori",
+            "Declan Rice",
+            "Martin Ødegaard",
+            "Mikel Merino",
+            "Bukayo Saka",
+            "Viktor Gyökeres",
+            "Kai Havertz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Thibaut Courtois",
+            "Trent Alexander-Arnold",
+            "Antonio Rüdiger",
+            "Éder Militão",
+            "Ferland Mendy",
+            "Federico Valverde",
+            "Aurélien Tchouameni",
+            "Jude Bellingham",
+            "Vinicius Junior",
+            "Kylian Mbappé",
+            "Rodrygo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 27,
+        "2": 35
+      },
+      "mercati_completi": {
+        "1X": 65,
+        "X2": 62,
+        "12": 73,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 44,
+        "1+O2.5": 30,
+        "2+O1.5": 41,
+        "2+O2.5": 28,
+        "1X+O1.5": 52,
+        "X2+O1.5": 50,
+        "1X+GG": 45,
+        "X2+GG": 43,
+        "GG+O2.5": 52,
+        "1+GG": 25,
+        "2+GG": 24,
+        "2+U3.5": 33
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Viktor Gyökeres",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Bukayo Saka",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kylian Mbappé",
+          "ruolo": "Attaccante",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vinicius Junior",
+          "ruolo": "Attaccante",
+          "prob": 38
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Declan Rice",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi tattici per fermare le ripartenze di Bellingham",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Riccardo Calafiori",
+          "ruolo": "Difensore",
+          "motivo": "Duelli costanti in velocità contro Rodrygo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aurélien Tchouameni",
+          "ruolo": "Centrocampista",
+          "motivo": "Pressing e chiusure sulle linee di passaggio di Ødegaard",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Rüdiger",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti duri e marcatura stretta su Gyökeres",
+          "prob": 38
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Arsenal solido in casa, match con almeno due reti complessive."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#EF0107",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FEBE10",
+          "#FFFFFF"
         ],
         "pattern": "solid"
       }
@@ -7666,14 +8425,173 @@
       }
     },
     {
+      "id": 902547830,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-09T19:00:00Z",
+      "stato": "TIMED",
+      "casa": "Empoli",
+      "trasf": "Südtirol",
+      "score": null,
+      "analisi": "L'Empoli affronta il Südtirol in un match di Serie B che si preannuncia equilibrato dal punto di vista tattico. I padroni di casa cercano di sfruttare il fattore campo grazie a una manovra offensiva rapida, mentre la formazione ospite punta a chiudere gli spazi e ripartire. La solidità difensiva del Südtirol potrebbe imbrigliare la qualità tecnica della trequarti toscana.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessio Baralla",
+            "Anders Bølling Asmussen",
+            "Andrea Orlandi",
+            "Bohdan Popov",
+            "Cristian Cauz",
+            "Danilo Busiello",
+            "Dawid Bembnista",
+            "Duccio Degli Innocenti",
+            "Edoardo Saporiti",
+            "Andrea Orlandi",
+            "Cristian Cauz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alessandro Plizzari",
+            "Alberto Barison",
+            "Alessandro Mallamo",
+            "Aljoša Vasić",
+            "Alvin Obinna Okoro",
+            "Andrea Giorgini",
+            "Andrea Masiello",
+            "Andrea Schiavone",
+            "Bjarki Steinn Bjarkason",
+            "Daniele Casiraghi",
+            "Alessandro Mallamo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 35,
+        "2": 23
+      },
+      "mercati_completi": {
+        "1X": 77,
+        "X2": 58,
+        "12": 65,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 45,
+        "MG1-3": 72,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 30,
+        "1+O1.5": 34,
+        "1+O2.5": 20,
+        "2+O1.5": 18,
+        "2+O2.5": 10,
+        "1X+O1.5": 52,
+        "X2+O1.5": 42,
+        "1X+GG": 42,
+        "X2+GG": 36,
+        "GG+O2.5": 45,
+        "1+GG": 22,
+        "2+GG": 14,
+        "2+U3.5": 21
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Bohdan Popov",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Edoardo Saporiti",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniele Casiraghi",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aljoša Vasić",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Cristian Cauz",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Danilo Busiello",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici a metacampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrea Masiello",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici intensi con gli attaccanti di casa",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrea Giorgini",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso sugli esterni",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Empoli favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFFFFF",
+          "#ED1C24"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 902547827,
       "comp": "SB",
       "compNome": "Serie B",
       "data": "2026-12-09T18:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Hellas Verona",
       "trasf": "Avellino",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "L'Hellas Verona affronta l'Avellino in una sfida di Serie B caratterizzata da grande equilibrio tattico e agonistico. I padroni di terra cercano di sfruttare il fattore stadio per imporre il proprio ritmo, mentre gli ospiti puntano su una solida fase difensiva e ripartenze veloci. I duelli a centrocampo saranno decisivi per sbloccare il risultato in un match che si preannuncia combattuto fino all'ultimo minuto.",
       "formazioni": {
         "casa": {
@@ -8509,6 +9427,594 @@
       "stemma_trasf": {
         "colori": [
           "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083747,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-11T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "DSC Arminia Bielefeld",
+      "trasf": "1. FC Kaiserslautern",
+      "score": null,
+      "analisi": "L'Arminia Bielefeld affronta il Kaiserslautern in un match di 2. Bundesliga caratterizzato da grande equilibrio tattico e difese solide. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di classifica con una manovra prudente. Ci si attende una gara combattuta a centrocampo con poche vere occasioni da rete nei primi minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 81,
+        "O3.5": 19,
+        "MG1-2": 44,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 38,
+        "1+O1.5": 28,
+        "1+O2.5": 19,
+        "2+O1.5": 20,
+        "2+O2.5": 13,
+        "1X+O1.5": 49,
+        "X2+O1.5": 42,
+        "1X+GG": 41,
+        "X2+GG": 36,
+        "GG+O2.5": 40,
+        "1+GG": 23,
+        "2+GG": 19,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 64,
+        "motivazione_breve": "Gara tattica con margini di reti contenuti tra due squadre solide."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#0051ba",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#dc031e",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083748,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-11T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Magdeburg",
+      "trasf": "1. FC Nürnberg",
+      "score": null,
+      "analisi": "Il Magdeburg mostra buone trame offensive nelle gare casalinghe, ma concede spesso ripartenze sanguinose agli avversari. Il Norimberga tende ad alzare i ritmi in trasferta, favorendo partite aperte con capovolgimenti di fronte continui. I precedenti e il trend attuale di 2. Bundesliga suggeriscono un match ricco di occasioni da rete e gol da ambo le parti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 73,
+        "O3.5": 27,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 34,
+        "1+O2.5": 26,
+        "2+O1.5": 24,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 46,
+        "1X+GG": 48,
+        "X2+GG": 42,
+        "GG+O2.5": 45,
+        "1+GG": 28,
+        "2+GG": 22,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "GG+O2.5",
+        "probabilita": 45,
+        "motivazione_breve": "Entrambe le squadre mostrano propensione offensiva e concedono molto dietro."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#0054A6",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#800020",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083743,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Hertha BSC",
+      "trasf": "SV Darmstadt 98",
+      "score": null,
+      "analisi": "L'Hertha BSC affronta l'SV Darmstadt 98 in un match di 2. Bundesliga caratterizzato da grande equilibrio tattico e ambizioni di classifica. I padroni di casa cercano di sfruttare il fattore campo imponendo un ritmo elevato, mentre gli ospiti puntano su una solida organizzazione difensiva e ripartenze veloci. Ci si attende una gara combattuta a centrocampo con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 32,
+        "1+O1.5": 36,
+        "1+O2.5": 26,
+        "2+O1.5": 28,
+        "2+O2.5": 20,
+        "1X+O1.5": 50,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 24,
+        "2+GG": 20,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 62,
+        "motivazione_breve": "Partita equilibrata con numero di reti compreso tra 2 e 4."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#005A9C",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083746,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Holstein Kiel",
+      "trasf": "Hannover 96",
+      "score": null,
+      "analisi": "La sfida di 2. Bundesliga tra Holstein Kiel e Hannover 96 si prospetta equilibrata e tatticamente bloccata. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la posizione di alta classifica con un 4-4-2 solido. Ci si attende una gara combattuta a centrocampo con poche vere occasioni nitide.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Driton Mehmeti",
+            "Eyjolfur Karlsson",
+            "Lasse Rosenboom",
+            "Marvin Schulz",
+            "Patrick Erras",
+            "Timo Becker",
+            "Lewis Holtby",
+            "Steven Skrzybski",
+            "Shuto Machino",
+            "Fiete Arp",
+            "Benedikt Pichler"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Ron-Robert Zieler",
+            "Phil Neumann",
+            "Marcel Halstenberg",
+            "Seikou Kobe",
+            "Bright Arrey-Mbi",
+            "Enzo Leopold",
+            "Fabian Kunze",
+            "Max Christiansen",
+            "Louis Schaub",
+            "Havard Nielsen",
+            "Andreas Voglsammer"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 62,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 26,
+        "2+O1.5": 38,
+        "2+O2.5": 22,
+        "1X+O1.5": 54,
+        "X2+O1.5": 49,
+        "1X+GG": 42,
+        "X2+GG": 39,
+        "GG+O2.5": 44,
+        "1+GG": 14,
+        "2+GG": 12,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-3",
+        "probabilita": 50,
+        "motivazione_breve": "Partita equilibrata con poche reti, pronosticabili tra 2 e 3 gol totali."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#003399",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083749,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Eintracht Braunschweig",
+      "trasf": "Karlsruher SC",
+      "score": null,
+      "analisi": "L'Eintracht Braunschweig cerca di sfruttare il fattore casalingo per arginare un Karlsruher SC tecnicamente superiore e in lotta per le posizioni di vertice. La squadra ospite predilige un calcio propositivo, esponendosi però spesso ai contropiedi avversari, scenario ideale per le punte locali. La solidità difensiva dei padroni di casa sarà messa a dura prova dalla varietà di soluzioni offensive del Karlsruhe. Si prevede un match combattuto dove il pareggio o la vittoria esterna appaiono gli esiti più probabili.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 45,
+        "O2.5": 55,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 35,
+        "MG1-3": 48,
+        "MG2-3": 45,
+        "MG2-4": 48,
+        "MG3-5": 30,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 26,
+        "1X+O1.5": 42,
+        "X2+O1.5": 52,
+        "1X+GG": 40,
+        "X2+GG": 45,
+        "GG+O2.5": 48,
+        "1+GG": 18,
+        "2+GG": 25,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Il Karlsruhe ha maggior qualità; i precedenti suggeriscono un match con almeno due reti."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FDE100",
+          "#005293"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005293",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083745,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-12T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "Dynamo Dresden",
+      "trasf": "Energie Cottbus",
+      "score": null,
+      "analisi": "La sfida tra Dynamo Dresden ed Energie Cottbus si preannuncia molto equilibrata e intensa, tipica di un derby della Germania orientale in 2. Bundesliga. La Dynamo Dresden cerca di sfruttare il fattore campo con un gioco propositivo, mentre l'Energie Cottbus punta su una difesa solida e ripartenze veloci. I duelli a centrocampo saranno decisivi per sbloccare l'incontro.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 36,
+        "1+O2.5": 24,
+        "2+O1.5": 26,
+        "2+O2.5": 18,
+        "1X+O1.5": 48,
+        "X2+O1.5": 42,
+        "1X+GG": 38,
+        "X2+GG": 34,
+        "GG+O2.5": 44,
+        "1+GG": 20,
+        "2+GG": 16,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "Dresda favorita in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FFCC00",
+          "#000000"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#CC0000",
           "#FFFFFF"
         ],
         "pattern": "vertical"
