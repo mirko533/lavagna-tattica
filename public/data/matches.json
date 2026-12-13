@@ -1,16 +1,19 @@
 {
-  "updated_at": "2026-12-13T08:57:53.117321+00:00",
-  "aggiornato": "2026-12-13T08:57:53.117321+00:00",
+  "updated_at": "2026-12-13T14:59:20.333267+00:00",
+  "aggiornato": "2026-12-13T14:59:20.333267+00:00",
   "matches": [
     {
       "id": 558805,
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T11:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "PSV",
       "trasf": "Telstar 1963",
-      "score": null,
+      "score": [
+        4,
+        1
+      ],
       "analisi": "Il PSV affronta il Telstar in un match di Eredivisie caratterizzato da un divario tecnico notevole tra le due rose. I padroni di casa puntano sul controllo del palleggio e sulla superiorità qualitativa dei singoli reparti, mentre il Telstar cercherà di chiudere gli spazi con un blocco basso e compatto. Ci si attende una gara a senso unico, con il PSV costantemente in pressione offensiva.",
       "formazioni": {
         "casa": {
@@ -163,10 +166,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-13T11:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "SS Lazio",
       "trasf": "AS Roma",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il derby della Capitale tra SS Lazio e AS Roma si preannuncia estremamente equilibrato e tattico. La Lazio punta sulla solidità del suo centrocampo e sulla velocità degli esterni, mentre la Roma risponde con un blocco difensivo organizzato e qualità offensiva. I duelli sulle fasce e la gestione dei ritmi saranno decisivi per sbloccare il match in un Olimpico gremito.",
       "formazioni": {
         "casa": {
@@ -319,10 +325,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-12-13T13:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Club Atlético de Madrid",
       "trasf": "Valencia CF",
-      "score": null,
+      "score": [
+        2,
+        2
+      ],
       "analisi": "L'Atlético Madrid si affida al fattore campo e a una rosa di altissimo livello per imporre il proprio gioco. Il Valencia, schierato con un compatto 4-4-2, cercherà di chiudere gli spazi e ripartire in contropiede. I duelli a centrocampo saranno decisivi per sbloccare l'incontro.",
       "formazioni": {
         "casa": {
@@ -475,10 +484,13 @@
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Groningen",
       "trasf": "Feyenoord Rotterdam",
-      "score": null,
+      "score": [
+        3,
+        3
+      ],
       "analisi": "Il FC Groningen affronta il Feyenoord Rotterdam in una sfida di Eredivisie caratterizzata da una netta differenza di valori tecnici. Il Feyenoord, forte di una rosa profonda e di un impianto di gioco solido basato sul 4-4-2, parte favorito per il controllo del possesso. Il Groningen cercherà di difendere con ordine e ripartire in contropiede sfruttando le fasce.",
       "formazioni": {
         "casa": {
@@ -631,10 +643,13 @@
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Willem II Tilburg",
       "trasf": "ADO Den Haag",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Willem II Tilburg affronta l'ADO Den Haag in una sfida Eredivisie caratterizzata da un sostanziale equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo grazie a un solido 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2 volto a chiudere gli spazi. Ci si attende una gara combattuta a centrocampo, con episodi decisivi legati alle giocate dei singoli negli ultimi trenta metri.",
       "formazioni": {
         "casa": {
@@ -787,10 +802,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Internazionale Milano",
       "trasf": "Torino FC",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "L'Inter affronta il Torino a San Siro con una rosa profondamente rinnovata e ricca di talento in ogni reparto. I nerazzurri puntano sul possesso palla e sulla qualità della trequarti per sbloccare la partita. Il Torino si schiera con un blocco basso e compatto, cercando di sfruttare le ripartenze di Zapata e Simeone. I duelli a centrocampo saranno decisivi per determinare il ritmo del match.",
       "formazioni": {
         "casa": {
@@ -943,10 +961,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Arsenal FC",
       "trasf": "AFC Bournemouth",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "L'Arsenal si presenta all'Emirates Stadium con un ruolino casalingo eccellente e una spiccata capacità di dominare il possesso palla. Il Bournemouth predilige un gioco di ripartenza rapido e fisico, ma soffre storicamente la pressione alta delle grandi squadre fuori casa. I duelli chiave a centrocampo tra Rice e la cerniera difensiva delle Cherries saranno decisivi per determinare l'inerzia del match.",
       "formazioni": {
         "casa": {
@@ -1099,10 +1120,13 @@
       "comp": "ELC",
       "compNome": "Championship",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "SCHEDULED",
+      "stato": "IN_PLAY",
       "casa": "Lincoln City FC",
       "trasf": "Norwich City FC",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il Lincoln City affronta il Norwich City in una sfida di Championship molto equilibrata tatticamente. I padroni di casa cercano di sfruttare il fattore campo con un impianto solido, mentre gli ospiti fanno affidamento su una maggiore qualità tecnica a centrocampo. Ci si attende una gara combattuta con duelli intensi sulle fasce laterali.",
       "formazioni": {
         "casa": {
@@ -1255,10 +1279,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Brighton & Hove Albion FC",
       "trasf": "Everton FC",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "Il Brighton affronta l'Everton in un match di Premier League caratterizzato da una forte spinta offensiva dei padroni di casa. I Seagulls puntano sul possesso palla e sulla qualità di Mitoma e Rutter, mentre l'Everton risponde con un blocco basso compatto e ripartenze affidate a Jack Grealish e Brennan Johnson. Ci si attende una partita aperta con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -1411,10 +1438,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Sunderland AFC",
       "trasf": "Nottingham Forest FC",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Sunderland affronta il Nottingham Forest in una sfida di Premier League caratterizzata da un grande equilibrio tattico. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità del proprio blocco difensivo. Gli ospiti puntano sulla qualità dei trequartisti e sulla velocità in ripartenza per scardinare la retroguardia avversaria.",
       "formazioni": {
         "casa": {
@@ -1567,10 +1597,13 @@
       "comp": "FL1",
       "compNome": "Ligue 1",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Lorient",
       "trasf": "Lille OSC",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Lorient affronta il Lille in una sfida di Ligue 1 caratterizzata da duelli intensi a centrocampo. I padroni di casa cercano di sfruttare il fattore campo con un solido 4-3-3, mentre il Lille risponde con l'esperienza e la qualità del proprio 4-4-2. Gli ospiti partono leggermente favoriti grazie alla maggiore profondità della rosa.",
       "formazioni": {
         "casa": {
@@ -5287,298 +5320,540 @@
       }
     },
     {
-      "id": 902547838,
+      "id": 902547840,
       "comp": "SB",
       "compNome": "Serie B",
-      "data": "2026-12-13T14:00:00Z",
+      "data": "2026-12-13T16:15:00Z",
       "stato": "TIMED",
-      "casa": "Cremonese",
-      "trasf": "Carrarese",
+      "casa": "Avellino",
+      "trasf": "Empoli",
       "score": null,
-      "analisi": "La Cremonese affronta la Carrarese in un match di Serie B che promette grande intensità tattica. I padroni di casa puntano sulla solidità difensiva e sulla qualità offensiva dei propri elementi di spicco per imporre il proprio gioco. La Carrarese risponde con un atteggiamento compatto, cercando di sfruttare le ripartenze veloci per mettere in difficoltà la retroguardia grigiorossa.",
+      "analisi": "L'Avellino punta sulla solidità difensiva di Armando Izzo e sull'esperienza di Favilli per contrastare un Empoli tecnicamente superiore. I toscani, guidati dalla regia di Degli Innocenti e dalla vivacità di Saporiti, cercheranno di imporre il proprio gioco di possesso palla. Si prevede una sfida tattica intensa, dove le ripartenze di Micovschi potrebbero impensierire la retroguardia ospite guidata da Cauz.",
       "formazioni": {
         "casa": {
-          "modulo": "4-3-3",
+          "modulo": "4-4-2",
           "undici": [
-            "Andrea Fulignati",
-            "Federico Baschirotto",
-            "Alessandro Vogliacco",
-            "Alberto Grassi",
-            "Fabio Gerli",
-            "Federico Bonazzoli",
-            "David Stuckler",
-            "Adin Licina",
-            "Adrian Lickūnas",
-            "Federico Agazzi"
+            "Antony Iannarilli",
+            "Armando Izzo",
+            "Brando Moruzzi",
+            "Alessandro Di Bitonto",
+            "Alessandro Nesta",
+            "Claudiu Micovschi",
+            "Cosimo Patierno",
+            "Andrea Favilli",
+            "Benjamin Mokulu Tembe",
+            "Daniel Fila"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-3",
           "undici": [
-            "Bartosz Salamon",
-            "Ernesto Torregrossa",
-            "Giuseppe Panico",
-            "Filippo Melegoni",
-            "Emanuele Zuelli",
-            "Fabio Abiuso",
-            "Federico Accornero",
-            "Fabio Andrea Ruggeri",
-            "Jonas Rouhi",
-            "Francesco Tavano"
+            "Alessio Baralla",
+            "Cristian Cauz",
+            "Anders Bølling Asmussen",
+            "Dawid Bembnista",
+            "Duccio Degli Innocenti",
+            "Andrea Orlandi",
+            "Edoardo Saporiti",
+            "Danilo Busiello",
+            "Bohdan Popov"
           ]
         }
       },
       "prob_1x2": {
-        "1": 52,
-        "X": 28,
-        "2": 20
+        "1": 30,
+        "X": 30,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 48,
-        "12": 72,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 32,
-        "O1.5": 68,
+        "1X": 60,
+        "X2": 70,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 35,
+        "O1.5": 65,
         "U2.5": 55,
         "O2.5": 45,
-        "U3.5": 82,
-        "O3.5": 18,
+        "U3.5": 80,
+        "O3.5": 20,
         "MG1-2": 45,
-        "MG1-3": 72,
+        "MG1-3": 65,
         "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 42,
-        "1+O2.5": 28,
-        "2+O1.5": 16,
-        "2+O2.5": 10,
-        "1X+O1.5": 58,
-        "X2+O1.5": 35,
-        "1X+GG": 42,
-        "X2+GG": 26,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "MG2-4": 40,
+        "MG3-5": 25,
+        "1+O1.5": 20,
+        "1+O2.5": 15,
+        "2+O1.5": 28,
+        "2+O2.5": 22,
+        "1X+O1.5": 40,
+        "X2+O1.5": 48,
+        "1X+GG": 35,
+        "X2+GG": 38,
+        "GG+O2.5": 35,
+        "1+GG": 18,
+        "2+GG": 22,
+        "2+U3.5": 32
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Federico Bonazzoli",
+          "giocatore": "Cosimo Patierno",
           "ruolo": "Attaccante",
-          "prob": 35
+          "prob": 25
         },
         {
           "squadra": "casa",
-          "giocatore": "David Stuckler",
+          "giocatore": "Andrea Favilli",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bohdan Popov",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ernesto Torregrossa",
+          "giocatore": "Danilo Busiello",
           "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Giuseppe Panico",
-          "ruolo": "Attaccante",
-          "prob": 22
+          "prob": 20
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Alberto Grassi",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alessandro Vogliacco",
+          "giocatore": "Armando Izzo",
           "ruolo": "Difensore",
-          "motivo": "Fallo tattico prolungato su attaccante lanciato",
+          "motivo": "Intervento tattico su ripartenza",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Emanuele Zuelli",
-          "ruolo": "Centrocampista",
-          "motivo": "eccesso di foga nei contrasti a centrocampo",
-          "prob": 42
+          "squadra": "casa",
+          "giocatore": "Brando Moruzzi",
+          "ruolo": "Difensore",
+          "motivo": "Proteste verso il direttore di gara",
+          "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Fabio Andrea Ruggeri",
+          "giocatore": "Cristian Cauz",
           "ruolo": "Difensore",
-          "motivo": "Tempismo errato in scivolata laterale",
-          "prob": 38
+          "motivo": "Fallo sistematico sull'attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Duccio Degli Innocenti",
+          "ruolo": "Centrocampista",
+          "motivo": "Ostruzione a centrocampo",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "L'Empoli ha maggiore qualità, ma l'Avellino in casa può segnare almeno un gol."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#008000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 902547844,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-13T14:00:00Z",
+      "stato": "PAUSED",
+      "casa": "Südtirol",
+      "trasf": "Hellas Verona",
+      "score": [
+        1,
+        0
+      ],
+      "analisi": "Il Südtirol affronta l'Hellas Verona in una sfida di Serie B caratterizzata da grande equilibrio tattico e solidità difensiva. I padroni di casa puntano su una manovra compatta e ripartenze veloci, mentre gli scaligeri cercano di imporre il proprio tasso tecnico attraverso le fasce. I duelli a centrocampo saranno decisivi per sbloccare il risultato in un match che si preannuncia combattuto.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessandro Plizzari",
+            "Andrea Giorgini",
+            "Alberto Barison",
+            "Andrea Masiello",
+            "Alessandro Mallamo",
+            "Aljoša Vasić",
+            "Andrea Schiavone",
+            "Bjarki Steinn Bjarkason",
+            "Daniele Casiraghi",
+            "Alvin Obinna Okoro",
+            "Andrea Giorgini"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Davide De Battisti",
+            "Andrias Edmundsson",
+            "Cham Fallou",
+            "Antoine Bernède",
+            "Charlys Lima Pontes",
+            "Abdoulrahmane Harroui",
+            "Dailon Livramento",
+            "Caleb Ekuban",
+            "Amin Sarr",
+            "Daniel Mosquera",
+            "Davide De Battisti"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 62,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 52,
+        "MG1-3": 74,
+        "MG2-3": 50,
+        "MG2-4": 72,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 25,
+        "2+O1.5": 38,
+        "2+O2.5": 20,
+        "1X+O1.5": 52,
+        "X2+O1.5": 48,
+        "1X+GG": 42,
+        "X2+GG": 39,
+        "GG+O2.5": 45,
+        "1+GG": 22,
+        "2+GG": 19,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniele Casiraghi",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alvin Obinna Okoro",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Amin Sarr",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniel Mosquera",
+          "ruolo": "Attaccante",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andrea Masiello",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessandro Mallamo",
+          "ruolo": "Centrocampista",
+          "motivo": "Falliti recuperi in zona mediana",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Abdoulrahmane Harroui",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrias Edmundsson",
+          "ruolo": "Difensore",
+          "motivo": "Spese tattiche per contenere gli attaccanti",
+          "prob": 29
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Südtirol favorito in casa con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#df0024"
+        ],
+        "pattern": "half"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffcc00",
+          "#003366"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902556972,
+      "comp": "SCA",
+      "compNome": "Serie C - Gir. A",
+      "data": "2026-12-13T13:30:00Z",
+      "stato": "IN_PLAY",
+      "casa": "Pergolettese",
+      "trasf": "Desenzano",
+      "score": [
+        0,
+        3
+      ],
+      "analisi": "La Pergolettese affronta il Desenzano in un match di Serie C Girone A caratterizzato da un grande equilibrio tattico. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di classifica. Ci si attende una gara combattuta a centrocampo, con poche nitide occasioni da rete nei primi novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 35,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 62,
+        "12": 65,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 52,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 68,
+        "MG3-5": 35,
+        "1+O1.5": 42,
+        "1+O2.5": 25,
+        "2+O1.5": 30,
+        "2+O2.5": 18,
+        "1X+O1.5": 50,
+        "X2+O1.5": 45,
+        "1X+GG": 35,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 18,
+        "2+GG": 15,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 68,
+        "motivazione_breve": "Gara tattica e bloccata, probabile un numero di reti compreso tra due e quattro."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#Yellow",
+          "#Blue"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#White",
+          "#Blue"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 902556547,
+      "comp": "SCB",
+      "compNome": "Serie C - Gir. B",
+      "data": "2026-12-13T16:30:00Z",
+      "stato": "TIMED",
+      "casa": "Spezia",
+      "trasf": "Guidonia Montecelio",
+      "score": null,
+      "analisi": "Lo Spezia affronta il Guidonia Montecelio in una sfida di Serie C caratterizzata da un divario tecnico a favore dei padroni di casa. La formazione ligure, schierata con un solido 4-3-3, punta sulla vena realizzativa di Giuseppe Di Serio e sulla qualità a centrocampo di Francesco Cassata. Il Guidonia Montecelio risponde con un compatto 4-4-2, affidandosi all'esperienza difensiva per arginare le offensive avversarie e sfruttare le ripartenze. Ci si attende una partita a senso unico con lo Spezia a fare la partita e gli ospiti costretti a difendersi basso.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Fallou Sarr",
+            "Antonio Candela",
+            "Aleš Matějů",
+            "Andrea Cistana",
+            "Francesco Cassata",
+            "Diego Falcinelli",
+            "Giuseppe Di Serio",
+            "Gabriele Artistico",
+            "Diego Zuppel",
+            "Giuseppe Ciocci"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Michele Avella",
+            "Marco Alia",
+            "Nicola Borghetto",
+            "Mattia Tonetto"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 70,
+        "X": 20,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 90,
+        "X2": 30,
+        "12": 80,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 30,
+        "1+O1.5": 55,
+        "1+O2.5": 35,
+        "2+O1.5": 10,
+        "2+O2.5": 5,
+        "1X+O1.5": 60,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 15,
+        "GG+O2.5": 40,
+        "1+GG": 30,
+        "2+GG": 10,
+        "2+U3.5": 10
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Giuseppe Di Serio",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Diego Falcinelli",
+          "ruolo": "Attaccante",
+          "prob": 35
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Aleš Matějů",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mattia Tonetto",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante sugli esterni offensivi di casa",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Cremonese favorita in casa con buona spinta offensiva"
+        "probabilita": 55,
+        "motivazione_breve": "Spezia superiore e favorito per la vittoria con almeno due reti complessive."
       },
-      "affidabilita": 78,
+      "affidabilita": 80,
       "stemma_casa": {
         "colori": [
-          "#C8102E",
+          "#ffffff",
           "#000000"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#005A9C",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 902556970,
-      "comp": "SCA",
-      "compNome": "Serie C - Gir. A",
-      "data": "2026-12-13T11:30:00Z",
-      "stato": "TIMED",
-      "casa": "Juventus Next Gen",
-      "trasf": "Folgore Caratese",
-      "score": null,
-      "analisi": "La Juventus Next Gen affronta la Folgore Caratese in un match di Serie C caratterizzato da differenti ambizioni di classifica. I bianconeri puntano sulla freschezza atletica e sul talento della propria rosa giovane, mentre gli ospiti cercano solidità difensiva. Ci si attende una gara tatticamente bloccata ma con episodi favorevoli ai padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Matteo Fuscaldo",
-            "Javier Gil Puche",
-            "Cosimo Graca",
-            "Ismael Konaté",
-            "Arman Durmiši",
-            "Simone Guerra",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Riccardo Rebaudo",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 58,
-        "MG3-5": 30,
-        "1+O1.5": 42,
-        "1+O2.5": 28,
-        "2+O1.5": 16,
-        "2+O2.5": 10,
-        "1X+O1.5": 58,
-        "X2+O1.5": 35,
-        "1X+GG": 44,
-        "X2+GG": 28,
-        "GG+O2.5": 40,
-        "1+GG": 24,
-        "2+GG": 14,
-        "2+U3.5": 19
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Simone Guerra",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Arman Durmiši",
-          "ruolo": "Attaccante",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riccardo Rebaudo",
-          "ruolo": "Centrocampista",
-          "prob": 15
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Cosimo Graca",
-          "ruolo": "Difensore",
-          "motivo": "Intervento duro in copertura",
-          "prob": 30
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ismael Konaté",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riccardo Rebaudo",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0055A5",
-          "#FFFFFF"
+          "#003366",
+          "#ffffff"
         ],
         "pattern": "solid"
       }
@@ -5588,10 +5863,13 @@
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Gubbio",
       "trasf": "Sambenedettese",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il Gubbio affronta la Sambenedettese in un match di Serie C Girone B caratterizzato da grande equilibrio tattico. I padroni di casa puntano sulla spinta del proprio pubblico e sulla vena realizzativa dei propri attaccanti. Gli ospiti rispondono con una difesa solida e ripartenze veloci, cercando di sfruttare le fasce laterali. La sfida si preannuncia combattuta a centrocampo con pochi spazi per le conclusioni pulite.",
       "formazioni": {
         "casa": {
@@ -5740,14 +6018,153 @@
       }
     },
     {
+      "id": 902555156,
+      "comp": "SCC",
+      "compNome": "Serie C - Gir. C",
+      "data": "2026-12-13T16:30:00Z",
+      "stato": "TIMED",
+      "casa": "Bari",
+      "trasf": "Monopoli",
+      "score": null,
+      "analisi": "Il Bari affronta il Monopoli in un derby pugliese di Serie C molto sentito. I padroni di casa puntano sulla qualità tecnica di elementi come Partipilo e Castrovilli per imporre il gioco. Il Monopoli, con una rosa più ridotta, cercherà di chiudere gli spazi e ripartire in contropiede.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Damir Ceter",
+            "Anthony Partipilo",
+            "Franco Brienza",
+            "Gaetano Castrovilli",
+            "Ebrima Darboe",
+            "Gianvito Misuraca",
+            "Giacomo Ricci",
+            "Emmanuele Matino",
+            "Francesco Vicari",
+            "Balla Manè",
+            "Mirko Albertazzi"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Luca Garritano",
+            "Mirko Albertazzi",
+            "Gianvito Misuraca",
+            "Giacomo Ricci",
+            "Emmanuele Matino",
+            "Francesco Vicari",
+            "Balla Manè",
+            "Ebrima Darboe",
+            "Franco Brienza",
+            "Damir Ceter",
+            "Anthony Partipilo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 55,
+        "X": 25,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
+        "GG": 50,
+        "NG": 50,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 50,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 30,
+        "1+O1.5": 60,
+        "1+O2.5": 40,
+        "2+O1.5": 25,
+        "2+O2.5": 15,
+        "1X+O1.5": 70,
+        "X2+O1.5": 40,
+        "1X+GG": 45,
+        "X2+GG": 30,
+        "GG+O2.5": 45,
+        "1+GG": 25,
+        "2+GG": 20,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Anthony Partipilo",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Damir Ceter",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luca Garritano",
+          "ruolo": "Centrocampista",
+          "prob": 20
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Francesco Vicari",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per argonare le ripartenze avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luca Garritano",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo per interrompere il pressing",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Il Bari è favorito e punta a vincere controllando il match con almeno due reti totali."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 902555160,
       "comp": "SCC",
       "compNome": "Serie C - Gir. C",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Potenza",
       "trasf": "Giugliano",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "Il Potenza affronta il Giugliano in un match delicato di Serie C, caratterizzato da grande equilibrio tattico a centrocampo. I padroni di casa cercano punti pesanti davanti al proprio pubblico per consolidare la classifica. La difesa ospite dovrà fare attenzione alle sortite offensive dei lucani guidati da Gagliano.",
       "formazioni": {
         "casa": {
@@ -6026,7 +6443,10 @@
       "stato": "TIMED",
       "casa": "VfL Bochum",
       "trasf": "1. FC Heidenheim 1846",
-      "score": null,
+      "score": [
+        3,
+        2
+      ],
       "analisi": "Il VfL Bochum cerca di sfruttare il fattore campo per conquistare punti fondamentali in chiave classifica. L'1. FC Heidenheim 1846 si presenta come un'avversaria organizzata e pericolosa nelle ripartenze veloci. La gara si preannuncia equilibrata e con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -6104,7 +6524,10 @@
       "stato": "TIMED",
       "casa": "SpVgg Greuther Fürth",
       "trasf": "VfL Wolfsburg",
-      "score": null,
+      "score": [
+        0,
+        2
+      ],
       "analisi": "Il Greuther Fürth cerca di sfruttare il fattore campo per imporre un ritmo alto fin dai primi minuti di gioco. Il VfL Wolfsburg presenta una qualità tecnica superiore e transizioni offensive molto veloci che possono mettere in difficoltà la difesa di casa. I duelli sulle corsie esterne e la gestione dei calci piazzati rappresenteranno le chiavi tattiche del match. Si prospetta una gara combattuta con buone probabilità di vedere reti da entrambe le parti.",
       "formazioni": {
         "casa": {
@@ -6206,7 +6629,10 @@
       "stato": "TIMED",
       "casa": "VfL Osnabrück",
       "trasf": "FC St. Pauli",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il VfL Osnabrück affronta l'FC St. Pauli in un match di 2. Bundesliga caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di vertice grazie a una manovra offensiva più fluida. Ci si attende una gara tatticamente bloccata a centrocampo, con il St. Pauli che proverà a fare la partita e l'Osnabrück pronto a ripartire in contropiede.",
       "formazioni": {
         "casa": {
@@ -6284,7 +6710,10 @@
       "stato": "TIMED",
       "casa": "SG Sonnenhof Großaspach",
       "trasf": "Alemannia Aachen",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "La sfida tra SG Sonnenhof Großaspach e Alemannia Aachen in 3. Liga si preannuncia equilibrata e tatticamente bloccata. Entrambe le formazioni lottano per trovare continuità di rendimento, con i padroni di casa spesso ostici tra le mura amiche e gli ospiti inclini a impostare una gara difensiva. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio iniziale.",
       "formazioni": {
         "casa": {
@@ -6589,10 +7018,13 @@
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T11:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "PSV",
       "trasf": "Telstar 1963",
-      "score": null,
+      "score": [
+        4,
+        1
+      ],
       "analisi": "Il PSV affronta il Telstar in un match di Eredivisie caratterizzato da un divario tecnico notevole tra le due rose. I padroni di casa puntano sul controllo del palleggio e sulla superiorità qualitativa dei singoli reparti, mentre il Telstar cercherà di chiudere gli spazi con un blocco basso e compatto. Ci si attende una gara a senso unico, con il PSV costantemente in pressione offensiva.",
       "formazioni": {
         "casa": {
@@ -6745,10 +7177,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-13T11:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "SS Lazio",
       "trasf": "AS Roma",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il derby della Capitale tra SS Lazio e AS Roma si preannuncia estremamente equilibrato e tattico. La Lazio punta sulla solidità del suo centrocampo e sulla velocità degli esterni, mentre la Roma risponde con un blocco difensivo organizzato e qualità offensiva. I duelli sulle fasce e la gestione dei ritmi saranno decisivi per sbloccare il match in un Olimpico gremito.",
       "formazioni": {
         "casa": {
@@ -6901,10 +7336,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-12-13T13:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Club Atlético de Madrid",
       "trasf": "Valencia CF",
-      "score": null,
+      "score": [
+        2,
+        2
+      ],
       "analisi": "L'Atlético Madrid si affida al fattore campo e a una rosa di altissimo livello per imporre il proprio gioco. Il Valencia, schierato con un compatto 4-4-2, cercherà di chiudere gli spazi e ripartire in contropiede. I duelli a centrocampo saranno decisivi per sbloccare l'incontro.",
       "formazioni": {
         "casa": {
@@ -7057,10 +7495,13 @@
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Groningen",
       "trasf": "Feyenoord Rotterdam",
-      "score": null,
+      "score": [
+        3,
+        3
+      ],
       "analisi": "Il FC Groningen affronta il Feyenoord Rotterdam in una sfida di Eredivisie caratterizzata da una netta differenza di valori tecnici. Il Feyenoord, forte di una rosa profonda e di un impianto di gioco solido basato sul 4-4-2, parte favorito per il controllo del possesso. Il Groningen cercherà di difendere con ordine e ripartire in contropiede sfruttando le fasce.",
       "formazioni": {
         "casa": {
@@ -7213,10 +7654,13 @@
       "comp": "DED",
       "compNome": "Eredivisie",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Willem II Tilburg",
       "trasf": "ADO Den Haag",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Willem II Tilburg affronta l'ADO Den Haag in una sfida Eredivisie caratterizzata da un sostanziale equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo grazie a un solido 4-3-3, mentre gli ospiti rispondono con un compatto 4-4-2 volto a chiudere gli spazi. Ci si attende una gara combattuta a centrocampo, con episodi decisivi legati alle giocate dei singoli negli ultimi trenta metri.",
       "formazioni": {
         "casa": {
@@ -7369,10 +7813,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Internazionale Milano",
       "trasf": "Torino FC",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "L'Inter affronta il Torino a San Siro con una rosa profondamente rinnovata e ricca di talento in ogni reparto. I nerazzurri puntano sul possesso palla e sulla qualità della trequarti per sbloccare la partita. Il Torino si schiera con un blocco basso e compatto, cercando di sfruttare le ripartenze di Zapata e Simeone. I duelli a centrocampo saranno decisivi per determinare il ritmo del match.",
       "formazioni": {
         "casa": {
@@ -7525,10 +7972,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Arsenal FC",
       "trasf": "AFC Bournemouth",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "L'Arsenal si presenta all'Emirates Stadium con un ruolino casalingo eccellente e una spiccata capacità di dominare il possesso palla. Il Bournemouth predilige un gioco di ripartenza rapido e fisico, ma soffre storicamente la pressione alta delle grandi squadre fuori casa. I duelli chiave a centrocampo tra Rice e la cerniera difensiva delle Cherries saranno decisivi per determinare l'inerzia del match.",
       "formazioni": {
         "casa": {
@@ -7681,10 +8131,13 @@
       "comp": "ELC",
       "compNome": "Championship",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "SCHEDULED",
+      "stato": "IN_PLAY",
       "casa": "Lincoln City FC",
       "trasf": "Norwich City FC",
-      "score": null,
+      "score": [
+        2,
+        1
+      ],
       "analisi": "Il Lincoln City affronta il Norwich City in una sfida di Championship molto equilibrata tatticamente. I padroni di casa cercano di sfruttare il fattore campo con un impianto solido, mentre gli ospiti fanno affidamento su una maggiore qualità tecnica a centrocampo. Ci si attende una gara combattuta con duelli intensi sulle fasce laterali.",
       "formazioni": {
         "casa": {
@@ -7837,10 +8290,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Brighton & Hove Albion FC",
       "trasf": "Everton FC",
-      "score": null,
+      "score": [
+        1,
+        0
+      ],
       "analisi": "Il Brighton affronta l'Everton in un match di Premier League caratterizzato da una forte spinta offensiva dei padroni di casa. I Seagulls puntano sul possesso palla e sulla qualità di Mitoma e Rutter, mentre l'Everton risponde con un blocco basso compatto e ripartenze affidate a Jack Grealish e Brennan Johnson. Ci si attende una partita aperta con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -7993,10 +8449,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Sunderland AFC",
       "trasf": "Nottingham Forest FC",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Sunderland affronta il Nottingham Forest in una sfida di Premier League caratterizzata da un grande equilibrio tattico. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità del proprio blocco difensivo. Gli ospiti puntano sulla qualità dei trequartisti e sulla velocità in ripartenza per scardinare la retroguardia avversaria.",
       "formazioni": {
         "casa": {
@@ -8149,10 +8608,13 @@
       "comp": "FL1",
       "compNome": "Ligue 1",
       "data": "2026-12-13T14:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Lorient",
       "trasf": "Lille OSC",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Lorient affronta il Lille in una sfida di Ligue 1 caratterizzata da duelli intensi a centrocampo. I padroni di casa cercano di sfruttare il fattore campo con un solido 4-3-3, mentre il Lille risponde con l'esperienza e la qualità del proprio 4-4-2. Gli ospiti partono leggermente favoriti grazie alla maggiore profondità della rosa.",
       "formazioni": {
         "casa": {
@@ -11869,298 +12331,540 @@
       }
     },
     {
-      "id": 902547838,
+      "id": 902547840,
       "comp": "SB",
       "compNome": "Serie B",
-      "data": "2026-12-13T14:00:00Z",
+      "data": "2026-12-13T16:15:00Z",
       "stato": "TIMED",
-      "casa": "Cremonese",
-      "trasf": "Carrarese",
+      "casa": "Avellino",
+      "trasf": "Empoli",
       "score": null,
-      "analisi": "La Cremonese affronta la Carrarese in un match di Serie B che promette grande intensità tattica. I padroni di casa puntano sulla solidità difensiva e sulla qualità offensiva dei propri elementi di spicco per imporre il proprio gioco. La Carrarese risponde con un atteggiamento compatto, cercando di sfruttare le ripartenze veloci per mettere in difficoltà la retroguardia grigiorossa.",
+      "analisi": "L'Avellino punta sulla solidità difensiva di Armando Izzo e sull'esperienza di Favilli per contrastare un Empoli tecnicamente superiore. I toscani, guidati dalla regia di Degli Innocenti e dalla vivacità di Saporiti, cercheranno di imporre il proprio gioco di possesso palla. Si prevede una sfida tattica intensa, dove le ripartenze di Micovschi potrebbero impensierire la retroguardia ospite guidata da Cauz.",
       "formazioni": {
         "casa": {
-          "modulo": "4-3-3",
+          "modulo": "4-4-2",
           "undici": [
-            "Andrea Fulignati",
-            "Federico Baschirotto",
-            "Alessandro Vogliacco",
-            "Alberto Grassi",
-            "Fabio Gerli",
-            "Federico Bonazzoli",
-            "David Stuckler",
-            "Adin Licina",
-            "Adrian Lickūnas",
-            "Federico Agazzi"
+            "Antony Iannarilli",
+            "Armando Izzo",
+            "Brando Moruzzi",
+            "Alessandro Di Bitonto",
+            "Alessandro Nesta",
+            "Claudiu Micovschi",
+            "Cosimo Patierno",
+            "Andrea Favilli",
+            "Benjamin Mokulu Tembe",
+            "Daniel Fila"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-3",
           "undici": [
-            "Bartosz Salamon",
-            "Ernesto Torregrossa",
-            "Giuseppe Panico",
-            "Filippo Melegoni",
-            "Emanuele Zuelli",
-            "Fabio Abiuso",
-            "Federico Accornero",
-            "Fabio Andrea Ruggeri",
-            "Jonas Rouhi",
-            "Francesco Tavano"
+            "Alessio Baralla",
+            "Cristian Cauz",
+            "Anders Bølling Asmussen",
+            "Dawid Bembnista",
+            "Duccio Degli Innocenti",
+            "Andrea Orlandi",
+            "Edoardo Saporiti",
+            "Danilo Busiello",
+            "Bohdan Popov"
           ]
         }
       },
       "prob_1x2": {
-        "1": 52,
-        "X": 28,
-        "2": 20
+        "1": 30,
+        "X": 30,
+        "2": 40
       },
       "mercati_completi": {
-        "1X": 80,
-        "X2": 48,
-        "12": 72,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 32,
-        "O1.5": 68,
+        "1X": 60,
+        "X2": 70,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 35,
+        "O1.5": 65,
         "U2.5": 55,
         "O2.5": 45,
-        "U3.5": 82,
-        "O3.5": 18,
+        "U3.5": 80,
+        "O3.5": 20,
         "MG1-2": 45,
-        "MG1-3": 72,
+        "MG1-3": 65,
         "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 42,
-        "1+O2.5": 28,
-        "2+O1.5": 16,
-        "2+O2.5": 10,
-        "1X+O1.5": 58,
-        "X2+O1.5": 35,
-        "1X+GG": 42,
-        "X2+GG": 26,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "MG2-4": 40,
+        "MG3-5": 25,
+        "1+O1.5": 20,
+        "1+O2.5": 15,
+        "2+O1.5": 28,
+        "2+O2.5": 22,
+        "1X+O1.5": 40,
+        "X2+O1.5": 48,
+        "1X+GG": 35,
+        "X2+GG": 38,
+        "GG+O2.5": 35,
+        "1+GG": 18,
+        "2+GG": 22,
+        "2+U3.5": 32
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Federico Bonazzoli",
+          "giocatore": "Cosimo Patierno",
           "ruolo": "Attaccante",
-          "prob": 35
+          "prob": 25
         },
         {
           "squadra": "casa",
-          "giocatore": "David Stuckler",
+          "giocatore": "Andrea Favilli",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bohdan Popov",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ernesto Torregrossa",
+          "giocatore": "Danilo Busiello",
           "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Giuseppe Panico",
-          "ruolo": "Attaccante",
-          "prob": 22
+          "prob": 20
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Alberto Grassi",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alessandro Vogliacco",
+          "giocatore": "Armando Izzo",
           "ruolo": "Difensore",
-          "motivo": "Fallo tattico prolungato su attaccante lanciato",
+          "motivo": "Intervento tattico su ripartenza",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Emanuele Zuelli",
-          "ruolo": "Centrocampista",
-          "motivo": "eccesso di foga nei contrasti a centrocampo",
-          "prob": 42
+          "squadra": "casa",
+          "giocatore": "Brando Moruzzi",
+          "ruolo": "Difensore",
+          "motivo": "Proteste verso il direttore di gara",
+          "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Fabio Andrea Ruggeri",
+          "giocatore": "Cristian Cauz",
           "ruolo": "Difensore",
-          "motivo": "Tempismo errato in scivolata laterale",
-          "prob": 38
+          "motivo": "Fallo sistematico sull'attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Duccio Degli Innocenti",
+          "ruolo": "Centrocampista",
+          "motivo": "Ostruzione a centrocampo",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 48,
+        "motivazione_breve": "L'Empoli ha maggiore qualità, ma l'Avellino in casa può segnare almeno un gol."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#008000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 902547844,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-13T14:00:00Z",
+      "stato": "PAUSED",
+      "casa": "Südtirol",
+      "trasf": "Hellas Verona",
+      "score": [
+        1,
+        0
+      ],
+      "analisi": "Il Südtirol affronta l'Hellas Verona in una sfida di Serie B caratterizzata da grande equilibrio tattico e solidità difensiva. I padroni di casa puntano su una manovra compatta e ripartenze veloci, mentre gli scaligeri cercano di imporre il proprio tasso tecnico attraverso le fasce. I duelli a centrocampo saranno decisivi per sbloccare il risultato in un match che si preannuncia combattuto.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessandro Plizzari",
+            "Andrea Giorgini",
+            "Alberto Barison",
+            "Andrea Masiello",
+            "Alessandro Mallamo",
+            "Aljoša Vasić",
+            "Andrea Schiavone",
+            "Bjarki Steinn Bjarkason",
+            "Daniele Casiraghi",
+            "Alvin Obinna Okoro",
+            "Andrea Giorgini"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Davide De Battisti",
+            "Andrias Edmundsson",
+            "Cham Fallou",
+            "Antoine Bernède",
+            "Charlys Lima Pontes",
+            "Abdoulrahmane Harroui",
+            "Dailon Livramento",
+            "Caleb Ekuban",
+            "Amin Sarr",
+            "Daniel Mosquera",
+            "Davide De Battisti"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 32,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 62,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 52,
+        "MG1-3": 74,
+        "MG2-3": 50,
+        "MG2-4": 72,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 25,
+        "2+O1.5": 38,
+        "2+O2.5": 20,
+        "1X+O1.5": 52,
+        "X2+O1.5": 48,
+        "1X+GG": 42,
+        "X2+GG": 39,
+        "GG+O2.5": 45,
+        "1+GG": 22,
+        "2+GG": 19,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniele Casiraghi",
+          "ruolo": "Centrocampista",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alvin Obinna Okoro",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Amin Sarr",
+          "ruolo": "Attaccante",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Daniel Mosquera",
+          "ruolo": "Attaccante",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Andrea Masiello",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessandro Mallamo",
+          "ruolo": "Centrocampista",
+          "motivo": "Falliti recuperi in zona mediana",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Abdoulrahmane Harroui",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti duri a centrocampo",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Andrias Edmundsson",
+          "ruolo": "Difensore",
+          "motivo": "Spese tattiche per contenere gli attaccanti",
+          "prob": 29
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Südtirol favorito in casa con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#df0024"
+        ],
+        "pattern": "half"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffcc00",
+          "#003366"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902556972,
+      "comp": "SCA",
+      "compNome": "Serie C - Gir. A",
+      "data": "2026-12-13T13:30:00Z",
+      "stato": "IN_PLAY",
+      "casa": "Pergolettese",
+      "trasf": "Desenzano",
+      "score": [
+        0,
+        3
+      ],
+      "analisi": "La Pergolettese affronta il Desenzano in un match di Serie C Girone A caratterizzato da un grande equilibrio tattico. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di classifica. Ci si attende una gara combattuta a centrocampo, con poche nitide occasioni da rete nei primi novanta minuti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale Casa 1",
+            "Difensore Centrale Casa 2",
+            "Terzino Sinistro Casa",
+            "Centrocampista Casa 1",
+            "Centrocampista Casa 2",
+            "Centrocampista Casa 3",
+            "Attaccante Esterno Casa 1",
+            "Attaccante Centrale Casa",
+            "Attaccante Esterno Casa 2"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Trasferta",
+            "Terzino Destro Trasferta",
+            "Difensore Centrale Trasferta 1",
+            "Difensore Centrale Trasferta 2",
+            "Terzino Sinistro Trasferta",
+            "Esterno Destro Trasferta",
+            "Centrocampista Trasferta 1",
+            "Centrocampista Trasferta 2",
+            "Esterno Sinistro Trasferta",
+            "Attaccante Trasferta 1",
+            "Attaccante Trasferta 2"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 38,
+        "X": 35,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 62,
+        "12": 65,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 82,
+        "O3.5": 18,
+        "MG1-2": 52,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 68,
+        "MG3-5": 35,
+        "1+O1.5": 42,
+        "1+O2.5": 25,
+        "2+O1.5": 30,
+        "2+O2.5": 18,
+        "1X+O1.5": 50,
+        "X2+O1.5": 45,
+        "1X+GG": 35,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 18,
+        "2+GG": 15,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 68,
+        "motivazione_breve": "Gara tattica e bloccata, probabile un numero di reti compreso tra due e quattro."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#Yellow",
+          "#Blue"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#White",
+          "#Blue"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 902556547,
+      "comp": "SCB",
+      "compNome": "Serie C - Gir. B",
+      "data": "2026-12-13T16:30:00Z",
+      "stato": "TIMED",
+      "casa": "Spezia",
+      "trasf": "Guidonia Montecelio",
+      "score": null,
+      "analisi": "Lo Spezia affronta il Guidonia Montecelio in una sfida di Serie C caratterizzata da un divario tecnico a favore dei padroni di casa. La formazione ligure, schierata con un solido 4-3-3, punta sulla vena realizzativa di Giuseppe Di Serio e sulla qualità a centrocampo di Francesco Cassata. Il Guidonia Montecelio risponde con un compatto 4-4-2, affidandosi all'esperienza difensiva per arginare le offensive avversarie e sfruttare le ripartenze. Ci si attende una partita a senso unico con lo Spezia a fare la partita e gli ospiti costretti a difendersi basso.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Fallou Sarr",
+            "Antonio Candela",
+            "Aleš Matějů",
+            "Andrea Cistana",
+            "Francesco Cassata",
+            "Diego Falcinelli",
+            "Giuseppe Di Serio",
+            "Gabriele Artistico",
+            "Diego Zuppel",
+            "Giuseppe Ciocci"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Michele Avella",
+            "Marco Alia",
+            "Nicola Borghetto",
+            "Mattia Tonetto"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 70,
+        "X": 20,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 90,
+        "X2": 30,
+        "12": 80,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 30,
+        "1+O1.5": 55,
+        "1+O2.5": 35,
+        "2+O1.5": 10,
+        "2+O2.5": 5,
+        "1X+O1.5": 60,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 15,
+        "GG+O2.5": 40,
+        "1+GG": 30,
+        "2+GG": 10,
+        "2+U3.5": 10
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Giuseppe Di Serio",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Diego Falcinelli",
+          "ruolo": "Attaccante",
+          "prob": 35
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Aleš Matějů",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mattia Tonetto",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante sugli esterni offensivi di casa",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Cremonese favorita in casa con buona spinta offensiva"
+        "probabilita": 55,
+        "motivazione_breve": "Spezia superiore e favorito per la vittoria con almeno due reti complessive."
       },
-      "affidabilita": 78,
+      "affidabilita": 80,
       "stemma_casa": {
         "colori": [
-          "#C8102E",
+          "#ffffff",
           "#000000"
         ],
         "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#005A9C",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 902556970,
-      "comp": "SCA",
-      "compNome": "Serie C - Gir. A",
-      "data": "2026-12-13T11:30:00Z",
-      "stato": "TIMED",
-      "casa": "Juventus Next Gen",
-      "trasf": "Folgore Caratese",
-      "score": null,
-      "analisi": "La Juventus Next Gen affronta la Folgore Caratese in un match di Serie C caratterizzato da differenti ambizioni di classifica. I bianconeri puntano sulla freschezza atletica e sul talento della propria rosa giovane, mentre gli ospiti cercano solidità difensiva. Ci si attende una gara tatticamente bloccata ma con episodi favorevoli ai padroni di casa.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Matteo Fuscaldo",
-            "Javier Gil Puche",
-            "Cosimo Graca",
-            "Ismael Konaté",
-            "Arman Durmiši",
-            "Simone Guerra",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Riccardo Rebaudo",
-            "Giocatore 2",
-            "Giocatore 3",
-            "Giocatore 4",
-            "Giocatore 5",
-            "Giocatore 6",
-            "Giocatore 7",
-            "Giocatore 8",
-            "Giocatore 9",
-            "Giocatore 10",
-            "Giocatore 11"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 55,
-        "X": 25,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 45,
-        "12": 75,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 58,
-        "MG3-5": 30,
-        "1+O1.5": 42,
-        "1+O2.5": 28,
-        "2+O1.5": 16,
-        "2+O2.5": 10,
-        "1X+O1.5": 58,
-        "X2+O1.5": 35,
-        "1X+GG": 44,
-        "X2+GG": 28,
-        "GG+O2.5": 40,
-        "1+GG": 24,
-        "2+GG": 14,
-        "2+U3.5": 19
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Simone Guerra",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Arman Durmiši",
-          "ruolo": "Attaccante",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riccardo Rebaudo",
-          "ruolo": "Centrocampista",
-          "prob": 15
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Cosimo Graca",
-          "ruolo": "Difensore",
-          "motivo": "Intervento duro in copertura",
-          "prob": 30
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ismael Konaté",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riccardo Rebaudo",
-          "ruolo": "Centrocampista",
-          "motivo": "Proteste",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 42,
-        "motivazione_breve": "Vittoria interna probabile con almeno due reti complessive."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#000000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0055A5",
-          "#FFFFFF"
+          "#003366",
+          "#ffffff"
         ],
         "pattern": "solid"
       }
@@ -12170,10 +12874,13 @@
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Gubbio",
       "trasf": "Sambenedettese",
-      "score": null,
+      "score": [
+        0,
+        1
+      ],
       "analisi": "Il Gubbio affronta la Sambenedettese in un match di Serie C Girone B caratterizzato da grande equilibrio tattico. I padroni di casa puntano sulla spinta del proprio pubblico e sulla vena realizzativa dei propri attaccanti. Gli ospiti rispondono con una difesa solida e ripartenze veloci, cercando di sfruttare le fasce laterali. La sfida si preannuncia combattuta a centrocampo con pochi spazi per le conclusioni pulite.",
       "formazioni": {
         "casa": {
@@ -12322,14 +13029,153 @@
       }
     },
     {
+      "id": 902555156,
+      "comp": "SCC",
+      "compNome": "Serie C - Gir. C",
+      "data": "2026-12-13T16:30:00Z",
+      "stato": "TIMED",
+      "casa": "Bari",
+      "trasf": "Monopoli",
+      "score": null,
+      "analisi": "Il Bari affronta il Monopoli in un derby pugliese di Serie C molto sentito. I padroni di casa puntano sulla qualità tecnica di elementi come Partipilo e Castrovilli per imporre il gioco. Il Monopoli, con una rosa più ridotta, cercherà di chiudere gli spazi e ripartire in contropiede.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Damir Ceter",
+            "Anthony Partipilo",
+            "Franco Brienza",
+            "Gaetano Castrovilli",
+            "Ebrima Darboe",
+            "Gianvito Misuraca",
+            "Giacomo Ricci",
+            "Emmanuele Matino",
+            "Francesco Vicari",
+            "Balla Manè",
+            "Mirko Albertazzi"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Luca Garritano",
+            "Mirko Albertazzi",
+            "Gianvito Misuraca",
+            "Giacomo Ricci",
+            "Emmanuele Matino",
+            "Francesco Vicari",
+            "Balla Manè",
+            "Ebrima Darboe",
+            "Franco Brienza",
+            "Damir Ceter",
+            "Anthony Partipilo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 55,
+        "X": 25,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 45,
+        "12": 75,
+        "GG": 50,
+        "NG": 50,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 50,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 30,
+        "1+O1.5": 60,
+        "1+O2.5": 40,
+        "2+O1.5": 25,
+        "2+O2.5": 15,
+        "1X+O1.5": 70,
+        "X2+O1.5": 40,
+        "1X+GG": 45,
+        "X2+GG": 30,
+        "GG+O2.5": 45,
+        "1+GG": 25,
+        "2+GG": 20,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Anthony Partipilo",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Damir Ceter",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luca Garritano",
+          "ruolo": "Centrocampista",
+          "prob": 20
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Francesco Vicari",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per argonare le ripartenze avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Luca Garritano",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo per interrompere il pressing",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Il Bari è favorito e punta a vincere controllando il match con almeno due reti totali."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#E00000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
       "id": 902555160,
       "comp": "SCC",
       "compNome": "Serie C - Gir. C",
       "data": "2026-12-13T13:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Potenza",
       "trasf": "Giugliano",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "Il Potenza affronta il Giugliano in un match delicato di Serie C, caratterizzato da grande equilibrio tattico a centrocampo. I padroni di casa cercano punti pesanti davanti al proprio pubblico per consolidare la classifica. La difesa ospite dovrà fare attenzione alle sortite offensive dei lucani guidati da Gagliano.",
       "formazioni": {
         "casa": {
@@ -12608,7 +13454,10 @@
       "stato": "TIMED",
       "casa": "VfL Bochum",
       "trasf": "1. FC Heidenheim 1846",
-      "score": null,
+      "score": [
+        3,
+        2
+      ],
       "analisi": "Il VfL Bochum cerca di sfruttare il fattore campo per conquistare punti fondamentali in chiave classifica. L'1. FC Heidenheim 1846 si presenta come un'avversaria organizzata e pericolosa nelle ripartenze veloci. La gara si preannuncia equilibrata e con diverse occasioni da rete su entrambi i fronti.",
       "formazioni": {
         "casa": {
@@ -12686,7 +13535,10 @@
       "stato": "TIMED",
       "casa": "SpVgg Greuther Fürth",
       "trasf": "VfL Wolfsburg",
-      "score": null,
+      "score": [
+        0,
+        2
+      ],
       "analisi": "Il Greuther Fürth cerca di sfruttare il fattore campo per imporre un ritmo alto fin dai primi minuti di gioco. Il VfL Wolfsburg presenta una qualità tecnica superiore e transizioni offensive molto veloci che possono mettere in difficoltà la difesa di casa. I duelli sulle corsie esterne e la gestione dei calci piazzati rappresenteranno le chiavi tattiche del match. Si prospetta una gara combattuta con buone probabilità di vedere reti da entrambe le parti.",
       "formazioni": {
         "casa": {
@@ -12788,7 +13640,10 @@
       "stato": "TIMED",
       "casa": "VfL Osnabrück",
       "trasf": "FC St. Pauli",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il VfL Osnabrück affronta l'FC St. Pauli in un match di 2. Bundesliga caratterizzato da differenti ambizioni di classifica. I padroni di casa cercano punti salvezza sfruttando il fattore campo, mentre gli ospiti puntano a consolidare la propria posizione di vertice grazie a una manovra offensiva più fluida. Ci si attende una gara tatticamente bloccata a centrocampo, con il St. Pauli che proverà a fare la partita e l'Osnabrück pronto a ripartire in contropiede.",
       "formazioni": {
         "casa": {
@@ -12866,7 +13721,10 @@
       "stato": "TIMED",
       "casa": "SG Sonnenhof Großaspach",
       "trasf": "Alemannia Aachen",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "La sfida tra SG Sonnenhof Großaspach e Alemannia Aachen in 3. Liga si preannuncia equilibrata e tatticamente bloccata. Entrambe le formazioni lottano per trovare continuità di rendimento, con i padroni di casa spesso ostici tra le mura amiche e gli ospiti inclini a impostare una gara difensiva. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio iniziale.",
       "formazioni": {
         "casa": {
