@@ -1,16 +1,19 @@
 {
-  "updated_at": "2026-12-14T15:43:06.547486+00:00",
-  "aggiornato": "2026-12-14T15:43:06.547486+00:00",
+  "updated_at": "2026-12-14T19:11:05.791921+00:00",
+  "aggiornato": "2026-12-14T19:11:05.791921+00:00",
   "matches": [
     {
       "id": 558497,
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T17:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Atalanta BC",
       "trasf": "Genoa CFC",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "L'Atalanta affronta il Genoa in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità offensiva e sul dinamismo dei reparti, mentre il Grifone si affida a una compatta fase difensiva e a rapide ripartenze. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo di gioco.",
       "formazioni": {
         "casa": {
@@ -1044,136 +1047,6 @@
         "colori": [
           "#FFFFFF",
           "#0000FF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
-      "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica ed esperienza internazionale. I padroni di casa cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti. Gli ospiti, pur inferiori sulla carta, si schiereranno con un blocco basso molto compatto per chiudere gli spazi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Damien Perrinelle",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Aleksandr Golovin",
-            "Edan Diop",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Damien Perrinelle"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Dayle Coleing",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Djumaney Burnet",
-            "Facundo Álvarez",
-            "Gabri Cardozo",
-            "Dayle Coleing"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 82,
-        "X": 13,
-        "2": 5
-      },
-      "mercati_completi": {
-        "1X": 95,
-        "X2": 18,
-        "12": 87,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 20,
-        "O1.5": 80,
-        "U2.5": 40,
-        "O2.5": 60,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 35,
-        "MG1-3": 60,
-        "MG2-3": 52,
-        "MG2-4": 70,
-        "MG3-5": 35,
-        "1+O1.5": 78,
-        "1+O2.5": 58,
-        "2+O1.5": 5,
-        "2+O2.5": 4,
-        "1X+O1.5": 80,
-        "X2+O1.5": 16,
-        "1X+GG": 32,
-        "X2+GG": 10,
-        "GG+O2.5": 30,
-        "1+GG": 28,
-        "2+GG": 4,
-        "2+U3.5": 5
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ansu Fati",
-          "ruolo": "Attaccante",
-          "prob": 68
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
-          "ruolo": "Centrocampista",
-          "prob": 45
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici di interruzione a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Costretto a falli sistematici per argonare le incursioni avversarie",
-          "prob": 52
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 78,
-        "motivazione_breve": "Monaco nettamente superiore, vittoria interna probabile con almeno due reti complessive."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#E31B23",
-          "#FFFFFF"
-        ],
-        "pattern": "half"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0055A5",
-          "#FFFFFF"
         ],
         "pattern": "solid"
       }
@@ -1334,10 +1207,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T17:30:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Atalanta BC",
       "trasf": "Genoa CFC",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "L'Atalanta affronta il Genoa in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità offensiva e sul dinamismo dei reparti, mentre il Grifone si affida a una compatta fase difensiva e a rapide ripartenze. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo di gioco.",
       "formazioni": {
         "casa": {
@@ -2371,136 +2247,6 @@
         "colori": [
           "#FFFFFF",
           "#0000FF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
-      "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica ed esperienza internazionale. I padroni di casa cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti. Gli ospiti, pur inferiori sulla carta, si schiereranno con un blocco basso molto compatto per chiudere gli spazi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Damien Perrinelle",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Aleksandr Golovin",
-            "Edan Diop",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Damien Perrinelle"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Dayle Coleing",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Djumaney Burnet",
-            "Facundo Álvarez",
-            "Gabri Cardozo",
-            "Dayle Coleing"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 82,
-        "X": 13,
-        "2": 5
-      },
-      "mercati_completi": {
-        "1X": 95,
-        "X2": 18,
-        "12": 87,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 20,
-        "O1.5": 80,
-        "U2.5": 40,
-        "O2.5": 60,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 35,
-        "MG1-3": 60,
-        "MG2-3": 52,
-        "MG2-4": 70,
-        "MG3-5": 35,
-        "1+O1.5": 78,
-        "1+O2.5": 58,
-        "2+O1.5": 5,
-        "2+O2.5": 4,
-        "1X+O1.5": 80,
-        "X2+O1.5": 16,
-        "1X+GG": 32,
-        "X2+GG": 10,
-        "GG+O2.5": 30,
-        "1+GG": 28,
-        "2+GG": 4,
-        "2+U3.5": 5
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ansu Fati",
-          "ruolo": "Attaccante",
-          "prob": 68
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
-          "ruolo": "Centrocampista",
-          "prob": 45
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi tattici di interruzione a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Costretto a falli sistematici per argonare le incursioni avversarie",
-          "prob": 52
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 78,
-        "motivazione_breve": "Monaco nettamente superiore, vittoria interna probabile con almeno due reti complessive."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#E31B23",
-          "#FFFFFF"
-        ],
-        "pattern": "half"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0055A5",
-          "#FFFFFF"
         ],
         "pattern": "solid"
       }
