@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-14T19:11:05.791921+00:00",
-  "aggiornato": "2026-12-14T19:11:05.791921+00:00",
+  "updated_at": "2026-12-14T23:48:20.713941+00:00",
+  "aggiornato": "2026-12-14T23:48:20.713941+00:00",
   "matches": [
     {
       "id": 558497,
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T17:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Atalanta BC",
       "trasf": "Genoa CFC",
       "score": [
-        2,
+        3,
         0
       ],
       "analisi": "L'Atalanta affronta il Genoa in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità offensiva e sul dinamismo dei reparti, mentre il Grifone si affida a una compatta fase difensiva e a rapide ripartenze. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo di gioco.",
@@ -166,10 +166,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Juventus FC",
       "trasf": "AC Monza",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "La Juventus si presenta con una rosa di alto profilo e grande solidità difensiva, puntando a imporre il proprio gioco a centrocampo. Il Monza adotta un atteggiamento prudente e compatto, cercando di sfruttare le ripartenze veloci per sorprendere i bianconeri. I duelli sulle fasce e la gestione del ritmo saranno decisivi per sbloccare la sfida.",
       "formazioni": {
         "casa": {
@@ -322,10 +325,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-14T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Hull City AFC",
       "trasf": "Tottenham Hotspur FC",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "L'Hull City affronta un Tottenham nettamente superiore sulla carta, forte di un tasso tecnico notevolmente superiore in ogni reparto. Gli Spurs cercheranno di imporre il proprio gioco fin dalle battute iniziali sfruttando la qualità di Kudus e Xavi Simons sulla trequarti. La difesa di casa dovrà lottare duramente per contenere la pressione offensiva degli ospiti.",
       "formazioni": {
         "casa": {
@@ -478,10 +484,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-12-14T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "RCD Espanyol de Barcelona",
       "trasf": "RC Celta de Vigo",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "L'Espanyol affronta il Celta Vigo in una sfida salvezza molto equilibrata. I padroni di casa fanno affidamento sulla solidità del proprio stadio e sulla vena realizzativa di Javi Puado. Il Celta Vigo risponde con la qualità tecnica di Iago Aspas e la pericolosità offensiva di Borja Iglesias. Ci si attende una gara tattica ma aperta a soluzioni offensive da entrambe le parti.",
       "formazioni": {
         "casa": {
@@ -634,10 +643,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-14T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Sport Lisboa e Benfica",
       "trasf": "Sporting Clube de Braga",
-      "score": null,
+      "score": [
+        3,
+        2
+      ],
       "analisi": "Il Benfica affronta il Braga in un match cruciale della Primeira Liga all'insegna della solidità casalinga e della qualità tecnica a centrocampo. I padroni di casa puntano sul dinamismo di Rafa Silva e sulla vena realizzativa di Vangelis Pavlidis per scardinare la difesa avversaria. Il Braga risponde con una struttura tattica prudente ma insidiosa in ripartenza, affidandosi all'esperienza di João Moutinho e alla fisicità di Jonas Wind. Ci si attende una gara intensa, tatticamente bloccata nei primi minuti ma con ampi spazi nella seconda metà di gioco.",
       "formazioni": {
         "casa": {
@@ -790,10 +802,13 @@
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
       "data": "2026-12-14T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Latina",
       "trasf": "Livorno",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Latina affronta il Livorno in una sfida cruciale per la salvezza e la continuità nel Girone B di Serie C. I padroni di casa puntano sulla compattezza del proprio organico per imporre il ritmo, mentre gli ospiti cercano di sfruttare le ripartenze veloci. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico dell'incontro.",
       "formazioni": {
         "casa": {
@@ -946,10 +961,13 @@
       "comp": "SCC",
       "compNome": "Serie C - Gir. C",
       "data": "2026-12-14T19:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Barletta",
       "trasf": "Sorrento",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Barletta affronta il Sorrento in una sfida di Serie C caratterizzata da equilibri tattici complessi. I padroni di casa cercano punti salvezza preziosi, mentre gli ospiti puntano a consolidare la propria posizione in classifica. Ci si attende una gara combattuta a centrocampo con poche vere occasioni da rete.",
       "formazioni": {
         "casa": {
@@ -1052,150 +1070,157 @@
       }
     },
     {
-      "id": 902599709,
-      "comp": "CI",
-      "compNome": "Coppa Italia",
-      "data": "2026-12-15T20:00:00Z",
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Bologna",
-      "trasf": "Palermo",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
       "score": null,
-      "analisi": "Il Bologna affronta il Palermo in Coppa Italia forte di un organico superiore guidato da elementi di spicco come Artem Dovbyk e Lewis Ferguson. Il Palermo, schierato con un solido 4-4-2, si affida all'esperienza di giocatori come Emmanuel Gyasi e Alfred Gomis per tentare il colpo esterno. Ci si attende una gara tattica ma con i padroni di casa favoriti nel controllo del ritmo di gioco.",
+      "analisi": "Il Monaco affronta il Lincoln Red Imps in una sfida sulla carta a senso unico nel quadro della Conference League. La formazione di casa vanta un divario tecnico schiacciante e una produzione offensiva nettamente superiore, soprattutto davanti ai propri tifosi. Gli ospiti gibraltariani cercheranno di impostare una gara difensiva per limitare i danni, puntando su blocchi bassi e ripartenze. Ci si attende un match dominato dal Monaco fin dai primi minuti con numerose occasioni da gol.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Emil Holm",
-            "Arthur Theate",
-            "Eivind Helland",
-            "Juan Miranda",
-            "Lewis Ferguson",
-            "Federico Bernardeschi",
-            "Jens Odgaard",
-            "Artem Dovbyk",
-            "Jay Enem",
-            "Lorenzo De Silvestri",
-            "Arthur Theate"
+            "Artur Kopyt",
+            "Flávio Nazinho",
+            "Christian Mawissa",
+            "Eric Dier",
+            "Filipe Luis",
+            "Denis Zakaria",
+            "Edan Diop",
+            "Aleksandr Golovin",
+            "Damien Perrinelle",
+            "Ansu Fati",
+            "Aleksandr Golovin"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Alfred Gomis",
-            "",
-            "Andrea Bozzolan",
-            "Antonio Palumbo",
-            "Claudio Gomes",
-            "Dennis Johnsen",
-            "Dominic Vavassori",
-            "Emmanuel Gyasi",
-            "Edoardo Soleri",
-            "Alessandro Gabrielloni",
-            ""
+            "Dayle Coleing",
+            "Ethan Jolley",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Ethan Britto",
+            "Gabri Cardozo",
+            "Facundo Álvarez",
+            "Djumaney Burnet",
+            "Álex Mula",
+            "Álvaro Romero",
+            "Ethan Britto"
           ]
         }
       },
       "prob_1x2": {
-        "1": 60,
-        "X": 25,
-        "2": 15
+        "1": 90,
+        "X": 7,
+        "2": 3
       },
       "mercati_completi": {
-        "1X": 85,
-        "X2": 40,
-        "12": 75,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 80,
-        "O3.5": 20,
-        "MG1-2": 45,
-        "MG1-3": 75,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 52,
-        "1+O2.5": 35,
-        "2+O1.5": 12,
-        "2+O2.5": 8,
-        "1X+O1.5": 60,
-        "X2+O1.5": 30,
-        "1X+GG": 45,
-        "X2+GG": 25,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 12,
-        "2+U3.5": 15
+        "1X": 97,
+        "X2": 10,
+        "12": 93,
+        "GG": 35,
+        "NG": 65,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 30,
+        "O2.5": 70,
+        "U3.5": 55,
+        "O3.5": 45,
+        "MG1-2": 25,
+        "MG1-3": 50,
+        "MG2-3": 45,
+        "MG2-4": 60,
+        "MG3-5": 55,
+        "1+O1.5": 80,
+        "1+O2.5": 65,
+        "2+O1.5": 2,
+        "2+O2.5": 1,
+        "1X+O1.5": 83,
+        "X2+O1.5": 8,
+        "1X+GG": 33,
+        "X2+GG": 7,
+        "GG+O2.5": 32,
+        "1+GG": 30,
+        "2+GG": 2,
+        "2+U3.5": 3
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Artem Dovbyk",
+          "giocatore": "Ansu Fati",
           "ruolo": "Attaccante",
-          "prob": 45
+          "prob": 65
         },
         {
           "squadra": "casa",
-          "giocatore": "Lewis Ferguson",
+          "giocatore": "Aleksandr Golovin",
           "ruolo": "Centrocampista",
-          "prob": 30
+          "prob": 45
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Emmanuel Gyasi",
+          "giocatore": "Álvaro Romero",
           "ruolo": "Attaccante",
-          "prob": 25
+          "prob": 12
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Alessandro Gabrielloni",
+          "giocatore": "Álex Mula",
           "ruolo": "Attaccante",
-          "prob": 20
+          "prob": 10
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Arthur Theate",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emil Holm",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri sulla fascia laterale",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo su ripartenze avversarie",
           "prob": 30
         },
         {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti in marcatura preventiva",
+          "prob": 25
+        },
+        {
           "squadra": "trasferta",
-          "giocatore": "Claudio Gomes",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di contenimento a centrocampo",
+          "giocatore": "Ethan Britto",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante e chiusure sull'esterno",
           "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Falli sistematici per frenare l'attacco avversario",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Bologna superiore per tasso tecnico, probabile vittoria con almeno due reti complessive."
+        "esito": "1+O2.5",
+        "probabilita": 65,
+        "motivazione_breve": "Monaco ampiamente favorito in casa con potenziale per un successo ricco di gol."
       },
-      "affidabilita": 75,
+      "affidabilita": 85,
       "stemma_casa": {
         "colori": [
-          "#1a3b5c",
-          "#a31c1c"
+          "#E2001A",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "diagonal"
       },
       "stemma_trasf": {
         "colori": [
-          "#1e4d2b",
-          "#ffffff"
+          "#E2001A",
+          "#000000"
         ],
         "pattern": "vertical"
       }
@@ -1207,11 +1232,11 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T17:30:00Z",
-      "stato": "IN_PLAY",
+      "stato": "FINISHED",
       "casa": "Atalanta BC",
       "trasf": "Genoa CFC",
       "score": [
-        2,
+        3,
         0
       ],
       "analisi": "L'Atalanta affronta il Genoa in una sfida di Serie A dal forte impatto tattico. I padroni di casa puntano sulla qualità offensiva e sul dinamismo dei reparti, mentre il Grifone si affida a una compatta fase difensiva e a rapide ripartenze. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo di gioco.",
@@ -1366,10 +1391,13 @@
       "comp": "SA",
       "compNome": "Serie A",
       "data": "2026-12-14T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Juventus FC",
       "trasf": "AC Monza",
-      "score": null,
+      "score": [
+        1,
+        2
+      ],
       "analisi": "La Juventus si presenta con una rosa di alto profilo e grande solidità difensiva, puntando a imporre il proprio gioco a centrocampo. Il Monza adotta un atteggiamento prudente e compatto, cercando di sfruttare le ripartenze veloci per sorprendere i bianconeri. I duelli sulle fasce e la gestione del ritmo saranno decisivi per sbloccare la sfida.",
       "formazioni": {
         "casa": {
@@ -1522,10 +1550,13 @@
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-14T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Hull City AFC",
       "trasf": "Tottenham Hotspur FC",
-      "score": null,
+      "score": [
+        2,
+        0
+      ],
       "analisi": "L'Hull City affronta un Tottenham nettamente superiore sulla carta, forte di un tasso tecnico notevolmente superiore in ogni reparto. Gli Spurs cercheranno di imporre il proprio gioco fin dalle battute iniziali sfruttando la qualità di Kudus e Xavi Simons sulla trequarti. La difesa di casa dovrà lottare duramente per contenere la pressione offensiva degli ospiti.",
       "formazioni": {
         "casa": {
@@ -1678,10 +1709,13 @@
       "comp": "PD",
       "compNome": "La Liga",
       "data": "2026-12-14T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "RCD Espanyol de Barcelona",
       "trasf": "RC Celta de Vigo",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "L'Espanyol affronta il Celta Vigo in una sfida salvezza molto equilibrata. I padroni di casa fanno affidamento sulla solidità del proprio stadio e sulla vena realizzativa di Javi Puado. Il Celta Vigo risponde con la qualità tecnica di Iago Aspas e la pericolosità offensiva di Borja Iglesias. Ci si attende una gara tattica ma aperta a soluzioni offensive da entrambe le parti.",
       "formazioni": {
         "casa": {
@@ -1834,10 +1868,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-14T20:15:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Sport Lisboa e Benfica",
       "trasf": "Sporting Clube de Braga",
-      "score": null,
+      "score": [
+        3,
+        2
+      ],
       "analisi": "Il Benfica affronta il Braga in un match cruciale della Primeira Liga all'insegna della solidità casalinga e della qualità tecnica a centrocampo. I padroni di casa puntano sul dinamismo di Rafa Silva e sulla vena realizzativa di Vangelis Pavlidis per scardinare la difesa avversaria. Il Braga risponde con una struttura tattica prudente ma insidiosa in ripartenza, affidandosi all'esperienza di João Moutinho e alla fisicità di Jonas Wind. Ci si attende una gara intensa, tatticamente bloccata nei primi minuti ma con ampi spazi nella seconda metà di gioco.",
       "formazioni": {
         "casa": {
@@ -1990,10 +2027,13 @@
       "comp": "SCB",
       "compNome": "Serie C - Gir. B",
       "data": "2026-12-14T19:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Latina",
       "trasf": "Livorno",
-      "score": null,
+      "score": [
+        3,
+        0
+      ],
       "analisi": "Il Latina affronta il Livorno in una sfida cruciale per la salvezza e la continuità nel Girone B di Serie C. I padroni di casa puntano sulla compattezza del proprio organico per imporre il ritmo, mentre gli ospiti cercano di sfruttare le ripartenze veloci. I duelli a centrocampo saranno determinanti per sbloccare l'equilibrio tattico dell'incontro.",
       "formazioni": {
         "casa": {
@@ -2146,10 +2186,13 @@
       "comp": "SCC",
       "compNome": "Serie C - Gir. C",
       "data": "2026-12-14T19:30:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Barletta",
       "trasf": "Sorrento",
-      "score": null,
+      "score": [
+        0,
+        0
+      ],
       "analisi": "Il Barletta affronta il Sorrento in una sfida di Serie C caratterizzata da equilibri tattici complessi. I padroni di casa cercano punti salvezza preziosi, mentre gli ospiti puntano a consolidare la propria posizione in classifica. Ci si attende una gara combattuta a centrocampo con poche vere occasioni da rete.",
       "formazioni": {
         "casa": {
@@ -2252,150 +2295,157 @@
       }
     },
     {
-      "id": 902599709,
-      "comp": "CI",
-      "compNome": "Coppa Italia",
-      "data": "2026-12-15T20:00:00Z",
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Bologna",
-      "trasf": "Palermo",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
       "score": null,
-      "analisi": "Il Bologna affronta il Palermo in Coppa Italia forte di un organico superiore guidato da elementi di spicco come Artem Dovbyk e Lewis Ferguson. Il Palermo, schierato con un solido 4-4-2, si affida all'esperienza di giocatori come Emmanuel Gyasi e Alfred Gomis per tentare il colpo esterno. Ci si attende una gara tattica ma con i padroni di casa favoriti nel controllo del ritmo di gioco.",
+      "analisi": "Il Monaco affronta il Lincoln Red Imps in una sfida sulla carta a senso unico nel quadro della Conference League. La formazione di casa vanta un divario tecnico schiacciante e una produzione offensiva nettamente superiore, soprattutto davanti ai propri tifosi. Gli ospiti gibraltariani cercheranno di impostare una gara difensiva per limitare i danni, puntando su blocchi bassi e ripartenze. Ci si attende un match dominato dal Monaco fin dai primi minuti con numerose occasioni da gol.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Emil Holm",
-            "Arthur Theate",
-            "Eivind Helland",
-            "Juan Miranda",
-            "Lewis Ferguson",
-            "Federico Bernardeschi",
-            "Jens Odgaard",
-            "Artem Dovbyk",
-            "Jay Enem",
-            "Lorenzo De Silvestri",
-            "Arthur Theate"
+            "Artur Kopyt",
+            "Flávio Nazinho",
+            "Christian Mawissa",
+            "Eric Dier",
+            "Filipe Luis",
+            "Denis Zakaria",
+            "Edan Diop",
+            "Aleksandr Golovin",
+            "Damien Perrinelle",
+            "Ansu Fati",
+            "Aleksandr Golovin"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Alfred Gomis",
-            "",
-            "Andrea Bozzolan",
-            "Antonio Palumbo",
-            "Claudio Gomes",
-            "Dennis Johnsen",
-            "Dominic Vavassori",
-            "Emmanuel Gyasi",
-            "Edoardo Soleri",
-            "Alessandro Gabrielloni",
-            ""
+            "Dayle Coleing",
+            "Ethan Jolley",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Ethan Britto",
+            "Gabri Cardozo",
+            "Facundo Álvarez",
+            "Djumaney Burnet",
+            "Álex Mula",
+            "Álvaro Romero",
+            "Ethan Britto"
           ]
         }
       },
       "prob_1x2": {
-        "1": 60,
-        "X": 25,
-        "2": 15
+        "1": 90,
+        "X": 7,
+        "2": 3
       },
       "mercati_completi": {
-        "1X": 85,
-        "X2": 40,
-        "12": 75,
-        "GG": 50,
-        "NG": 50,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 80,
-        "O3.5": 20,
-        "MG1-2": 45,
-        "MG1-3": 75,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 52,
-        "1+O2.5": 35,
-        "2+O1.5": 12,
-        "2+O2.5": 8,
-        "1X+O1.5": 60,
-        "X2+O1.5": 30,
-        "1X+GG": 45,
-        "X2+GG": 25,
-        "GG+O2.5": 40,
-        "1+GG": 25,
-        "2+GG": 12,
-        "2+U3.5": 15
+        "1X": 97,
+        "X2": 10,
+        "12": 93,
+        "GG": 35,
+        "NG": 65,
+        "U1.5": 15,
+        "O1.5": 85,
+        "U2.5": 30,
+        "O2.5": 70,
+        "U3.5": 55,
+        "O3.5": 45,
+        "MG1-2": 25,
+        "MG1-3": 50,
+        "MG2-3": 45,
+        "MG2-4": 60,
+        "MG3-5": 55,
+        "1+O1.5": 80,
+        "1+O2.5": 65,
+        "2+O1.5": 2,
+        "2+O2.5": 1,
+        "1X+O1.5": 83,
+        "X2+O1.5": 8,
+        "1X+GG": 33,
+        "X2+GG": 7,
+        "GG+O2.5": 32,
+        "1+GG": 30,
+        "2+GG": 2,
+        "2+U3.5": 3
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Artem Dovbyk",
+          "giocatore": "Ansu Fati",
           "ruolo": "Attaccante",
-          "prob": 45
+          "prob": 65
         },
         {
           "squadra": "casa",
-          "giocatore": "Lewis Ferguson",
+          "giocatore": "Aleksandr Golovin",
           "ruolo": "Centrocampista",
-          "prob": 30
+          "prob": 45
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Emmanuel Gyasi",
+          "giocatore": "Álvaro Romero",
           "ruolo": "Attaccante",
-          "prob": 25
+          "prob": 12
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Alessandro Gabrielloni",
+          "giocatore": "Álex Mula",
           "ruolo": "Attaccante",
-          "prob": 20
+          "prob": 10
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Arthur Theate",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emil Holm",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri sulla fascia laterale",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo su ripartenze avversarie",
           "prob": 30
         },
         {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti in marcatura preventiva",
+          "prob": 25
+        },
+        {
           "squadra": "trasferta",
-          "giocatore": "Claudio Gomes",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di contenimento a centrocampo",
+          "giocatore": "Ethan Britto",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante e chiusure sull'esterno",
           "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Falli sistematici per frenare l'attacco avversario",
+          "prob": 35
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Bologna superiore per tasso tecnico, probabile vittoria con almeno due reti complessive."
+        "esito": "1+O2.5",
+        "probabilita": 65,
+        "motivazione_breve": "Monaco ampiamente favorito in casa con potenziale per un successo ricco di gol."
       },
-      "affidabilita": 75,
+      "affidabilita": 85,
       "stemma_casa": {
         "colori": [
-          "#1a3b5c",
-          "#a31c1c"
+          "#E2001A",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "diagonal"
       },
       "stemma_trasf": {
         "colori": [
-          "#1e4d2b",
-          "#ffffff"
+          "#E2001A",
+          "#000000"
         ],
         "pattern": "vertical"
       }
