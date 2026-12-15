@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T09:00:05.098842+00:00",
-  "aggiornato": "2026-12-15T09:00:05.098842+00:00",
+  "updated_at": "2026-12-15T15:30:20.096818+00:00",
+  "aggiornato": "2026-12-15T15:30:20.096818+00:00",
   "matches": [
     {
       "id": 902547846,
@@ -445,159 +445,157 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
+      "id": 902599709,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-15T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
+      "casa": "Bologna",
+      "trasf": "Palermo",
       "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in una sfida sulla carta a senso unico nel quadro della Conference League. La formazione di casa vanta un divario tecnico schiacciante e una produzione offensiva nettamente superiore, soprattutto davanti ai propri tifosi. Gli ospiti gibraltariani cercheranno di impostare una gara difensiva per limitare i danni, puntando su blocchi bassi e ripartenze. Ci si attende un match dominato dal Monaco fin dai primi minuti con numerose occasioni da gol.",
+      "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Edan Diop",
-            "Aleksandr Golovin",
-            "Damien Perrinelle",
-            "Ansu Fati",
-            "Aleksandr Golovin"
+            "Artem Dovbyk",
+            "Arthur Theate",
+            "Eivind Helland",
+            "Emil Holm",
+            "Federico Bernardeschi",
+            "Jay Enem",
+            "Jens Odgaard",
+            "Juan Miranda",
+            "Lewis Ferguson",
+            "Lorenzo De Silvestri"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Dayle Coleing",
-            "Ethan Jolley",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Gabri Cardozo",
-            "Facundo Álvarez",
-            "Djumaney Burnet",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Ethan Britto"
+            "Alessandro Gabrielloni",
+            "Alfred Gomis",
+            "Andrea Bozzolan",
+            "Antonio Palumbo",
+            "Claudio Gomes",
+            "",
+            "Dennis Johnsen",
+            "Dominic Vavassori",
+            "Edoardo Soleri",
+            "Emmanuel Gyasi"
           ]
         }
       },
       "prob_1x2": {
-        "1": 90,
-        "X": 7,
-        "2": 3
+        "1": 65,
+        "X": 22,
+        "2": 13
       },
       "mercati_completi": {
-        "1X": 97,
-        "X2": 10,
-        "12": 93,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 30,
-        "O2.5": 70,
-        "U3.5": 55,
-        "O3.5": 45,
-        "MG1-2": 25,
-        "MG1-3": 50,
-        "MG2-3": 45,
-        "MG2-4": 60,
-        "MG3-5": 55,
-        "1+O1.5": 80,
-        "1+O2.5": 65,
-        "2+O1.5": 2,
-        "2+O2.5": 1,
-        "1X+O1.5": 83,
-        "X2+O1.5": 8,
-        "1X+GG": 33,
-        "X2+GG": 7,
-        "GG+O2.5": 32,
-        "1+GG": 30,
-        "2+GG": 2,
-        "2+U3.5": 3
+        "1X": 87,
+        "X2": 35,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 45,
+        "O2.5": 55,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 58,
+        "1+O2.5": 45,
+        "2+O1.5": 10,
+        "2+O2.5": 8,
+        "1X+O1.5": 65,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 18,
+        "GG+O2.5": 42,
+        "1+GG": 35,
+        "2+GG": 10,
+        "2+U3.5": 12
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ansu Fati",
+          "giocatore": "Artem Dovbyk",
           "ruolo": "Attaccante",
-          "prob": 65
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
+          "giocatore": "Lewis Ferguson",
           "ruolo": "Centrocampista",
-          "prob": 45
+          "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
+          "giocatore": "Edoardo Soleri",
+          "ruolo": "Attaccante",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Emmanuel Gyasi",
           "ruolo": "Attaccante",
           "prob": 12
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Attaccante",
-          "prob": 10
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo su ripartenze avversarie",
-          "prob": 30
+          "giocatore": "Arthur Theate",
+          "ruolo": "Difensore",
+          "motivo": "Intervento in ritardo su ripartenza",
+          "prob": 20
         },
         {
           "squadra": "casa",
-          "giocatore": "Eric Dier",
+          "giocatore": "Emil Holm",
           "ruolo": "Difensore",
-          "motivo": "Interventi irruenti in marcatura preventiva",
+          "motivo": "Proteste reiterate",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Palumbo",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ethan Britto",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante e chiusure sull'esterno",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Falli sistematici per frenare l'attacco avversario",
-          "prob": 35
+          "giocatore": "Claudio Gomes",
+          "ruolo": "Centrocampista",
+          "motivo": "Ostruzione su inserimento",
+          "prob": 22
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O2.5",
-        "probabilita": 65,
-        "motivazione_breve": "Monaco ampiamente favorito in casa con potenziale per un successo ricco di gol."
+        "esito": "1+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Bologna superiore tecnicamente e favorito dal fattore campo contro un Palermo solido."
       },
-      "affidabilita": 85,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#E2001A",
-          "#FFFFFF"
+          "#A01F2C",
+          "#121E3E"
         ],
-        "pattern": "diagonal"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#E2001A",
+          "#F4A4C0",
           "#000000"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     }
   ],
@@ -1045,159 +1043,157 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
+      "id": 902599709,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-15T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
+      "casa": "Bologna",
+      "trasf": "Palermo",
       "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in una sfida sulla carta a senso unico nel quadro della Conference League. La formazione di casa vanta un divario tecnico schiacciante e una produzione offensiva nettamente superiore, soprattutto davanti ai propri tifosi. Gli ospiti gibraltariani cercheranno di impostare una gara difensiva per limitare i danni, puntando su blocchi bassi e ripartenze. Ci si attende un match dominato dal Monaco fin dai primi minuti con numerose occasioni da gol.",
+      "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Edan Diop",
-            "Aleksandr Golovin",
-            "Damien Perrinelle",
-            "Ansu Fati",
-            "Aleksandr Golovin"
+            "Artem Dovbyk",
+            "Arthur Theate",
+            "Eivind Helland",
+            "Emil Holm",
+            "Federico Bernardeschi",
+            "Jay Enem",
+            "Jens Odgaard",
+            "Juan Miranda",
+            "Lewis Ferguson",
+            "Lorenzo De Silvestri"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Dayle Coleing",
-            "Ethan Jolley",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Gabri Cardozo",
-            "Facundo Álvarez",
-            "Djumaney Burnet",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Ethan Britto"
+            "Alessandro Gabrielloni",
+            "Alfred Gomis",
+            "Andrea Bozzolan",
+            "Antonio Palumbo",
+            "Claudio Gomes",
+            "",
+            "Dennis Johnsen",
+            "Dominic Vavassori",
+            "Edoardo Soleri",
+            "Emmanuel Gyasi"
           ]
         }
       },
       "prob_1x2": {
-        "1": 90,
-        "X": 7,
-        "2": 3
+        "1": 65,
+        "X": 22,
+        "2": 13
       },
       "mercati_completi": {
-        "1X": 97,
-        "X2": 10,
-        "12": 93,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 15,
-        "O1.5": 85,
-        "U2.5": 30,
-        "O2.5": 70,
-        "U3.5": 55,
-        "O3.5": 45,
-        "MG1-2": 25,
-        "MG1-3": 50,
-        "MG2-3": 45,
-        "MG2-4": 60,
-        "MG3-5": 55,
-        "1+O1.5": 80,
-        "1+O2.5": 65,
-        "2+O1.5": 2,
-        "2+O2.5": 1,
-        "1X+O1.5": 83,
-        "X2+O1.5": 8,
-        "1X+GG": 33,
-        "X2+GG": 7,
-        "GG+O2.5": 32,
-        "1+GG": 30,
-        "2+GG": 2,
-        "2+U3.5": 3
+        "1X": 87,
+        "X2": 35,
+        "12": 78,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 45,
+        "O2.5": 55,
+        "U3.5": 68,
+        "O3.5": 32,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 58,
+        "1+O2.5": 45,
+        "2+O1.5": 10,
+        "2+O2.5": 8,
+        "1X+O1.5": 65,
+        "X2+O1.5": 25,
+        "1X+GG": 40,
+        "X2+GG": 18,
+        "GG+O2.5": 42,
+        "1+GG": 35,
+        "2+GG": 10,
+        "2+U3.5": 12
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ansu Fati",
+          "giocatore": "Artem Dovbyk",
           "ruolo": "Attaccante",
-          "prob": 65
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
+          "giocatore": "Lewis Ferguson",
           "ruolo": "Centrocampista",
-          "prob": 45
+          "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
+          "giocatore": "Edoardo Soleri",
+          "ruolo": "Attaccante",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Emmanuel Gyasi",
           "ruolo": "Attaccante",
           "prob": 12
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Attaccante",
-          "prob": 10
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo su ripartenze avversarie",
-          "prob": 30
+          "giocatore": "Arthur Theate",
+          "ruolo": "Difensore",
+          "motivo": "Intervento in ritardo su ripartenza",
+          "prob": 20
         },
         {
           "squadra": "casa",
-          "giocatore": "Eric Dier",
+          "giocatore": "Emil Holm",
           "ruolo": "Difensore",
-          "motivo": "Interventi irruenti in marcatura preventiva",
+          "motivo": "Proteste reiterate",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Antonio Palumbo",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Ethan Britto",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante e chiusure sull'esterno",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Falli sistematici per frenare l'attacco avversario",
-          "prob": 35
+          "giocatore": "Claudio Gomes",
+          "ruolo": "Centrocampista",
+          "motivo": "Ostruzione su inserimento",
+          "prob": 22
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O2.5",
-        "probabilita": 65,
-        "motivazione_breve": "Monaco ampiamente favorito in casa con potenziale per un successo ricco di gol."
+        "esito": "1+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Bologna superiore tecnicamente e favorito dal fattore campo contro un Palermo solido."
       },
-      "affidabilita": 85,
+      "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#E2001A",
-          "#FFFFFF"
+          "#A01F2C",
+          "#121E3E"
         ],
-        "pattern": "diagonal"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#E2001A",
+          "#F4A4C0",
           "#000000"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       }
     }
   ]
