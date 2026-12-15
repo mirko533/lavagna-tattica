@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T15:30:20.096818+00:00",
-  "aggiornato": "2026-12-15T15:30:20.096818+00:00",
+  "updated_at": "2026-12-15T19:03:43.698758+00:00",
+  "aggiornato": "2026-12-15T19:03:43.698758+00:00",
   "matches": [
     {
       "id": 902547846,
@@ -442,6 +442,162 @@
           "#000000"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
+      "score": null,
+      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica e tattica. I monegaschi cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti e attaccanti. La formazione di Gibilterra si difenderà con un blocco basso cercando di arginare le offensive avversarie e ripartire in contropiede.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Damien Perrinelle",
+            "Christian Mawissa",
+            "Eric Dier",
+            "Filipe Luis",
+            "Denis Zakaria",
+            "Aleksandr Golovin",
+            "Edan Diop",
+            "Ansu Fati",
+            "Artur Kopyt",
+            "Flávio Nazinho",
+            "Damien Perrinelle"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Dayle Coleing",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Ethan Britto",
+            "Ethan Jolley",
+            "Álex Mula",
+            "Álvaro Romero",
+            "Djumaney Burnet",
+            "Facundo Álvarez",
+            "Gabri Cardozo",
+            "Bernardo Lopes"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 85,
+        "X": 10,
+        "2": 5
+      },
+      "mercati_completi": {
+        "1X": 95,
+        "X2": 15,
+        "12": 90,
+        "GG": 35,
+        "NG": 65,
+        "U1.5": 20,
+        "O1.5": 80,
+        "U2.5": 40,
+        "O2.5": 60,
+        "U3.5": 65,
+        "O3.5": 35,
+        "MG1-2": 25,
+        "MG1-3": 55,
+        "MG2-3": 50,
+        "MG2-4": 70,
+        "MG3-5": 45,
+        "1+O1.5": 80,
+        "1+O2.5": 60,
+        "2+O1.5": 4,
+        "2+O2.5": 3,
+        "1X+O1.5": 80,
+        "X2+O1.5": 15,
+        "1X+GG": 32,
+        "X2+GG": 8,
+        "GG+O2.5": 30,
+        "1+GG": 30,
+        "2+GG": 4,
+        "2+U3.5": 5
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ansu Fati",
+          "ruolo": "Attaccante",
+          "prob": 70
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Aleksandr Golovin",
+          "ruolo": "Centrocampista",
+          "prob": 55
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álvaro Romero",
+          "ruolo": "Attaccante",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álex Mula",
+          "ruolo": "Centrocampista",
+          "prob": 10
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "prob": 30
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Fattore fisico nei duelli aerei difensivi",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a falli tattici per contenere la velocità degli attaccanti",
+          "prob": 65
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Rutjens",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante e uno contro uno prolungati",
+          "prob": 60
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 80,
+        "motivazione_breve": "Netta superiorità del Monaco e partita da over controllato."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#E31B23",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
@@ -1040,6 +1196,162 @@
           "#000000"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
+      "score": null,
+      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica e tattica. I monegaschi cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti e attaccanti. La formazione di Gibilterra si difenderà con un blocco basso cercando di arginare le offensive avversarie e ripartire in contropiede.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Damien Perrinelle",
+            "Christian Mawissa",
+            "Eric Dier",
+            "Filipe Luis",
+            "Denis Zakaria",
+            "Aleksandr Golovin",
+            "Edan Diop",
+            "Ansu Fati",
+            "Artur Kopyt",
+            "Flávio Nazinho",
+            "Damien Perrinelle"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Dayle Coleing",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Ethan Britto",
+            "Ethan Jolley",
+            "Álex Mula",
+            "Álvaro Romero",
+            "Djumaney Burnet",
+            "Facundo Álvarez",
+            "Gabri Cardozo",
+            "Bernardo Lopes"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 85,
+        "X": 10,
+        "2": 5
+      },
+      "mercati_completi": {
+        "1X": 95,
+        "X2": 15,
+        "12": 90,
+        "GG": 35,
+        "NG": 65,
+        "U1.5": 20,
+        "O1.5": 80,
+        "U2.5": 40,
+        "O2.5": 60,
+        "U3.5": 65,
+        "O3.5": 35,
+        "MG1-2": 25,
+        "MG1-3": 55,
+        "MG2-3": 50,
+        "MG2-4": 70,
+        "MG3-5": 45,
+        "1+O1.5": 80,
+        "1+O2.5": 60,
+        "2+O1.5": 4,
+        "2+O2.5": 3,
+        "1X+O1.5": 80,
+        "X2+O1.5": 15,
+        "1X+GG": 32,
+        "X2+GG": 8,
+        "GG+O2.5": 30,
+        "1+GG": 30,
+        "2+GG": 4,
+        "2+U3.5": 5
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ansu Fati",
+          "ruolo": "Attaccante",
+          "prob": 70
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Aleksandr Golovin",
+          "ruolo": "Centrocampista",
+          "prob": 55
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álvaro Romero",
+          "ruolo": "Attaccante",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álex Mula",
+          "ruolo": "Centrocampista",
+          "prob": 10
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "prob": 30
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Fattore fisico nei duelli aerei difensivi",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a falli tattici per contenere la velocità degli attaccanti",
+          "prob": 65
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Christian Rutjens",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante e uno contro uno prolungati",
+          "prob": 60
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 80,
+        "motivazione_breve": "Netta superiorità del Monaco e partita da over controllato."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#E31B23",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
