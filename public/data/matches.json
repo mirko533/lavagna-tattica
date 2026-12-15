@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T19:03:43.698758+00:00",
-  "aggiornato": "2026-12-15T19:03:43.698758+00:00",
+  "updated_at": "2026-12-15T23:51:39.129948+00:00",
+  "aggiornato": "2026-12-15T23:51:39.129948+00:00",
   "matches": [
     {
       "id": 902547846,
@@ -445,156 +445,148 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
+      "id": 902605681,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-16T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
+      "casa": "Napoli",
+      "trasf": "Fiorentina",
       "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica e tattica. I monegaschi cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti e attaccanti. La formazione di Gibilterra si difenderà con un blocco basso cercando di arginare le offensive avversarie e ripartire in contropiede.",
+      "analisi": "Il Napoli affronta la Fiorentina negli ottavi di finale di Coppa Italia in una sfida ad eliminazione diretta ad alta tensione. Gli azzurri cercano di sfruttare il fattore campo e la solida struttura difensiva per impostare il ritmo del match. La Fiorentina punta sulle ripartenze rapide e sull'aggressività tra le linee per scardinare il blocco partenopeo. Ci si attende una gara tatticamente bloccata ma con fiammate improvvise nella ripresa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Damien Perrinelle",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Aleksandr Golovin",
-            "Edan Diop",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Damien Perrinelle"
+            "Alex Meret",
+            "Alessandro Buongiorno",
+            "Amir Rrahmani",
+            "Benoit Badiashile",
+            "Costantino Favasuli",
+            "Andre-Frank Zambo Anguissa",
+            "Billy Gilmour",
+            "Antonio Vergara",
+            "Alisson de Almeida Santos",
+            "David Neres"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-3",
           "undici": [
-            "Dayle Coleing",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Djumaney Burnet",
-            "Facundo Álvarez",
-            "Gabri Cardozo",
-            "Bernardo Lopes"
+            "David de Gea",
+            "Álex Jiménez",
+            "Dodô",
+            "Fabiano Parisi",
+            "Arthur Atta",
+            "Cher Ndour",
+            "Christ Inao Oulaï",
+            "Federico Croci",
+            "Alieu Njie",
+            ""
           ]
         }
       },
       "prob_1x2": {
-        "1": 85,
-        "X": 10,
-        "2": 5
+        "1": 52,
+        "X": 26,
+        "2": 22
       },
       "mercati_completi": {
-        "1X": 95,
-        "X2": 15,
-        "12": 90,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 20,
-        "O1.5": 80,
-        "U2.5": 40,
-        "O2.5": 60,
-        "U3.5": 65,
-        "O3.5": 35,
-        "MG1-2": 25,
-        "MG1-3": 55,
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 48,
+        "MG1-3": 78,
         "MG2-3": 50,
-        "MG2-4": 70,
-        "MG3-5": 45,
-        "1+O1.5": 80,
-        "1+O2.5": 60,
-        "2+O1.5": 4,
-        "2+O2.5": 3,
-        "1X+O1.5": 80,
-        "X2+O1.5": 15,
-        "1X+GG": 32,
-        "X2+GG": 8,
-        "GG+O2.5": 30,
-        "1+GG": 30,
-        "2+GG": 4,
-        "2+U3.5": 5
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 42,
+        "1+O2.5": 32,
+        "2+O1.5": 16,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 36,
+        "1X+GG": 46,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 28,
+        "2+GG": 16,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ansu Fati",
+          "giocatore": "David Neres",
           "ruolo": "Attaccante",
-          "prob": 70
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
+          "giocatore": "Andre-Frank Zambo Anguissa",
           "ruolo": "Centrocampista",
-          "prob": 55
+          "prob": 20
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
+          "giocatore": "Alieu Njie",
           "ruolo": "Attaccante",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Centrocampista",
-          "prob": 10
+          "prob": 18
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "giocatore": "Amir Rrahmani",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sulle ripartenze avversarie",
           "prob": 30
         },
         {
           "squadra": "casa",
-          "giocatore": "Eric Dier",
+          "giocatore": "Alessandro Buongiorno",
           "ruolo": "Difensore",
-          "motivo": "Fattore fisico nei duelli aerei difensivi",
+          "motivo": "Falli tattici a centrocampo per fermare i contropiedi",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
+          "giocatore": "Dodô",
           "ruolo": "Difensore",
-          "motivo": "Costretto a falli tattici per contenere la velocità degli attaccanti",
-          "prob": 65
+          "motivo": "Duelo ad alta intensita sulla fascia di competenza",
+          "prob": 32
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Christian Rutjens",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante e uno contro uno prolungati",
-          "prob": 60
+          "giocatore": "Cher Ndour",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici in fase di ripiegamento difensivo",
+          "prob": 28
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 80,
-        "motivazione_breve": "Netta superiorità del Monaco e partita da over controllato."
+        "esito": "1X+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Il Napoli sfrutta il fattore campo in un match aperto da almeno due reti complessive."
       },
-      "affidabilita": 85,
+      "affidabilita": 74,
       "stemma_casa": {
         "colori": [
-          "#E31B23",
+          "#0080FF",
           "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#0055A5",
+          "#4B0082",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -605,10 +597,13 @@
       "comp": "CI",
       "compNome": "Coppa Italia",
       "data": "2026-12-15T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Bologna",
       "trasf": "Palermo",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
       "formazioni": {
         "casa": {
@@ -1199,156 +1194,148 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
+      "id": 902605681,
+      "comp": "CI",
+      "compNome": "Coppa Italia",
+      "data": "2026-12-16T20:00:00Z",
       "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
+      "casa": "Napoli",
+      "trasf": "Fiorentina",
       "score": null,
-      "analisi": "Il Monaco affronta il Lincoln Red Imps in questa sfida di Conference League con netta superiorità tecnica e tattica. I monegaschi cercheranno di imporre il proprio ritmo fin dalle battute iniziali sfruttando la qualità dei propri trequartisti e attaccanti. La formazione di Gibilterra si difenderà con un blocco basso cercando di arginare le offensive avversarie e ripartire in contropiede.",
+      "analisi": "Il Napoli affronta la Fiorentina negli ottavi di finale di Coppa Italia in una sfida ad eliminazione diretta ad alta tensione. Gli azzurri cercano di sfruttare il fattore campo e la solida struttura difensiva per impostare il ritmo del match. La Fiorentina punta sulle ripartenze rapide e sull'aggressività tra le linee per scardinare il blocco partenopeo. Ci si attende una gara tatticamente bloccata ma con fiammate improvvise nella ripresa.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Damien Perrinelle",
-            "Christian Mawissa",
-            "Eric Dier",
-            "Filipe Luis",
-            "Denis Zakaria",
-            "Aleksandr Golovin",
-            "Edan Diop",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Flávio Nazinho",
-            "Damien Perrinelle"
+            "Alex Meret",
+            "Alessandro Buongiorno",
+            "Amir Rrahmani",
+            "Benoit Badiashile",
+            "Costantino Favasuli",
+            "Andre-Frank Zambo Anguissa",
+            "Billy Gilmour",
+            "Antonio Vergara",
+            "Alisson de Almeida Santos",
+            "David Neres"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-3",
           "undici": [
-            "Dayle Coleing",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Álex Mula",
-            "Álvaro Romero",
-            "Djumaney Burnet",
-            "Facundo Álvarez",
-            "Gabri Cardozo",
-            "Bernardo Lopes"
+            "David de Gea",
+            "Álex Jiménez",
+            "Dodô",
+            "Fabiano Parisi",
+            "Arthur Atta",
+            "Cher Ndour",
+            "Christ Inao Oulaï",
+            "Federico Croci",
+            "Alieu Njie",
+            ""
           ]
         }
       },
       "prob_1x2": {
-        "1": 85,
-        "X": 10,
-        "2": 5
+        "1": 52,
+        "X": 26,
+        "2": 22
       },
       "mercati_completi": {
-        "1X": 95,
-        "X2": 15,
-        "12": 90,
-        "GG": 35,
-        "NG": 65,
-        "U1.5": 20,
-        "O1.5": 80,
-        "U2.5": 40,
-        "O2.5": 60,
-        "U3.5": 65,
-        "O3.5": 35,
-        "MG1-2": 25,
-        "MG1-3": 55,
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 48,
+        "MG1-3": 78,
         "MG2-3": 50,
-        "MG2-4": 70,
-        "MG3-5": 45,
-        "1+O1.5": 80,
-        "1+O2.5": 60,
-        "2+O1.5": 4,
-        "2+O2.5": 3,
-        "1X+O1.5": 80,
-        "X2+O1.5": 15,
-        "1X+GG": 32,
-        "X2+GG": 8,
-        "GG+O2.5": 30,
-        "1+GG": 30,
-        "2+GG": 4,
-        "2+U3.5": 5
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 42,
+        "1+O2.5": 32,
+        "2+O1.5": 16,
+        "2+O2.5": 12,
+        "1X+O1.5": 60,
+        "X2+O1.5": 36,
+        "1X+GG": 46,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 28,
+        "2+GG": 16,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ansu Fati",
+          "giocatore": "David Neres",
           "ruolo": "Attaccante",
-          "prob": 70
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
+          "giocatore": "Andre-Frank Zambo Anguissa",
           "ruolo": "Centrocampista",
-          "prob": 55
+          "prob": 20
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
+          "giocatore": "Alieu Njie",
           "ruolo": "Attaccante",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Centrocampista",
-          "prob": 10
+          "prob": 18
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento duro per interrompere una ripartenza avversaria",
+          "giocatore": "Amir Rrahmani",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sulle ripartenze avversarie",
           "prob": 30
         },
         {
           "squadra": "casa",
-          "giocatore": "Eric Dier",
+          "giocatore": "Alessandro Buongiorno",
           "ruolo": "Difensore",
-          "motivo": "Fattore fisico nei duelli aerei difensivi",
+          "motivo": "Falli tattici a centrocampo per fermare i contropiedi",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
+          "giocatore": "Dodô",
           "ruolo": "Difensore",
-          "motivo": "Costretto a falli tattici per contenere la velocità degli attaccanti",
-          "prob": 65
+          "motivo": "Duelo ad alta intensita sulla fascia di competenza",
+          "prob": 32
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Christian Rutjens",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante e uno contro uno prolungati",
-          "prob": 60
+          "giocatore": "Cher Ndour",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici in fase di ripiegamento difensivo",
+          "prob": 28
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 80,
-        "motivazione_breve": "Netta superiorità del Monaco e partita da over controllato."
+        "esito": "1X+O1.5",
+        "probabilita": 60,
+        "motivazione_breve": "Il Napoli sfrutta il fattore campo in un match aperto da almeno due reti complessive."
       },
-      "affidabilita": 85,
+      "affidabilita": 74,
       "stemma_casa": {
         "colori": [
-          "#E31B23",
+          "#0080FF",
           "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#0055A5",
+          "#4B0082",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -1359,10 +1346,13 @@
       "comp": "CI",
       "compNome": "Coppa Italia",
       "data": "2026-12-15T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Bologna",
       "trasf": "Palermo",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
       "formazioni": {
         "casa": {
