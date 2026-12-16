@@ -1,7 +1,787 @@
 {
-  "updated_at": "2026-12-15T23:51:39.129948+00:00",
-  "aggiornato": "2026-12-15T23:51:39.129948+00:00",
+  "updated_at": "2026-12-16T08:00:11.483304+00:00",
+  "aggiornato": "2026-12-16T08:00:11.483304+00:00",
   "matches": [
+    {
+      "id": 558482,
+      "comp": "SA",
+      "compNome": "Serie A",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "Frosinone Calcio",
+      "trasf": "SS Lazio",
+      "score": null,
+      "analisi": "Il Frosinone cerca di sfruttare il fattore campo puntando sulla qualità di Schmid e la fisicità di Birligea per scardinare la difesa ospite. La Lazio si presenta con un centrocampo di altissimo livello tecnico composto da Frattesi e Taylor, pronti a supportare le incursioni offensive. I duelli sulle fasce tra Oyono e Nuno Tavares saranno determinanti per gli equilibri della gara, con i biancocelesti favoriti dal maggior tasso tecnico complessivo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Sebastiano Desplanches",
+            "Anthony Oyono",
+            "Kevin Akpoguma",
+            "Ilario Monterisi",
+            "Aleksa Terzić",
+            "Florian Grillitsch",
+            "Francesco Gelli",
+            "Romano Schmid",
+            "Alessio Zerbin",
+            "Daniel Birligea",
+            "Luis Hasa"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Christos Mandas",
+            "Manuel Lazzari",
+            "Josip Šutalo",
+            "Danilho Doekhi",
+            "Nuno Tavares",
+            "Davide Frattesi",
+            "Nicolò Rovella",
+            "Kenneth Taylor",
+            "Fisayo Dele-Bashiru",
+            "Filipe",
+            "Alfonso Pedraza"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 50,
+        "X2": 78,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 74,
+        "O3.5": 26,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 28,
+        "1+O2.5": 20,
+        "2+O1.5": 62,
+        "2+O2.5": 48,
+        "1X+O1.5": 42,
+        "X2+O1.5": 65,
+        "1X+GG": 38,
+        "X2+GG": 55,
+        "GG+O2.5": 50,
+        "1+GG": 18,
+        "2+GG": 42,
+        "2+U3.5": 45
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniel Birligea",
+          "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessio Zerbin",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Davide Frattesi",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kenneth Taylor",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Kevin Akpoguma",
+          "ruolo": "Difensore",
+          "motivo": "Intervento in ritardo su ripartenza",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ilario Monterisi",
+          "ruolo": "Difensore",
+          "motivo": "Fallo tattico sistematico",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Nicolò Rovella",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste reiterate",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Danilho Doekhi",
+          "ruolo": "Difensore",
+          "motivo": "Ostruzione su contropiede",
+          "prob": 25
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "2+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "La Lazio ha maggiore qualità offensiva e dovrebbe imporsi segnando almeno due reti."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FDE100",
+          "#0054A6"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#87CEEB",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 558794,
+      "comp": "DED",
+      "compNome": "Eredivisie",
+      "data": "2026-12-18T19:00:00Z",
+      "stato": "TIMED",
+      "casa": "Telstar 1963",
+      "trasf": "Willem II Tilburg",
+      "score": null,
+      "analisi": "Il Telstar cerca punti preziosi tra le mura amiche facendo leva sull'intensità agonistica e sul costante supporto del proprio pubblico. Il Willem II si presenta con una rosa di maggior caratura tecnica e un centrocampo d'esperienza capace di gestire i ritmi della partita. Il duello tattico si preannuncia vivace sulle corsie esterne, dove i padroni di casa potrebbero soffrire le ripartenze veloci degli ospiti. Ci si attende una sfida combattuta con occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Ronald Koeman Jr.",
+            "Jeff Hardeveld",
+            "Marvin Peersman",
+            "Nigel Nwankwo",
+            "Sem Valk",
+            "Gabi Caschili",
+            "Nils Rossen",
+            "Tyrone Owusu",
+            "Rui Mendes",
+            "Nökkvi Þórisson",
+            "Patrick Brouwer"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Thomas Didillon",
+            "Justin Hoogma",
+            "Hidde ter Avest",
+            "Alessandro Ciranni",
+            "Finn Stam",
+            "Tonny Vilhena",
+            "Jari Schuurman",
+            "Calvin Twigt",
+            "Vito van Crooij",
+            "Thomas Verheydt",
+            "Jaden Slory"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 26,
+        "1X+O1.5": 44,
+        "X2+O1.5": 54,
+        "1X+GG": 36,
+        "X2+GG": 42,
+        "GG+O2.5": 44,
+        "1+GG": 16,
+        "2+GG": 24,
+        "2+U3.5": 35
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Nökkvi Þórisson",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Rui Mendes",
+          "ruolo": "Attaccante",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thomas Verheydt",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vito van Crooij",
+          "ruolo": "Attaccante",
+          "prob": 26
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Marvin Peersman",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici sui contropiedi avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tyrone Owusu",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi irruenti a centrocampo",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Hoogma",
+          "ruolo": "Difensore",
+          "motivo": "Marcatura stretta sull'attaccante avversario",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Calvin Twigt",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti decisi nella mediana",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Willem II con qualità superiore; attesa gara aperta con almeno due gol."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FFFFFF",
+          "#0055A5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#002D62",
+          "#E11B22"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 565894,
+      "comp": "BL1",
+      "compNome": "Bundesliga",
+      "data": "2026-12-18T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "FC Bayern München",
+      "trasf": "SV Werder Bremen",
+      "score": null,
+      "analisi": "Il Bayern Monaco domina la Bundesliga grazie a un attacco stellare e un solido controllo del possesso palla. Il Werder Brema si affida a una difesa compatta e a rapide ripartenze in contropiede per sorprendere i rivali. I bavaresi partono nettamente favoriti nel confronto tattico, potendo contare su una rosa superiore in ogni reparto.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Manuel Neuer",
+            "Sacha Boey",
+            "Dayot Upamecano",
+            "Jonathan Tah",
+            "Alphonso Davies",
+            "Joshua Kimmich",
+            "Aleksandar Pavlović",
+            "Jamal Musiala",
+            "Michael Olise",
+            "Harry Kane",
+            "Luis Díaz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alexander Schlager",
+            "Mitchell Weiser",
+            "Niklas Stark",
+            "Marco Friedl",
+            "Olivier Deman",
+            "Jens Stage",
+            "Senne Lynen",
+            "Ludovit Reis",
+            "Justin Njinmah",
+            "Niclas Füllkrug",
+            "Marco Grüll"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 75,
+        "X": 15,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 93,
+        "X2": 25,
+        "12": 85,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 14,
+        "O1.5": 86,
+        "U2.5": 32,
+        "O2.5": 68,
+        "U3.5": 58,
+        "O3.5": 42,
+        "MG1-2": 35,
+        "MG1-3": 62,
+        "MG2-3": 52,
+        "MG2-4": 74,
+        "MG3-5": 55,
+        "1+O1.5": 70,
+        "1+O2.5": 60,
+        "2+O1.5": 9,
+        "2+O2.5": 8,
+        "1X+O1.5": 78,
+        "X2+O1.5": 22,
+        "1X+GG": 50,
+        "X2+GG": 18,
+        "GG+O2.5": 52,
+        "1+GG": 42,
+        "2+GG": 8,
+        "2+U3.5": 10
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Harry Kane",
+          "ruolo": "Attaccante",
+          "prob": 65
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jamal Musiala",
+          "ruolo": "Centrocampista",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Niclas Füllkrug",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Njinmah",
+          "ruolo": "Attaccante",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Tah",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze centrali avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Konrad Laimer",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici ripetuti a centrocampo",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marco Friedl",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a continue chiusure in velocità su Kane e Musiala",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Senne Lynen",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di contenimento intenso contro la qualità della trequarti avversaria",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 70,
+        "motivazione_breve": "Netta superiorità del Bayern in casa con attacco prolifico."
+      },
+      "affidabilita": 82,
+      "stemma_casa": {
+        "colori": [
+          "#DC052D",
+          "#0066B2"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#009B3A",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 558486,
+      "comp": "SA",
+      "compNome": "Serie A",
+      "data": "2026-12-18T19:45:00Z",
+      "stato": "TIMED",
+      "casa": "US Lecce",
+      "trasf": "FC Internazionale Milano",
+      "score": null,
+      "analisi": "L'Inter affronta la trasferta al Via del Mare forte di una rosa di altissimo livello e un attacco particolarmente incisivo. Il Lecce cercherà di chiudersi con un blocco difensivo compatto per poi sfruttare le ripartenze sulle corsie esterne. Il netto divario tecnico a centrocampo e in attacco orienta il pallino del gioco a favore dei nerazzurri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Wladimiro Falcone",
+            "Danilo Veiga",
+            "Kialonda Gaspar",
+            "Gaby Jean",
+            "Antonino Gallo",
+            "Lassana Coulibaly",
+            "Youssef Maleh",
+            "Mohamed Kaba",
+            "Medon Berisha",
+            "Sebastian Esposito",
+            "Omri Gandelman"
+          ]
+        },
+        "trasferta": {
+          "modulo": "3-5-2",
+          "undici": [
+            "Josep Martinez",
+            "Yann Aurel Bisseck",
+            "Manuel Akanji",
+            "Alessandro Bastoni",
+            "Djed Spence",
+            "Nicolò Barella",
+            "Hakan Çalhanoğlu",
+            "Piotr Zieliński",
+            "Federico Dimarco",
+            "Marcus Thuram-Ulien",
+            "Lautaro Martínez"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 12,
+        "X": 20,
+        "2": 68
+      },
+      "mercati_completi": {
+        "1X": 32,
+        "X2": 88,
+        "12": 80,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 20,
+        "O1.5": 80,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 48,
+        "MG1-3": 78,
+        "MG2-3": 52,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 10,
+        "1+O2.5": 8,
+        "2+O1.5": 58,
+        "2+O2.5": 45,
+        "1X+O1.5": 25,
+        "X2+O1.5": 72,
+        "1X+GG": 20,
+        "X2+GG": 40,
+        "GG+O2.5": 40,
+        "1+GG": 6,
+        "2+GG": 32,
+        "2+U3.5": 55
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sebastian Esposito",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Medon Berisha",
+          "ruolo": "Centrocampista",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lautaro Martínez",
+          "ruolo": "Attaccante",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Thuram-Ulien",
+          "ruolo": "Attaccante",
+          "prob": 42
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Youssef Maleh",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi irruenti nella zona mediana",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kialonda Gaspar",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici per fermare le ripartenze",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Nicolò Barella",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste e contrasti accesi a centrocampo",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Yann Aurel Bisseck",
+          "ruolo": "Difensore",
+          "motivo": "Interventi in ritardo sulle ripartenze avversarie",
+          "prob": 25
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "2+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "L'Inter vanta un potenziale offensivo nettamente superiore."
+      },
+      "affidabilita": 82,
+      "stemma_casa": {
+        "colori": [
+          "#FFD700",
+          "#DD0000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562021,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-18T20:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "West Bromwich Albion FC",
+      "trasf": "Sheffield United FC",
+      "score": null,
+      "analisi": "Il West Bromwich Albion cerca di sfruttare il fattore campo al The Hawthorns, puntando sulla solidità difensiva di Mepham e Phillips. Lo Sheffield United si presenta con una rosa di altissimo livello per la categoria, trascinata dall'esperienza di Kalvin Phillips e dalla pericolosità offensiva di Brereton e Ayew. Si prevede un duello tattico intenso a centrocampo, dove la fisicità di Molumby dovrà contrastare la qualità del palleggio degli ospiti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Max O’Leary",
+            "Brayann Pereira",
+            "Chris Mepham",
+            "Nathaniel Phillips",
+            "Conor Townsend",
+            "Jayson Molumby",
+            "Ousmane Diakité",
+            "Isaac Price",
+            "Mikey Johnston",
+            "Aune Selland Heggebö",
+            "Callum Styles"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Michael Cooper",
+            "Matt Doherty",
+            "Japhet Tanganga",
+            "Mark McGuinness",
+            "Harrison Burrows",
+            "Kalvin Phillips",
+            "Joe Rothwell",
+            "Tahith Chong",
+            "Ollie Arblaster",
+            "Ben Brereton",
+            "Jordan Ayew"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 31,
+        "X": 30,
+        "2": 39
+      },
+      "mercati_completi": {
+        "1X": 61,
+        "X2": 69,
+        "12": 70,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 48,
+        "MG1-3": 65,
+        "MG2-3": 49,
+        "MG2-4": 46,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 30,
+        "2+O2.5": 21,
+        "1X+O1.5": 48,
+        "X2+O1.5": 55,
+        "1X+GG": 45,
+        "X2+GG": 48,
+        "GG+O2.5": 26,
+        "1+GG": 14,
+        "2+GG": 18,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Aune Selland Heggebö",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mikey Johnston",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ben Brereton",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jordan Ayew",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jayson Molumby",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento tattico per interrompere le ripartenze avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Nathaniel Phillips",
+          "ruolo": "Difensore",
+          "motivo": "Eccesso di foga nei duelli aerei",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kalvin Phillips",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo sistematico a metà campo",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Japhet Tanganga",
+          "ruolo": "Difensore",
+          "motivo": "Proteste o gioco pericoloso in area",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "La superiorità tecnica dello Sheffield United garantisce almeno un pareggio con reti."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#002244",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#EE2737",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
     {
       "id": 902547846,
       "comp": "SB",
@@ -156,6 +936,162 @@
           "#990000"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902556979,
+      "comp": "SCA",
+      "compNome": "Serie C - Gir. A",
+      "data": "2026-12-19T13:30:00Z",
+      "stato": "TIMED",
+      "casa": "Trento",
+      "trasf": "Novara",
+      "score": null,
+      "analisi": "Il Trento ospita il Novara in una sfida cruciale per le ambizioni di alta classifica nel Girone A di Serie C. I padroni di casa tra le mura amiche mostrano grande solidità tattica e subiscono poche reti. Il Novara tende ad adottare un approccio più aggressivo in trasferta per sfruttare le ripartenze veloci dei propri attaccanti. Ci si attende una gara equilibrata con duelli fisici importanti a centrocampo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti",
+            "Francesco Benassai",
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti",
+            "Francesco Benassai",
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Axel Desjardins",
+            "Davide Bertoncini",
+            "Edoardo Lancini",
+            "Adrian Cannavaro",
+            "Alessandro Di Munno",
+            "Andrea Orlandi",
+            "Christian Donadio",
+            "Filippo Gerardini",
+            "Árni Vilhjálmsson",
+            "Easton Ongaro",
+            "Davide Bertoncini"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 40,
+        "X": 32,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 60,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 50,
+        "MG1-3": 78,
+        "MG2-3": 48,
+        "MG2-4": 60,
+        "MG3-5": 35,
+        "1+O1.5": 31,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 14,
+        "1X+O1.5": 55,
+        "X2+O1.5": 45,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 38,
+        "1+GG": 24,
+        "2+GG": 16,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Federico Chinetti",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Christian Corradi",
+          "ruolo": "Difensore",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Easton Ongaro",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Árni Vilhjálmsson",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Francesco Benassai",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sui tagli degli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessandro Semprini",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici sulle ripartenze laterali",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Edoardo Lancini",
+          "ruolo": "Difensore",
+          "motivo": "Marcatura stretta e ostruzione al limite dell'area",
+          "prob": 41
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Di Munno",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti di gioco a centrocampo per spezzare il ritmo",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Trento solido in casa e gara da almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FFE600",
+          "#003399"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
@@ -588,163 +1524,6 @@
         "colori": [
           "#4B0082",
           "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902599709,
-      "comp": "CI",
-      "compNome": "Coppa Italia",
-      "data": "2026-12-15T20:00:00Z",
-      "stato": "IN_PLAY",
-      "casa": "Bologna",
-      "trasf": "Palermo",
-      "score": [
-        1,
-        1
-      ],
-      "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Artem Dovbyk",
-            "Arthur Theate",
-            "Eivind Helland",
-            "Emil Holm",
-            "Federico Bernardeschi",
-            "Jay Enem",
-            "Jens Odgaard",
-            "Juan Miranda",
-            "Lewis Ferguson",
-            "Lorenzo De Silvestri"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Alessandro Gabrielloni",
-            "Alfred Gomis",
-            "Andrea Bozzolan",
-            "Antonio Palumbo",
-            "Claudio Gomes",
-            "",
-            "Dennis Johnsen",
-            "Dominic Vavassori",
-            "Edoardo Soleri",
-            "Emmanuel Gyasi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 65,
-        "X": 22,
-        "2": 13
-      },
-      "mercati_completi": {
-        "1X": 87,
-        "X2": 35,
-        "12": 78,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 45,
-        "O2.5": 55,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 58,
-        "MG3-5": 35,
-        "1+O1.5": 58,
-        "1+O2.5": 45,
-        "2+O1.5": 10,
-        "2+O2.5": 8,
-        "1X+O1.5": 65,
-        "X2+O1.5": 25,
-        "1X+GG": 40,
-        "X2+GG": 18,
-        "GG+O2.5": 42,
-        "1+GG": 35,
-        "2+GG": 10,
-        "2+U3.5": 12
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Artem Dovbyk",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Lewis Ferguson",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Edoardo Soleri",
-          "ruolo": "Attaccante",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Emmanuel Gyasi",
-          "ruolo": "Attaccante",
-          "prob": 12
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Arthur Theate",
-          "ruolo": "Difensore",
-          "motivo": "Intervento in ritardo su ripartenza",
-          "prob": 20
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emil Holm",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Antonio Palumbo",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Claudio Gomes",
-          "ruolo": "Centrocampista",
-          "motivo": "Ostruzione su inserimento",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 58,
-        "motivazione_breve": "Bologna superiore tecnicamente e favorito dal fattore campo contro un Palermo solido."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#A01F2C",
-          "#121E3E"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#F4A4C0",
-          "#000000"
         ],
         "pattern": "solid"
       }
@@ -752,6 +1531,786 @@
   ],
   "partite": [
     {
+      "id": 558482,
+      "comp": "SA",
+      "compNome": "Serie A",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "Frosinone Calcio",
+      "trasf": "SS Lazio",
+      "score": null,
+      "analisi": "Il Frosinone cerca di sfruttare il fattore campo puntando sulla qualità di Schmid e la fisicità di Birligea per scardinare la difesa ospite. La Lazio si presenta con un centrocampo di altissimo livello tecnico composto da Frattesi e Taylor, pronti a supportare le incursioni offensive. I duelli sulle fasce tra Oyono e Nuno Tavares saranno determinanti per gli equilibri della gara, con i biancocelesti favoriti dal maggior tasso tecnico complessivo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Sebastiano Desplanches",
+            "Anthony Oyono",
+            "Kevin Akpoguma",
+            "Ilario Monterisi",
+            "Aleksa Terzić",
+            "Florian Grillitsch",
+            "Francesco Gelli",
+            "Romano Schmid",
+            "Alessio Zerbin",
+            "Daniel Birligea",
+            "Luis Hasa"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Christos Mandas",
+            "Manuel Lazzari",
+            "Josip Šutalo",
+            "Danilho Doekhi",
+            "Nuno Tavares",
+            "Davide Frattesi",
+            "Nicolò Rovella",
+            "Kenneth Taylor",
+            "Fisayo Dele-Bashiru",
+            "Filipe",
+            "Alfonso Pedraza"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 22,
+        "X": 28,
+        "2": 50
+      },
+      "mercati_completi": {
+        "1X": 50,
+        "X2": 78,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 74,
+        "O3.5": 26,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 28,
+        "1+O2.5": 20,
+        "2+O1.5": 62,
+        "2+O2.5": 48,
+        "1X+O1.5": 42,
+        "X2+O1.5": 65,
+        "1X+GG": 38,
+        "X2+GG": 55,
+        "GG+O2.5": 50,
+        "1+GG": 18,
+        "2+GG": 42,
+        "2+U3.5": 45
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniel Birligea",
+          "ruolo": "Attaccante",
+          "prob": 25
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessio Zerbin",
+          "ruolo": "Attaccante",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Davide Frattesi",
+          "ruolo": "Centrocampista",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kenneth Taylor",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Kevin Akpoguma",
+          "ruolo": "Difensore",
+          "motivo": "Intervento in ritardo su ripartenza",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ilario Monterisi",
+          "ruolo": "Difensore",
+          "motivo": "Fallo tattico sistematico",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Nicolò Rovella",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste reiterate",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Danilho Doekhi",
+          "ruolo": "Difensore",
+          "motivo": "Ostruzione su contropiede",
+          "prob": 25
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "2+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "La Lazio ha maggiore qualità offensiva e dovrebbe imporsi segnando almeno due reti."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FDE100",
+          "#0054A6"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#87CEEB",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 558794,
+      "comp": "DED",
+      "compNome": "Eredivisie",
+      "data": "2026-12-18T19:00:00Z",
+      "stato": "TIMED",
+      "casa": "Telstar 1963",
+      "trasf": "Willem II Tilburg",
+      "score": null,
+      "analisi": "Il Telstar cerca punti preziosi tra le mura amiche facendo leva sull'intensità agonistica e sul costante supporto del proprio pubblico. Il Willem II si presenta con una rosa di maggior caratura tecnica e un centrocampo d'esperienza capace di gestire i ritmi della partita. Il duello tattico si preannuncia vivace sulle corsie esterne, dove i padroni di casa potrebbero soffrire le ripartenze veloci degli ospiti. Ci si attende una sfida combattuta con occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Ronald Koeman Jr.",
+            "Jeff Hardeveld",
+            "Marvin Peersman",
+            "Nigel Nwankwo",
+            "Sem Valk",
+            "Gabi Caschili",
+            "Nils Rossen",
+            "Tyrone Owusu",
+            "Rui Mendes",
+            "Nökkvi Þórisson",
+            "Patrick Brouwer"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Thomas Didillon",
+            "Justin Hoogma",
+            "Hidde ter Avest",
+            "Alessandro Ciranni",
+            "Finn Stam",
+            "Tonny Vilhena",
+            "Jari Schuurman",
+            "Calvin Twigt",
+            "Vito van Crooij",
+            "Thomas Verheydt",
+            "Jaden Slory"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 18,
+        "2+O1.5": 32,
+        "2+O2.5": 26,
+        "1X+O1.5": 44,
+        "X2+O1.5": 54,
+        "1X+GG": 36,
+        "X2+GG": 42,
+        "GG+O2.5": 44,
+        "1+GG": 16,
+        "2+GG": 24,
+        "2+U3.5": 35
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Nökkvi Þórisson",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Rui Mendes",
+          "ruolo": "Attaccante",
+          "prob": 20
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Thomas Verheydt",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Vito van Crooij",
+          "ruolo": "Attaccante",
+          "prob": 26
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Marvin Peersman",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici sui contropiedi avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tyrone Owusu",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi irruenti a centrocampo",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Hoogma",
+          "ruolo": "Difensore",
+          "motivo": "Marcatura stretta sull'attaccante avversario",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Calvin Twigt",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti decisi nella mediana",
+          "prob": 28
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Willem II con qualità superiore; attesa gara aperta con almeno due gol."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FFFFFF",
+          "#0055A5"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#002D62",
+          "#E11B22"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 565894,
+      "comp": "BL1",
+      "compNome": "Bundesliga",
+      "data": "2026-12-18T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "FC Bayern München",
+      "trasf": "SV Werder Bremen",
+      "score": null,
+      "analisi": "Il Bayern Monaco domina la Bundesliga grazie a un attacco stellare e un solido controllo del possesso palla. Il Werder Brema si affida a una difesa compatta e a rapide ripartenze in contropiede per sorprendere i rivali. I bavaresi partono nettamente favoriti nel confronto tattico, potendo contare su una rosa superiore in ogni reparto.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Manuel Neuer",
+            "Sacha Boey",
+            "Dayot Upamecano",
+            "Jonathan Tah",
+            "Alphonso Davies",
+            "Joshua Kimmich",
+            "Aleksandar Pavlović",
+            "Jamal Musiala",
+            "Michael Olise",
+            "Harry Kane",
+            "Luis Díaz"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Alexander Schlager",
+            "Mitchell Weiser",
+            "Niklas Stark",
+            "Marco Friedl",
+            "Olivier Deman",
+            "Jens Stage",
+            "Senne Lynen",
+            "Ludovit Reis",
+            "Justin Njinmah",
+            "Niclas Füllkrug",
+            "Marco Grüll"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 75,
+        "X": 15,
+        "2": 10
+      },
+      "mercati_completi": {
+        "1X": 93,
+        "X2": 25,
+        "12": 85,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 14,
+        "O1.5": 86,
+        "U2.5": 32,
+        "O2.5": 68,
+        "U3.5": 58,
+        "O3.5": 42,
+        "MG1-2": 35,
+        "MG1-3": 62,
+        "MG2-3": 52,
+        "MG2-4": 74,
+        "MG3-5": 55,
+        "1+O1.5": 70,
+        "1+O2.5": 60,
+        "2+O1.5": 9,
+        "2+O2.5": 8,
+        "1X+O1.5": 78,
+        "X2+O1.5": 22,
+        "1X+GG": 50,
+        "X2+GG": 18,
+        "GG+O2.5": 52,
+        "1+GG": 42,
+        "2+GG": 8,
+        "2+U3.5": 10
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Harry Kane",
+          "ruolo": "Attaccante",
+          "prob": 65
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jamal Musiala",
+          "ruolo": "Centrocampista",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Niclas Füllkrug",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Njinmah",
+          "ruolo": "Attaccante",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Tah",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze centrali avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Konrad Laimer",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici ripetuti a centrocampo",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marco Friedl",
+          "ruolo": "Difensore",
+          "motivo": "Costretto a continue chiusure in velocità su Kane e Musiala",
+          "prob": 45
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Senne Lynen",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di contenimento intenso contro la qualità della trequarti avversaria",
+          "prob": 40
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 70,
+        "motivazione_breve": "Netta superiorità del Bayern in casa con attacco prolifico."
+      },
+      "affidabilita": 82,
+      "stemma_casa": {
+        "colori": [
+          "#DC052D",
+          "#0066B2"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#009B3A",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 558486,
+      "comp": "SA",
+      "compNome": "Serie A",
+      "data": "2026-12-18T19:45:00Z",
+      "stato": "TIMED",
+      "casa": "US Lecce",
+      "trasf": "FC Internazionale Milano",
+      "score": null,
+      "analisi": "L'Inter affronta la trasferta al Via del Mare forte di una rosa di altissimo livello e un attacco particolarmente incisivo. Il Lecce cercherà di chiudersi con un blocco difensivo compatto per poi sfruttare le ripartenze sulle corsie esterne. Il netto divario tecnico a centrocampo e in attacco orienta il pallino del gioco a favore dei nerazzurri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Wladimiro Falcone",
+            "Danilo Veiga",
+            "Kialonda Gaspar",
+            "Gaby Jean",
+            "Antonino Gallo",
+            "Lassana Coulibaly",
+            "Youssef Maleh",
+            "Mohamed Kaba",
+            "Medon Berisha",
+            "Sebastian Esposito",
+            "Omri Gandelman"
+          ]
+        },
+        "trasferta": {
+          "modulo": "3-5-2",
+          "undici": [
+            "Josep Martinez",
+            "Yann Aurel Bisseck",
+            "Manuel Akanji",
+            "Alessandro Bastoni",
+            "Djed Spence",
+            "Nicolò Barella",
+            "Hakan Çalhanoğlu",
+            "Piotr Zieliński",
+            "Federico Dimarco",
+            "Marcus Thuram-Ulien",
+            "Lautaro Martínez"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 12,
+        "X": 20,
+        "2": 68
+      },
+      "mercati_completi": {
+        "1X": 32,
+        "X2": 88,
+        "12": 80,
+        "GG": 45,
+        "NG": 55,
+        "U1.5": 20,
+        "O1.5": 80,
+        "U2.5": 42,
+        "O2.5": 58,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 48,
+        "MG1-3": 78,
+        "MG2-3": 52,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 10,
+        "1+O2.5": 8,
+        "2+O1.5": 58,
+        "2+O2.5": 45,
+        "1X+O1.5": 25,
+        "X2+O1.5": 72,
+        "1X+GG": 20,
+        "X2+GG": 40,
+        "GG+O2.5": 40,
+        "1+GG": 6,
+        "2+GG": 32,
+        "2+U3.5": 55
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sebastian Esposito",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Medon Berisha",
+          "ruolo": "Centrocampista",
+          "prob": 15
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lautaro Martínez",
+          "ruolo": "Attaccante",
+          "prob": 48
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Thuram-Ulien",
+          "ruolo": "Attaccante",
+          "prob": 42
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Youssef Maleh",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi irruenti nella zona mediana",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kialonda Gaspar",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici per fermare le ripartenze",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Nicolò Barella",
+          "ruolo": "Centrocampista",
+          "motivo": "Proteste e contrasti accesi a centrocampo",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Yann Aurel Bisseck",
+          "ruolo": "Difensore",
+          "motivo": "Interventi in ritardo sulle ripartenze avversarie",
+          "prob": 25
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "2+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "L'Inter vanta un potenziale offensivo nettamente superiore."
+      },
+      "affidabilita": 82,
+      "stemma_casa": {
+        "colori": [
+          "#FFD700",
+          "#DD0000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562021,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-18T20:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "West Bromwich Albion FC",
+      "trasf": "Sheffield United FC",
+      "score": null,
+      "analisi": "Il West Bromwich Albion cerca di sfruttare il fattore campo al The Hawthorns, puntando sulla solidità difensiva di Mepham e Phillips. Lo Sheffield United si presenta con una rosa di altissimo livello per la categoria, trascinata dall'esperienza di Kalvin Phillips e dalla pericolosità offensiva di Brereton e Ayew. Si prevede un duello tattico intenso a centrocampo, dove la fisicità di Molumby dovrà contrastare la qualità del palleggio degli ospiti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Max O’Leary",
+            "Brayann Pereira",
+            "Chris Mepham",
+            "Nathaniel Phillips",
+            "Conor Townsend",
+            "Jayson Molumby",
+            "Ousmane Diakité",
+            "Isaac Price",
+            "Mikey Johnston",
+            "Aune Selland Heggebö",
+            "Callum Styles"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "Michael Cooper",
+            "Matt Doherty",
+            "Japhet Tanganga",
+            "Mark McGuinness",
+            "Harrison Burrows",
+            "Kalvin Phillips",
+            "Joe Rothwell",
+            "Tahith Chong",
+            "Ollie Arblaster",
+            "Ben Brereton",
+            "Jordan Ayew"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 31,
+        "X": 30,
+        "2": 39
+      },
+      "mercati_completi": {
+        "1X": 61,
+        "X2": 69,
+        "12": 70,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 48,
+        "MG1-3": 65,
+        "MG2-3": 49,
+        "MG2-4": 46,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 30,
+        "2+O2.5": 21,
+        "1X+O1.5": 48,
+        "X2+O1.5": 55,
+        "1X+GG": 45,
+        "X2+GG": 48,
+        "GG+O2.5": 26,
+        "1+GG": 14,
+        "2+GG": 18,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Aune Selland Heggebö",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mikey Johnston",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ben Brereton",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jordan Ayew",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jayson Molumby",
+          "ruolo": "Centrocampista",
+          "motivo": "Intervento tattico per interrompere le ripartenze avversarie",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Nathaniel Phillips",
+          "ruolo": "Difensore",
+          "motivo": "Eccesso di foga nei duelli aerei",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kalvin Phillips",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo sistematico a metà campo",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Japhet Tanganga",
+          "ruolo": "Difensore",
+          "motivo": "Proteste o gioco pericoloso in area",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "La superiorità tecnica dello Sheffield United garantisce almeno un pareggio con reti."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#002244",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#EE2737",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 902547846,
       "comp": "SB",
       "compNome": "Serie B",
@@ -905,6 +2464,162 @@
           "#990000"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 902556979,
+      "comp": "SCA",
+      "compNome": "Serie C - Gir. A",
+      "data": "2026-12-19T13:30:00Z",
+      "stato": "TIMED",
+      "casa": "Trento",
+      "trasf": "Novara",
+      "score": null,
+      "analisi": "Il Trento ospita il Novara in una sfida cruciale per le ambizioni di alta classifica nel Girone A di Serie C. I padroni di casa tra le mura amiche mostrano grande solidità tattica e subiscono poche reti. Il Novara tende ad adottare un approccio più aggressivo in trasferta per sfruttare le ripartenze veloci dei propri attaccanti. Ci si attende una gara equilibrata con duelli fisici importanti a centrocampo.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti",
+            "Francesco Benassai",
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti",
+            "Francesco Benassai",
+            "Alessandro Semprini",
+            "Christian Corradi",
+            "Federico Chinetti"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Axel Desjardins",
+            "Davide Bertoncini",
+            "Edoardo Lancini",
+            "Adrian Cannavaro",
+            "Alessandro Di Munno",
+            "Andrea Orlandi",
+            "Christian Donadio",
+            "Filippo Gerardini",
+            "Árni Vilhjálmsson",
+            "Easton Ongaro",
+            "Davide Bertoncini"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 40,
+        "X": 32,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 60,
+        "12": 68,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 50,
+        "MG1-3": 78,
+        "MG2-3": 48,
+        "MG2-4": 60,
+        "MG3-5": 35,
+        "1+O1.5": 31,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 14,
+        "1X+O1.5": 55,
+        "X2+O1.5": 45,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 38,
+        "1+GG": 24,
+        "2+GG": 16,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Federico Chinetti",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Christian Corradi",
+          "ruolo": "Difensore",
+          "prob": 18
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Easton Ongaro",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Árni Vilhjálmsson",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Francesco Benassai",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sui tagli degli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alessandro Semprini",
+          "ruolo": "Difensore",
+          "motivo": "Falli tattici sulle ripartenze laterali",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Edoardo Lancini",
+          "ruolo": "Difensore",
+          "motivo": "Marcatura stretta e ostruzione al limite dell'area",
+          "prob": 41
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Alessandro Di Munno",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti di gioco a centrocampo per spezzare il ritmo",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Trento solido in casa e gara da almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#FFE600",
+          "#003399"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0055A5",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
@@ -1337,163 +3052,6 @@
         "colori": [
           "#4B0082",
           "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 902599709,
-      "comp": "CI",
-      "compNome": "Coppa Italia",
-      "data": "2026-12-15T20:00:00Z",
-      "stato": "IN_PLAY",
-      "casa": "Bologna",
-      "trasf": "Palermo",
-      "score": [
-        1,
-        1
-      ],
-      "analisi": "Il Bologna affronta questa sfida di Coppa Italia con una rosa tecnicamente superiore, puntando sulla fisicità di Dovbyk e l'estro di Ferguson.  Il divario tecnico tra le due compagini suggerisce un match a trazione anteriore per i padroni di casa, con gli ospiti pronti a sfruttare eventuali contropiedi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Artem Dovbyk",
-            "Arthur Theate",
-            "Eivind Helland",
-            "Emil Holm",
-            "Federico Bernardeschi",
-            "Jay Enem",
-            "Jens Odgaard",
-            "Juan Miranda",
-            "Lewis Ferguson",
-            "Lorenzo De Silvestri"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Alessandro Gabrielloni",
-            "Alfred Gomis",
-            "Andrea Bozzolan",
-            "Antonio Palumbo",
-            "Claudio Gomes",
-            "",
-            "Dennis Johnsen",
-            "Dominic Vavassori",
-            "Edoardo Soleri",
-            "Emmanuel Gyasi"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 65,
-        "X": 22,
-        "2": 13
-      },
-      "mercati_completi": {
-        "1X": 87,
-        "X2": 35,
-        "12": 78,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 28,
-        "O1.5": 72,
-        "U2.5": 45,
-        "O2.5": 55,
-        "U3.5": 68,
-        "O3.5": 32,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 58,
-        "MG3-5": 35,
-        "1+O1.5": 58,
-        "1+O2.5": 45,
-        "2+O1.5": 10,
-        "2+O2.5": 8,
-        "1X+O1.5": 65,
-        "X2+O1.5": 25,
-        "1X+GG": 40,
-        "X2+GG": 18,
-        "GG+O2.5": 42,
-        "1+GG": 35,
-        "2+GG": 10,
-        "2+U3.5": 12
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Artem Dovbyk",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Lewis Ferguson",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Edoardo Soleri",
-          "ruolo": "Attaccante",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Emmanuel Gyasi",
-          "ruolo": "Attaccante",
-          "prob": 12
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Arthur Theate",
-          "ruolo": "Difensore",
-          "motivo": "Intervento in ritardo su ripartenza",
-          "prob": 20
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emil Holm",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate",
-          "prob": 15
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Antonio Palumbo",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Claudio Gomes",
-          "ruolo": "Centrocampista",
-          "motivo": "Ostruzione su inserimento",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 58,
-        "motivazione_breve": "Bologna superiore tecnicamente e favorito dal fattore campo contro un Palermo solido."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#A01F2C",
-          "#121E3E"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#F4A4C0",
-          "#000000"
         ],
         "pattern": "solid"
       }
