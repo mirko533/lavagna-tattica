@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:29:16.615012+00:00",
-  "aggiornato": "2026-12-16T18:29:16.615012+00:00",
+  "updated_at": "2026-12-16T23:04:20.209010+00:00",
+  "aggiornato": "2026-12-16T23:04:20.209010+00:00",
   "matches": [
     {
       "id": 558482,
@@ -1381,168 +1381,17 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
-      "score": null,
-      "analisi": "Il Monaco affronta questa sfida di Conference League con un netto favore del pronostico, data la profonda differenza tecnica tra le due rose. I monegaschi cercheranno di dominare il possesso palla fin dai primi minuti, sfruttando la creatività di Golovin e la rapidità di Ansu Fati. Il Lincoln Red Imps si presenterà con un blocco difensivo molto basso per limitare i danni, cercando di sfruttare eventuali calci piazzati o rari contropiedi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aleksandr Golovin",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Christian Mawissa",
-            "Damien Perrinelle",
-            "Denis Zakaria",
-            "Edan Diop",
-            "Eric Dier",
-            "Filipe Luis",
-            "Flávio Nazinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Álex Mula",
-            "Álvaro Romero",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Dayle Coleing",
-            "Djumaney Burnet",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Facundo Álvarez",
-            "Gabri Cardozo"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 92,
-        "X": 6,
-        "2": 2
-      },
-      "mercati_completi": {
-        "1X": 98,
-        "X2": 8,
-        "12": 94,
-        "GG": 30,
-        "NG": 70,
-        "U1.5": 10,
-        "O1.5": 90,
-        "U2.5": 20,
-        "O2.5": 80,
-        "U3.5": 45,
-        "O3.5": 55,
-        "MG1-2": 25,
-        "MG1-3": 45,
-        "MG2-3": 35,
-        "MG2-4": 40,
-        "MG3-5": 38,
-        "1+O1.5": 88,
-        "1+O2.5": 78,
-        "2+O1.5": 2,
-        "2+O2.5": 1,
-        "1X+O1.5": 92,
-        "X2+O1.5": 5,
-        "1X+GG": 32,
-        "X2+GG": 4,
-        "GG+O2.5": 25,
-        "1+GG": 28,
-        "2+GG": 2,
-        "2+U3.5": 2
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ansu Fati",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Attaccante",
-          "prob": 5
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
-          "ruolo": "Attaccante",
-          "prob": 4
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 15
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Eric Dier",
-          "ruolo": "Difensore",
-          "motivo": "Intervento irruento in scivolata",
-          "prob": 12
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ethan Jolley",
-          "ruolo": "Difensore",
-          "motivo": "Fallo sistematico su ala",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O2.5",
-        "probabilita": 78,
-        "motivazione_breve": "Netta superiorità tecnica del Monaco in una sfida casalinga a senso unico."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "diagonal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 902605681,
       "comp": "CI",
       "compNome": "Coppa Italia",
       "data": "2026-12-16T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Napoli",
       "trasf": "Fiorentina",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Napoli affronta la Fiorentina negli ottavi di finale di Coppa Italia in una sfida ad eliminazione diretta ad alta tensione. Gli azzurri cercano di sfruttare il fattore campo e la solida struttura difensiva per impostare il ritmo del match. La Fiorentina punta sulle ripartenze rapide e sull'aggressività tra le linee per scardinare il blocco partenopeo. Ci si attende una gara tatticamente bloccata ma con fiammate improvvise nella ripresa.",
       "formazioni": {
         "casa": {
@@ -2223,6 +2072,108 @@
       }
     },
     {
+      "id": 800084924,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Würzburger Kickers",
+      "trasf": "SG Sonnenhof Großaspach",
+      "score": null,
+      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 49,
+        "MG2-4": 56,
+        "MG3-5": 31,
+        "1+O1.5": 48,
+        "1+O2.5": 38,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 65,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 28,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 12,
+        "2+U3.5": 15
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 68,
+        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 800084920,
       "comp": "BL3",
       "compNome": "3. Liga",
@@ -2682,108 +2633,6 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
-      }
-    },
-    {
-      "id": 800084924,
-      "comp": "BL3",
-      "compNome": "3. Liga",
-      "data": "2026-12-19T13:00:00Z",
-      "stato": "TIMED",
-      "casa": "Würzburger Kickers",
-      "trasf": "SG Sonnenhof Großaspach",
-      "score": null,
-      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
-      },
-      "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 64,
-        "MG2-3": 49,
-        "MG2-4": 56,
-        "MG3-5": 31,
-        "1+O1.5": 48,
-        "1+O2.5": 38,
-        "2+O1.5": 14,
-        "2+O2.5": 10,
-        "1X+O1.5": 65,
-        "X2+O1.5": 35,
-        "1X+GG": 45,
-        "X2+GG": 28,
-        "GG+O2.5": 35,
-        "1+GG": 30,
-        "2+GG": 12,
-        "2+U3.5": 15
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 68,
-        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E30613",
-          "#000000"
-        ],
-        "pattern": "vertical"
       }
     },
     {
@@ -4245,168 +4094,17 @@
       }
     },
     {
-      "id": 902594709,
-      "comp": "ECL",
-      "compNome": "Conference League",
-      "data": "2026-12-17T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Monaco",
-      "trasf": "Lincoln Red Imps",
-      "score": null,
-      "analisi": "Il Monaco affronta questa sfida di Conference League con un netto favore del pronostico, data la profonda differenza tecnica tra le due rose. I monegaschi cercheranno di dominare il possesso palla fin dai primi minuti, sfruttando la creatività di Golovin e la rapidità di Ansu Fati. Il Lincoln Red Imps si presenterà con un blocco difensivo molto basso per limitare i danni, cercando di sfruttare eventuali calci piazzati o rari contropiedi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aleksandr Golovin",
-            "Ansu Fati",
-            "Artur Kopyt",
-            "Christian Mawissa",
-            "Damien Perrinelle",
-            "Denis Zakaria",
-            "Edan Diop",
-            "Eric Dier",
-            "Filipe Luis",
-            "Flávio Nazinho"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Álex Mula",
-            "Álvaro Romero",
-            "Bernardo Lopes",
-            "Christian Rutjens",
-            "Dayle Coleing",
-            "Djumaney Burnet",
-            "Ethan Britto",
-            "Ethan Jolley",
-            "Facundo Álvarez",
-            "Gabri Cardozo"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 92,
-        "X": 6,
-        "2": 2
-      },
-      "mercati_completi": {
-        "1X": 98,
-        "X2": 8,
-        "12": 94,
-        "GG": 30,
-        "NG": 70,
-        "U1.5": 10,
-        "O1.5": 90,
-        "U2.5": 20,
-        "O2.5": 80,
-        "U3.5": 45,
-        "O3.5": 55,
-        "MG1-2": 25,
-        "MG1-3": 45,
-        "MG2-3": 35,
-        "MG2-4": 40,
-        "MG3-5": 38,
-        "1+O1.5": 88,
-        "1+O2.5": 78,
-        "2+O1.5": 2,
-        "2+O2.5": 1,
-        "1X+O1.5": 92,
-        "X2+O1.5": 5,
-        "1X+GG": 32,
-        "X2+GG": 4,
-        "GG+O2.5": 25,
-        "1+GG": 28,
-        "2+GG": 2,
-        "2+U3.5": 2
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ansu Fati",
-          "ruolo": "Attaccante",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Aleksandr Golovin",
-          "ruolo": "Centrocampista",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álex Mula",
-          "ruolo": "Attaccante",
-          "prob": 5
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Álvaro Romero",
-          "ruolo": "Attaccante",
-          "prob": 4
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Denis Zakaria",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico a centrocampo",
-          "prob": 15
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Eric Dier",
-          "ruolo": "Difensore",
-          "motivo": "Intervento irruento in scivolata",
-          "prob": 12
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Bernardo Lopes",
-          "ruolo": "Difensore",
-          "motivo": "Proteste reiterate",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ethan Jolley",
-          "ruolo": "Difensore",
-          "motivo": "Fallo sistematico su ala",
-          "prob": 22
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O2.5",
-        "probabilita": 78,
-        "motivazione_breve": "Netta superiorità tecnica del Monaco in una sfida casalinga a senso unico."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "diagonal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FF0000",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 902605681,
       "comp": "CI",
       "compNome": "Coppa Italia",
       "data": "2026-12-16T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Napoli",
       "trasf": "Fiorentina",
-      "score": null,
+      "score": [
+        1,
+        1
+      ],
       "analisi": "Il Napoli affronta la Fiorentina negli ottavi di finale di Coppa Italia in una sfida ad eliminazione diretta ad alta tensione. Gli azzurri cercano di sfruttare il fattore campo e la solida struttura difensiva per impostare il ritmo del match. La Fiorentina punta sulle ripartenze rapide e sull'aggressività tra le linee per scardinare il blocco partenopeo. Ci si attende una gara tatticamente bloccata ma con fiammate improvvise nella ripresa.",
       "formazioni": {
         "casa": {
@@ -5087,6 +4785,108 @@
       }
     },
     {
+      "id": 800084924,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Würzburger Kickers",
+      "trasf": "SG Sonnenhof Großaspach",
+      "score": null,
+      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 49,
+        "MG2-4": 56,
+        "MG3-5": 31,
+        "1+O1.5": 48,
+        "1+O2.5": 38,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 65,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 28,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 12,
+        "2+U3.5": 15
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 68,
+        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 800084920,
       "comp": "BL3",
       "compNome": "3. Liga",
@@ -5546,108 +5346,6 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
-      }
-    },
-    {
-      "id": 800084924,
-      "comp": "BL3",
-      "compNome": "3. Liga",
-      "data": "2026-12-19T13:00:00Z",
-      "stato": "TIMED",
-      "casa": "Würzburger Kickers",
-      "trasf": "SG Sonnenhof Großaspach",
-      "score": null,
-      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A",
-            "N/A"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
-      },
-      "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 55,
-        "O2.5": 45,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 64,
-        "MG2-3": 49,
-        "MG2-4": 56,
-        "MG3-5": 31,
-        "1+O1.5": 48,
-        "1+O2.5": 38,
-        "2+O1.5": 14,
-        "2+O2.5": 10,
-        "1X+O1.5": 65,
-        "X2+O1.5": 35,
-        "1X+GG": 45,
-        "X2+GG": 28,
-        "GG+O2.5": 35,
-        "1+GG": 30,
-        "2+GG": 12,
-        "2+U3.5": 15
-      },
-      "possibili_marcatori": [],
-      "possibili_ammoniti": [],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 68,
-        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E30613",
-          "#000000"
-        ],
-        "pattern": "vertical"
       }
     },
     {
