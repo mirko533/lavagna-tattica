@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T08:00:11.483304+00:00",
-  "aggiornato": "2026-12-16T08:00:11.483304+00:00",
+  "updated_at": "2026-12-16T14:56:15.881032+00:00",
+  "aggiornato": "2026-12-16T14:56:15.881032+00:00",
   "matches": [
     {
       "id": 558482,
@@ -1381,6 +1381,160 @@
       }
     },
     {
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
+      "score": null,
+      "analisi": "Il Monaco affronta questa sfida di Conference League con un netto favore del pronostico, data la profonda differenza tecnica tra le due rose. I monegaschi cercheranno di dominare il possesso palla fin dai primi minuti, sfruttando la creatività di Golovin e la rapidità di Ansu Fati. Il Lincoln Red Imps si presenterà con un blocco difensivo molto basso per limitare i danni, cercando di sfruttare eventuali calci piazzati o rari contropiedi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aleksandr Golovin",
+            "Ansu Fati",
+            "Artur Kopyt",
+            "Christian Mawissa",
+            "Damien Perrinelle",
+            "Denis Zakaria",
+            "Edan Diop",
+            "Eric Dier",
+            "Filipe Luis",
+            "Flávio Nazinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Álex Mula",
+            "Álvaro Romero",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Dayle Coleing",
+            "Djumaney Burnet",
+            "Ethan Britto",
+            "Ethan Jolley",
+            "Facundo Álvarez",
+            "Gabri Cardozo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 92,
+        "X": 6,
+        "2": 2
+      },
+      "mercati_completi": {
+        "1X": 98,
+        "X2": 8,
+        "12": 94,
+        "GG": 30,
+        "NG": 70,
+        "U1.5": 10,
+        "O1.5": 90,
+        "U2.5": 20,
+        "O2.5": 80,
+        "U3.5": 45,
+        "O3.5": 55,
+        "MG1-2": 25,
+        "MG1-3": 45,
+        "MG2-3": 35,
+        "MG2-4": 40,
+        "MG3-5": 38,
+        "1+O1.5": 88,
+        "1+O2.5": 78,
+        "2+O1.5": 2,
+        "2+O2.5": 1,
+        "1X+O1.5": 92,
+        "X2+O1.5": 5,
+        "1X+GG": 32,
+        "X2+GG": 4,
+        "GG+O2.5": 25,
+        "1+GG": 28,
+        "2+GG": 2,
+        "2+U3.5": 2
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ansu Fati",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Aleksandr Golovin",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álex Mula",
+          "ruolo": "Attaccante",
+          "prob": 5
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álvaro Romero",
+          "ruolo": "Attaccante",
+          "prob": 4
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
+          "prob": 15
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Intervento irruento in scivolata",
+          "prob": 12
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ethan Jolley",
+          "ruolo": "Difensore",
+          "motivo": "Fallo sistematico su ala",
+          "prob": 22
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O2.5",
+        "probabilita": 78,
+        "motivazione_breve": "Netta superiorità tecnica del Monaco in una sfida casalinga a senso unico."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "diagonal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 902605681,
       "comp": "CI",
       "compNome": "Coppa Italia",
@@ -1526,6 +1680,1096 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083760,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Nürnberg",
+      "trasf": "VfL Osnabrück",
+      "score": null,
+      "analisi": "Il 1. FC Nürnberg punta a sfruttare il fattore casalingo per conquistare punti preziosi in ottica classifica, forte di una buona solidità offensiva tra le mura amiche. Il VfL Osnabrück riscontra spesso difficoltà difensive nelle gare esterne, concedendo spazio sulle corsie laterali. Dal punto di vista tattico, i padroni di casa cercheranno di imporre il proprio ritmo fin dai primi minuti, mentre gli ospiti cercheranno di sfruttare le ripartenze veloci.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 61,
+        "MG3-5": 38,
+        "1+O1.5": 42,
+        "1+O2.5": 33,
+        "2+O1.5": 17,
+        "2+O2.5": 14,
+        "1X+O1.5": 62,
+        "X2+O1.5": 38,
+        "1X+GG": 48,
+        "X2+GG": 33,
+        "GG+O2.5": 41,
+        "1+GG": 31,
+        "2+GG": 16,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "Il Norimberga sfrutta il fattore campo contro un Osnabrück fragile in trasferta."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#C8102E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#512888",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083766,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "Energie Cottbus",
+      "trasf": "Holstein Kiel",
+      "score": null,
+      "analisi": "L'Energie Cottbus affronta questa sfida casalinga cercando di sfruttare il fattore campo per compensare il divario tecnico. Il Holstein Kiel vanta una transizione offensiva molto rapida e un rendimento in trasferta costante ed efficace. Ci si attende un incontro dinamico, con occasioni da rete da ambo le parti ma con gli ospiti favoriti nei duelli individuali.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-1-2",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 28,
+        "X": 29,
+        "2": 43
+      },
+      "mercati_completi": {
+        "1X": 57,
+        "X2": 72,
+        "12": 71,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 23,
+        "O1.5": 77,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 71,
+        "O3.5": 29,
+        "MG1-2": 48,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 35,
+        "2+O2.5": 26,
+        "1X+O1.5": 45,
+        "X2+O1.5": 58,
+        "1X+GG": 38,
+        "X2+GG": 46,
+        "GG+O2.5": 45,
+        "1+GG": 18,
+        "2+GG": 27,
+        "2+U3.5": 32
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Kiel superiore sul piano qualitativo; attesa partita da almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#004996",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083752,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "VfL Wolfsburg",
+      "trasf": "DSC Arminia Bielefeld",
+      "score": null,
+      "analisi": "Il VfL Wolfsburg affronta il DSC Arminia Bielefeld in un duello che vede i padroni di casa favoriti sia per tasso tecnico complessivo sia per rendimento casalingo. L'Arminia Bielefeld punta a chiudersi e ripartire in contropiede, ma soffre storicamente la pressione offensiva sulle corsie esterne. Il Wolfsburg cercherà di imporre un ritmo alto fin dai primi minuti per sbloccare la gara ed evitare complicazioni tattiche.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 65,
+        "X": 21,
+        "2": 14
+      },
+      "mercati_completi": {
+        "1X": 86,
+        "X2": 35,
+        "12": 79,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 45,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 40,
+        "1+O1.5": 54,
+        "1+O2.5": 42,
+        "2+O1.5": 11,
+        "2+O2.5": 8,
+        "1X+O1.5": 70,
+        "X2+O1.5": 28,
+        "1X+GG": 50,
+        "X2+GG": 25,
+        "GG+O2.5": 44,
+        "1+GG": 36,
+        "2+GG": 10,
+        "2+U3.5": 12
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Wolfsburg favorito tra le mura amiche con attacco in grado di segnare più reti."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#65B32E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#004B97",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083753,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "FC St. Pauli",
+      "trasf": "Hertha BSC",
+      "score": null,
+      "analisi": "Il St. Pauli ospita l'Hertha BSC in un match d'alta classifica dove il fattore Millerntor gioca un ruolo cruciale per i padroni di casa. La solidità difensiva dei 'Kiezkicker' sarà messa alla prova dalla qualità offensiva dei berlinesi, spesso imprevedibili in trasferta. Si prevede una sfida intensa, caratterizzata da duelli fisici e una gestione del possesso palla prevalentemente a favore del St. Pauli. L'equilibrio tattico potrebbe essere spezzato da episodi su palla inattiva o ripartenze veloci.",
+      "formazioni": {
+        "casa": {
+          "modulo": "3-4-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 35,
+        "1+O2.5": 25,
+        "2+O1.5": 20,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 40,
+        "1X+GG": 45,
+        "X2+GG": 38,
+        "GG+O2.5": 40,
+        "1+GG": 30,
+        "2+GG": 22,
+        "2+U3.5": 18
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 58,
+        "motivazione_breve": "Gara equilibrata con buone probabilità di vedere tra i 2 e i 4 gol totali."
+      },
+      "affidabilita": 70,
+      "stemma_casa": {
+        "colori": [
+          "#634836",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005ca9",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083765,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Karlsruher SC",
+      "trasf": "Dynamo Dresden",
+      "score": null,
+      "analisi": "Il Karlsruher SC mantiene una buona solidità interna al Wildparkstadion, sfruttando transizioni rapide e una fase difensiva compatta. La Dynamo Dresden, storicamente meno efficace in trasferta, cercherà di limitare i danni con un baricentro basso e ripartenze veloci. Si prevede una sfida tattica equilibrata nel primo tempo, con i padroni di casa pronti a far valere il fattore campo nella ripresa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Titolare 1",
+            "Titolare 2",
+            "Titolare 3",
+            "Titolare 4",
+            "Titolare 5",
+            "Titolare 6",
+            "Titolare 7",
+            "Titolare 8",
+            "Titolare 9",
+            "Titolare 10",
+            "Titolare 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Titolare 1",
+            "Titolare 2",
+            "Titolare 3",
+            "Titolare 4",
+            "Titolare 5",
+            "Titolare 6",
+            "Titolare 7",
+            "Titolare 8",
+            "Titolare 9",
+            "Titolare 10",
+            "Titolare 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 35,
+        "MG1-3": 48,
+        "MG2-3": 50,
+        "MG2-4": 45,
+        "MG3-5": 30,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 42,
+        "1X+GG": 45,
+        "X2+GG": 38,
+        "GG+O2.5": 40,
+        "1+GG": 32,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Karlsruher superiore in casa; attesa una gara con almeno due reti totali."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#F9D900",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083762,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "VfL Bochum",
+      "trasf": "1. FC Magdeburg",
+      "score": null,
+      "analisi": "Il VfL Bochum punta sulla solidità casalinga e su un pressing aggressivo per mettere in difficoltà la costruzione dal basso del Magdeburgo. Gli ospiti mantengono solitamente un possesso palla elevato, ma tendono a concedere spazi letali nelle transizioni difensive. Si prevede una sfida intensa a centrocampo, con il Bochum favorito dal fattore campo in questa fase della stagione.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 46,
+        "X": 27,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 54,
+        "12": 73,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 70,
+        "O3.5": 30,
+        "MG1-2": 35,
+        "MG1-3": 65,
+        "MG2-3": 48,
+        "MG2-4": 52,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 42,
+        "1X+GG": 48,
+        "X2+GG": 38,
+        "GG+O2.5": 35,
+        "1+GG": 28,
+        "2+GG": 18,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+GG",
+        "probabilita": 62,
+        "motivazione_breve": "Bochum forte in casa, ma il Magdeburgo trova spesso la via del gol."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084920,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-18T18:00:00Z",
+      "stato": "TIMED",
+      "casa": "Viktoria Köln",
+      "trasf": "SV Waldhof Mannheim",
+      "score": null,
+      "analisi": "Il Viktoria Köln mostra un rendimento casalingo solido e una spiccata tendenza al gioco proattivo, pur concedendo spazi nelle fasi di transizione. Il Waldhof Mannheim esprime un calcio dinamico in trasferta, facendo leva su ripartenze veloci ma soffrendo la pressione alta degli avversari. Lo scontro tattico sulla mediana sarà determinante per stabilire il controllo dei ritmi di gara.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 45,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 46,
+        "1+O1.5": 34,
+        "1+O2.5": 25,
+        "2+O1.5": 24,
+        "2+O2.5": 18,
+        "1X+O1.5": 56,
+        "X2+O1.5": 44,
+        "1X+GG": 46,
+        "X2+GG": 38,
+        "GG+O2.5": 44,
+        "1+GG": 26,
+        "2+GG": 19,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Viktoria solida in casa, sfida aperta con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005CA9",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084915,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "TSG 1899 Hoffenheim II",
+      "trasf": "SV Wehen Wiesbaden",
+      "score": null,
+      "analisi": "Il TSG Hoffenheim II mostra un'ottima proposta di gioco offensiva tra le proprie mura amiche, pur concedendo qualcosa in fase difensiva a causa della giovane eta media della rosa. Il Wehen Wiesbaden vanta una struttura di squadra gia abituata a ritmi superiori e punta su transizioni rapide ed esperienza nei momenti chiave. Si preannuncia una sfida aperta con occasioni da rete da entrambe le parti e un leggero favore per gli ospiti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/D 1",
+            "N/D 2",
+            "N/D 3",
+            "N/D 4",
+            "N/D 5",
+            "N/D 6",
+            "N/D 7",
+            "N/D 8",
+            "N/D 9",
+            "N/D 10",
+            "N/D 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "N/D 1",
+            "N/D 2",
+            "N/D 3",
+            "N/D 4",
+            "N/D 5",
+            "N/D 6",
+            "N/D 7",
+            "N/D 8",
+            "N/D 9",
+            "N/D 10",
+            "N/D 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 35,
+        "X": 28,
+        "2": 37
+      },
+      "mercati_completi": {
+        "1X": 63,
+        "X2": 65,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 26,
+        "O1.5": 74,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 71,
+        "O3.5": 29,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 48,
+        "1+O1.5": 28,
+        "1+O2.5": 22,
+        "2+O1.5": 30,
+        "2+O2.5": 24,
+        "1X+O1.5": 48,
+        "X2+O1.5": 50,
+        "1X+GG": 42,
+        "X2+GG": 44,
+        "GG+O2.5": 45,
+        "1+GG": 23,
+        "2+GG": 25,
+        "2+U3.5": 31
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 50,
+        "motivazione_breve": "La maggiore esperienza del Wiesbaden garantisce solidita e ripartenze pericolose."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084917,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "MSV Duisburg",
+      "trasf": "Alemannia Aachen",
+      "score": null,
+      "analisi": "Il MSV Duisburg affronta questa sfida casalinga cercando di consolidare la propria posizione in classifica, facendo leva su un rendimento interno storicamente solido. L'Alemannia Aachen si presenta come un'avversaria ostica e fisica, capace di chiudersi con ordine e ripartire velocemente negli spazi. Tatticamente, ci si aspetta che il Duisburg mantenga il controllo del possesso, mentre l'Aachen cercherà di sfruttare i calci piazzati e le transizioni per pungere la difesa avversaria.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 35,
+        "MG1-3": 60,
+        "MG2-3": 48,
+        "MG2-4": 55,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 65,
+        "X2+O1.5": 48,
+        "1X+GG": 50,
+        "X2+GG": 45,
+        "GG+O2.5": 42,
+        "1+GG": 32,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 65,
+        "motivazione_breve": "Duisburg favorito in casa in un match che promette almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#00549F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFD700",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084918,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Hansa Rostock",
+      "trasf": "Preußen Münster",
+      "score": null
+    },
+    {
+      "id": 800084921,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Jahn Regensburg",
+      "trasf": "Fortuna Köln",
+      "score": null,
+      "analisi": "Il Jahn Regensburg affronta il Fortuna Köln in una sfida importante per il cammino in 3. Liga. I padroni di casa contano sul fattore campo e su un'organizzazione difensiva solida per conquistare l'intera posta in palio. Il Fortuna Köln proverà ad agire in contropiede per scardinare la struttura avversaria.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 48,
+        "MG1-3": 80,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 38,
+        "1+O1.5": 40,
+        "1+O2.5": 30,
+        "2+O1.5": 16,
+        "2+O2.5": 12,
+        "1X+O1.5": 55,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 32,
+        "GG+O2.5": 35,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Regensburg favorito in casa in un match da almeno due gol complessivi."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#D00D2D",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084924,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Würzburger Kickers",
+      "trasf": "SG Sonnenhof Großaspach",
+      "score": null,
+      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 49,
+        "MG2-4": 56,
+        "MG3-5": 31,
+        "1+O1.5": 48,
+        "1+O2.5": 38,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 65,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 28,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 12,
+        "2+U3.5": 15
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 68,
+        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084923,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T15:30:00Z",
+      "stato": "TIMED",
+      "casa": "SV Meppen",
+      "trasf": "FC Ingolstadt 04",
+      "score": null,
+      "analisi": "L'SV Meppen cerca punti preziosi tra le mura amiche per risollevare una classifica complicata, affidandosi all'intensità agonistica e alla spinta del pubblico locale. FC Ingolstadt 04 si presenta con maggiore qualità tecnica e una spiccata propensione offensiva in trasferta, pur concedendo talvolta spazi nelle transizioni difensive. Il duello tattico si giocherà soprattutto a centrocampo, dove gli ospiti proveranno a imporre il ritmo partita mentre i padroni di casa cercheranno di sfruttare le ripartenze rapide.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 48,
+        "MG1-3": 80,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 32,
+        "2+O2.5": 24,
+        "1X+O1.5": 44,
+        "X2+O1.5": 54,
+        "1X+GG": 36,
+        "X2+GG": 42,
+        "GG+O2.5": 40,
+        "1+GG": 18,
+        "2+GG": 26,
+        "2+U3.5": 35
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Ingolstadt favorito per qualità tecnica; gara da almeno due marcature complessive."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
       }
     }
   ],
@@ -2909,6 +4153,160 @@
       }
     },
     {
+      "id": 902594709,
+      "comp": "ECL",
+      "compNome": "Conference League",
+      "data": "2026-12-17T20:00:00Z",
+      "stato": "TIMED",
+      "casa": "Monaco",
+      "trasf": "Lincoln Red Imps",
+      "score": null,
+      "analisi": "Il Monaco affronta questa sfida di Conference League con un netto favore del pronostico, data la profonda differenza tecnica tra le due rose. I monegaschi cercheranno di dominare il possesso palla fin dai primi minuti, sfruttando la creatività di Golovin e la rapidità di Ansu Fati. Il Lincoln Red Imps si presenterà con un blocco difensivo molto basso per limitare i danni, cercando di sfruttare eventuali calci piazzati o rari contropiedi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aleksandr Golovin",
+            "Ansu Fati",
+            "Artur Kopyt",
+            "Christian Mawissa",
+            "Damien Perrinelle",
+            "Denis Zakaria",
+            "Edan Diop",
+            "Eric Dier",
+            "Filipe Luis",
+            "Flávio Nazinho"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Álex Mula",
+            "Álvaro Romero",
+            "Bernardo Lopes",
+            "Christian Rutjens",
+            "Dayle Coleing",
+            "Djumaney Burnet",
+            "Ethan Britto",
+            "Ethan Jolley",
+            "Facundo Álvarez",
+            "Gabri Cardozo"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 92,
+        "X": 6,
+        "2": 2
+      },
+      "mercati_completi": {
+        "1X": 98,
+        "X2": 8,
+        "12": 94,
+        "GG": 30,
+        "NG": 70,
+        "U1.5": 10,
+        "O1.5": 90,
+        "U2.5": 20,
+        "O2.5": 80,
+        "U3.5": 45,
+        "O3.5": 55,
+        "MG1-2": 25,
+        "MG1-3": 45,
+        "MG2-3": 35,
+        "MG2-4": 40,
+        "MG3-5": 38,
+        "1+O1.5": 88,
+        "1+O2.5": 78,
+        "2+O1.5": 2,
+        "2+O2.5": 1,
+        "1X+O1.5": 92,
+        "X2+O1.5": 5,
+        "1X+GG": 32,
+        "X2+GG": 4,
+        "GG+O2.5": 25,
+        "1+GG": 28,
+        "2+GG": 2,
+        "2+U3.5": 2
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ansu Fati",
+          "ruolo": "Attaccante",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Aleksandr Golovin",
+          "ruolo": "Centrocampista",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álex Mula",
+          "ruolo": "Attaccante",
+          "prob": 5
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Álvaro Romero",
+          "ruolo": "Attaccante",
+          "prob": 4
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Denis Zakaria",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico a centrocampo",
+          "prob": 15
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Eric Dier",
+          "ruolo": "Difensore",
+          "motivo": "Intervento irruento in scivolata",
+          "prob": 12
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Bernardo Lopes",
+          "ruolo": "Difensore",
+          "motivo": "Proteste reiterate",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Ethan Jolley",
+          "ruolo": "Difensore",
+          "motivo": "Fallo sistematico su ala",
+          "prob": 22
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O2.5",
+        "probabilita": 78,
+        "motivazione_breve": "Netta superiorità tecnica del Monaco in una sfida casalinga a senso unico."
+      },
+      "affidabilita": 85,
+      "stemma_casa": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "diagonal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FF0000",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 902605681,
       "comp": "CI",
       "compNome": "Coppa Italia",
@@ -3054,6 +4452,1096 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083760,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "1. FC Nürnberg",
+      "trasf": "VfL Osnabrück",
+      "score": null,
+      "analisi": "Il 1. FC Nürnberg punta a sfruttare il fattore casalingo per conquistare punti preziosi in ottica classifica, forte di una buona solidità offensiva tra le mura amiche. Il VfL Osnabrück riscontra spesso difficoltà difensive nelle gare esterne, concedendo spazio sulle corsie laterali. Dal punto di vista tattico, i padroni di casa cercheranno di imporre il proprio ritmo fin dai primi minuti, mentre gli ospiti cercheranno di sfruttare le ripartenze veloci.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 61,
+        "MG3-5": 38,
+        "1+O1.5": 42,
+        "1+O2.5": 33,
+        "2+O1.5": 17,
+        "2+O2.5": 14,
+        "1X+O1.5": 62,
+        "X2+O1.5": 38,
+        "1X+GG": 48,
+        "X2+GG": 33,
+        "GG+O2.5": 41,
+        "1+GG": 31,
+        "2+GG": 16,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 62,
+        "motivazione_breve": "Il Norimberga sfrutta il fattore campo contro un Osnabrück fragile in trasferta."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#C8102E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#512888",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083766,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-18T17:30:00Z",
+      "stato": "TIMED",
+      "casa": "Energie Cottbus",
+      "trasf": "Holstein Kiel",
+      "score": null,
+      "analisi": "L'Energie Cottbus affronta questa sfida casalinga cercando di sfruttare il fattore campo per compensare il divario tecnico. Il Holstein Kiel vanta una transizione offensiva molto rapida e un rendimento in trasferta costante ed efficace. Ci si attende un incontro dinamico, con occasioni da rete da ambo le parti ma con gli ospiti favoriti nei duelli individuali.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-1-2",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 28,
+        "X": 29,
+        "2": 43
+      },
+      "mercati_completi": {
+        "1X": 57,
+        "X2": 72,
+        "12": 71,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 23,
+        "O1.5": 77,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 71,
+        "O3.5": 29,
+        "MG1-2": 48,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 35,
+        "2+O2.5": 26,
+        "1X+O1.5": 45,
+        "X2+O1.5": 58,
+        "1X+GG": 38,
+        "X2+GG": 46,
+        "GG+O2.5": 45,
+        "1+GG": 18,
+        "2+GG": 27,
+        "2+U3.5": 32
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "Kiel superiore sul piano qualitativo; attesa partita da almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#004996",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083752,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "VfL Wolfsburg",
+      "trasf": "DSC Arminia Bielefeld",
+      "score": null,
+      "analisi": "Il VfL Wolfsburg affronta il DSC Arminia Bielefeld in un duello che vede i padroni di casa favoriti sia per tasso tecnico complessivo sia per rendimento casalingo. L'Arminia Bielefeld punta a chiudersi e ripartire in contropiede, ma soffre storicamente la pressione offensiva sulle corsie esterne. Il Wolfsburg cercherà di imporre un ritmo alto fin dai primi minuti per sbloccare la gara ed evitare complicazioni tattiche.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 65,
+        "X": 21,
+        "2": 14
+      },
+      "mercati_completi": {
+        "1X": 86,
+        "X2": 35,
+        "12": 79,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 45,
+        "MG1-3": 78,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 40,
+        "1+O1.5": 54,
+        "1+O2.5": 42,
+        "2+O1.5": 11,
+        "2+O2.5": 8,
+        "1X+O1.5": 70,
+        "X2+O1.5": 28,
+        "1X+GG": 50,
+        "X2+GG": 25,
+        "GG+O2.5": 44,
+        "1+GG": 36,
+        "2+GG": 10,
+        "2+U3.5": 12
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Wolfsburg favorito tra le mura amiche con attacco in grado di segnare più reti."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#65B32E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#004B97",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083753,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "FC St. Pauli",
+      "trasf": "Hertha BSC",
+      "score": null,
+      "analisi": "Il St. Pauli ospita l'Hertha BSC in un match d'alta classifica dove il fattore Millerntor gioca un ruolo cruciale per i padroni di casa. La solidità difensiva dei 'Kiezkicker' sarà messa alla prova dalla qualità offensiva dei berlinesi, spesso imprevedibili in trasferta. Si prevede una sfida intensa, caratterizzata da duelli fisici e una gestione del possesso palla prevalentemente a favore del St. Pauli. L'equilibrio tattico potrebbe essere spezzato da episodi su palla inattiva o ripartenze veloci.",
+      "formazioni": {
+        "casa": {
+          "modulo": "3-4-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 35,
+        "1+O2.5": 25,
+        "2+O1.5": 20,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 40,
+        "1X+GG": 45,
+        "X2+GG": 38,
+        "GG+O2.5": 40,
+        "1+GG": 30,
+        "2+GG": 22,
+        "2+U3.5": 18
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 58,
+        "motivazione_breve": "Gara equilibrata con buone probabilità di vedere tra i 2 e i 4 gol totali."
+      },
+      "affidabilita": 70,
+      "stemma_casa": {
+        "colori": [
+          "#634836",
+          "#ffffff"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005ca9",
+          "#ffffff"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800083765,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T12:00:00Z",
+      "stato": "TIMED",
+      "casa": "Karlsruher SC",
+      "trasf": "Dynamo Dresden",
+      "score": null,
+      "analisi": "Il Karlsruher SC mantiene una buona solidità interna al Wildparkstadion, sfruttando transizioni rapide e una fase difensiva compatta. La Dynamo Dresden, storicamente meno efficace in trasferta, cercherà di limitare i danni con un baricentro basso e ripartenze veloci. Si prevede una sfida tattica equilibrata nel primo tempo, con i padroni di casa pronti a far valere il fattore campo nella ripresa.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Titolare 1",
+            "Titolare 2",
+            "Titolare 3",
+            "Titolare 4",
+            "Titolare 5",
+            "Titolare 6",
+            "Titolare 7",
+            "Titolare 8",
+            "Titolare 9",
+            "Titolare 10",
+            "Titolare 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Titolare 1",
+            "Titolare 2",
+            "Titolare 3",
+            "Titolare 4",
+            "Titolare 5",
+            "Titolare 6",
+            "Titolare 7",
+            "Titolare 8",
+            "Titolare 9",
+            "Titolare 10",
+            "Titolare 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 30,
+        "O1.5": 70,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 35,
+        "MG1-3": 48,
+        "MG2-3": 50,
+        "MG2-4": 45,
+        "MG3-5": 30,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 42,
+        "1X+GG": 45,
+        "X2+GG": 38,
+        "GG+O2.5": 40,
+        "1+GG": 32,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Karlsruher superiore in casa; attesa una gara con almeno due reti totali."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#F9D900",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800083762,
+      "comp": "BL2",
+      "compNome": "2. Bundesliga",
+      "data": "2026-12-19T19:30:00Z",
+      "stato": "TIMED",
+      "casa": "VfL Bochum",
+      "trasf": "1. FC Magdeburg",
+      "score": null,
+      "analisi": "Il VfL Bochum punta sulla solidità casalinga e su un pressing aggressivo per mettere in difficoltà la costruzione dal basso del Magdeburgo. Gli ospiti mantengono solitamente un possesso palla elevato, ma tendono a concedere spazi letali nelle transizioni difensive. Si prevede una sfida intensa a centrocampo, con il Bochum favorito dal fattore campo in questa fase della stagione.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 46,
+        "X": 27,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 54,
+        "12": 73,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 70,
+        "O3.5": 30,
+        "MG1-2": 35,
+        "MG1-3": 65,
+        "MG2-3": 48,
+        "MG2-4": 52,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 55,
+        "X2+O1.5": 42,
+        "1X+GG": 48,
+        "X2+GG": 38,
+        "GG+O2.5": 35,
+        "1+GG": 28,
+        "2+GG": 18,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+GG",
+        "probabilita": 62,
+        "motivazione_breve": "Bochum forte in casa, ma il Magdeburgo trova spesso la via del gol."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084920,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-18T18:00:00Z",
+      "stato": "TIMED",
+      "casa": "Viktoria Köln",
+      "trasf": "SV Waldhof Mannheim",
+      "score": null,
+      "analisi": "Il Viktoria Köln mostra un rendimento casalingo solido e una spiccata tendenza al gioco proattivo, pur concedendo spazi nelle fasi di transizione. Il Waldhof Mannheim esprime un calcio dinamico in trasferta, facendo leva su ripartenze veloci ma soffrendo la pressione alta degli avversari. Lo scontro tattico sulla mediana sarà determinante per stabilire il controllo dei ritmi di gara.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 28,
+        "2": 30
+      },
+      "mercati_completi": {
+        "1X": 70,
+        "X2": 58,
+        "12": 72,
+        "GG": 56,
+        "NG": 44,
+        "U1.5": 28,
+        "O1.5": 72,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 45,
+        "MG1-3": 75,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 46,
+        "1+O1.5": 34,
+        "1+O2.5": 25,
+        "2+O1.5": 24,
+        "2+O2.5": 18,
+        "1X+O1.5": 56,
+        "X2+O1.5": 44,
+        "1X+GG": 46,
+        "X2+GG": 38,
+        "GG+O2.5": 44,
+        "1+GG": 26,
+        "2+GG": 19,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 56,
+        "motivazione_breve": "Viktoria solida in casa, sfida aperta con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#005CA9",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084915,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "TSG 1899 Hoffenheim II",
+      "trasf": "SV Wehen Wiesbaden",
+      "score": null,
+      "analisi": "Il TSG Hoffenheim II mostra un'ottima proposta di gioco offensiva tra le proprie mura amiche, pur concedendo qualcosa in fase difensiva a causa della giovane eta media della rosa. Il Wehen Wiesbaden vanta una struttura di squadra gia abituata a ritmi superiori e punta su transizioni rapide ed esperienza nei momenti chiave. Si preannuncia una sfida aperta con occasioni da rete da entrambe le parti e un leggero favore per gli ospiti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/D 1",
+            "N/D 2",
+            "N/D 3",
+            "N/D 4",
+            "N/D 5",
+            "N/D 6",
+            "N/D 7",
+            "N/D 8",
+            "N/D 9",
+            "N/D 10",
+            "N/D 11"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-2-3-1",
+          "undici": [
+            "N/D 1",
+            "N/D 2",
+            "N/D 3",
+            "N/D 4",
+            "N/D 5",
+            "N/D 6",
+            "N/D 7",
+            "N/D 8",
+            "N/D 9",
+            "N/D 10",
+            "N/D 11"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 35,
+        "X": 28,
+        "2": 37
+      },
+      "mercati_completi": {
+        "1X": 63,
+        "X2": 65,
+        "12": 72,
+        "GG": 58,
+        "NG": 42,
+        "U1.5": 26,
+        "O1.5": 74,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 71,
+        "O3.5": 29,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 48,
+        "1+O1.5": 28,
+        "1+O2.5": 22,
+        "2+O1.5": 30,
+        "2+O2.5": 24,
+        "1X+O1.5": 48,
+        "X2+O1.5": 50,
+        "1X+GG": 42,
+        "X2+GG": 44,
+        "GG+O2.5": 45,
+        "1+GG": 23,
+        "2+GG": 25,
+        "2+U3.5": 31
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 50,
+        "motivazione_breve": "La maggiore esperienza del Wiesbaden garantisce solidita e ripartenze pericolose."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084917,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "MSV Duisburg",
+      "trasf": "Alemannia Aachen",
+      "score": null,
+      "analisi": "Il MSV Duisburg affronta questa sfida casalinga cercando di consolidare la propria posizione in classifica, facendo leva su un rendimento interno storicamente solido. L'Alemannia Aachen si presenta come un'avversaria ostica e fisica, capace di chiudersi con ordine e ripartire velocemente negli spazi. Tatticamente, ci si aspetta che il Duisburg mantenga il controllo del possesso, mentre l'Aachen cercherà di sfruttare i calci piazzati e le transizioni per pungere la difesa avversaria.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 48,
+        "O2.5": 52,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 35,
+        "MG1-3": 60,
+        "MG2-3": 48,
+        "MG2-4": 55,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 30,
+        "2+O1.5": 22,
+        "2+O2.5": 18,
+        "1X+O1.5": 65,
+        "X2+O1.5": 48,
+        "1X+GG": 50,
+        "X2+GG": 45,
+        "GG+O2.5": 42,
+        "1+GG": 32,
+        "2+GG": 20,
+        "2+U3.5": 22
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 65,
+        "motivazione_breve": "Duisburg favorito in casa in un match che promette almeno due reti complessive."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#00549F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFD700",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084918,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Hansa Rostock",
+      "trasf": "Preußen Münster",
+      "score": null
+    },
+    {
+      "id": 800084921,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Jahn Regensburg",
+      "trasf": "Fortuna Köln",
+      "score": null,
+      "analisi": "Il Jahn Regensburg affronta il Fortuna Köln in una sfida importante per il cammino in 3. Liga. I padroni di casa contano sul fattore campo e su un'organizzazione difensiva solida per conquistare l'intera posta in palio. Il Fortuna Köln proverà ad agire in contropiede per scardinare la struttura avversaria.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-2-3-1",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-3-3",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 52,
+        "X": 26,
+        "2": 22
+      },
+      "mercati_completi": {
+        "1X": 78,
+        "X2": 48,
+        "12": 74,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 58,
+        "O2.5": 42,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 48,
+        "MG1-3": 80,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 38,
+        "1+O1.5": 40,
+        "1+O2.5": 30,
+        "2+O1.5": 16,
+        "2+O2.5": 12,
+        "1X+O1.5": 55,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 32,
+        "GG+O2.5": 35,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 20
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 55,
+        "motivazione_breve": "Regensburg favorito in casa in un match da almeno due gol complessivi."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#D00D2D",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 800084924,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T13:00:00Z",
+      "stato": "TIMED",
+      "casa": "Würzburger Kickers",
+      "trasf": "SG Sonnenhof Großaspach",
+      "score": null,
+      "analisi": "I Würzburger Kickers mostrano una spiccata tendenza al controllo del gioco tra le mura amiche, sfruttando una fase difensiva molto organizzata. Il Sonnenhof Großaspach attraversa un periodo di difficoltà in trasferta, dove spesso concede ampi spazi alle transizioni avversarie. Il duello tattico si preannuncia sbilanciato a favore dei padroni di casa, capaci di mantenere un'intensità agonistica superiore per l'intera durata del match.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 48,
+        "NG": 52,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 64,
+        "MG2-3": 49,
+        "MG2-4": 56,
+        "MG3-5": 31,
+        "1+O1.5": 48,
+        "1+O2.5": 38,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 65,
+        "X2+O1.5": 35,
+        "1X+GG": 45,
+        "X2+GG": 28,
+        "GG+O2.5": 35,
+        "1+GG": 30,
+        "2+GG": 12,
+        "2+U3.5": 15
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 68,
+        "motivazione_breve": "Kickers dominanti in casa contro una difesa ospite spesso fragile."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 800084923,
+      "comp": "BL3",
+      "compNome": "3. Liga",
+      "data": "2026-12-19T15:30:00Z",
+      "stato": "TIMED",
+      "casa": "SV Meppen",
+      "trasf": "FC Ingolstadt 04",
+      "score": null,
+      "analisi": "L'SV Meppen cerca punti preziosi tra le mura amiche per risollevare una classifica complicata, affidandosi all'intensità agonistica e alla spinta del pubblico locale. FC Ingolstadt 04 si presenta con maggiore qualità tecnica e una spiccata propensione offensiva in trasferta, pur concedendo talvolta spazi nelle transizioni difensive. Il duello tattico si giocherà soprattutto a centrocampo, dove gli ospiti proveranno a imporre il ritmo partita mentre i padroni di casa cercheranno di sfruttare le ripartenze rapide.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": []
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": []
+        }
+      },
+      "prob_1x2": {
+        "1": 30,
+        "X": 28,
+        "2": 42
+      },
+      "mercati_completi": {
+        "1X": 58,
+        "X2": 70,
+        "12": 72,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 48,
+        "MG1-3": 80,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 38,
+        "1+O1.5": 22,
+        "1+O2.5": 16,
+        "2+O1.5": 32,
+        "2+O2.5": 24,
+        "1X+O1.5": 44,
+        "X2+O1.5": 54,
+        "1X+GG": 36,
+        "X2+GG": 42,
+        "GG+O2.5": 40,
+        "1+GG": 18,
+        "2+GG": 26,
+        "2+U3.5": 35
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "X2+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Ingolstadt favorito per qualità tecnica; gara da almeno due marcature complessive."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#005CA9",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E30613",
+          "#000000"
+        ],
+        "pattern": "vertical"
       }
     }
   ]
