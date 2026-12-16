@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T14:56:15.881032+00:00",
-  "aggiornato": "2026-12-16T14:56:15.881032+00:00",
+  "updated_at": "2026-12-16T18:29:16.615012+00:00",
+  "aggiornato": "2026-12-16T18:29:16.615012+00:00",
   "matches": [
     {
       "id": 558482,
@@ -2512,7 +2512,99 @@
       "stato": "TIMED",
       "casa": "Hansa Rostock",
       "trasf": "Preußen Münster",
-      "score": null
+      "score": null,
+      "analisi": "L'Hansa Rostock affronta il Preußen Münster in un match di 3. Liga caratterizzato da grande equilibrio tattico e difese attente. I padroni di casa cercano di sfruttare il fattore campo per imporre il proprio ritmo, mentre gli ospiti prediligono una compatta struttura difensiva per colpire in ripartenza. Ci si attende una gara tattica con duelli intensi a centrocampo e poche concessioni negli ultimi metri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale 1 Casa",
+            "Difensore Centrale 2 Casa",
+            "Terzino Sinistro Casa",
+            "Centrocampista 1 Casa",
+            "Centrocampista 2 Casa",
+            "Centrocampista 3 Casa",
+            "Attaccante Destro Casa",
+            "Attaccante Centrale Casa",
+            "Attaccante Sinistro Casa"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Ospite",
+            "Terzino Destro Ospite",
+            "Difensore Centrale 1 Ospite",
+            "Difensore Centrale 2 Ospite",
+            "Terzino Sinistro Ospite",
+            "Esterno Destro Ospite",
+            "Centrocampista Centrale 1 Ospite",
+            "Centrocampista Centrale 2 Ospite",
+            "Esterno Sinistro Ospite",
+            "Attaccante 1 Ospite",
+            "Attaccante 2 Ospite"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 50,
+        "MG1-3": 72,
+        "MG2-3": 53,
+        "MG2-4": 68,
+        "MG3-5": 38,
+        "1+O1.5": 30,
+        "1+O2.5": 20,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 48,
+        "X2+O1.5": 38,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 38,
+        "1+GG": 15,
+        "2+GG": 12,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 68,
+        "motivazione_breve": "Gara equilibrata con un numero di reti compreso tra 2 e 4."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#003366",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
     },
     {
       "id": 800084921,
@@ -5284,7 +5376,99 @@
       "stato": "TIMED",
       "casa": "Hansa Rostock",
       "trasf": "Preußen Münster",
-      "score": null
+      "score": null,
+      "analisi": "L'Hansa Rostock affronta il Preußen Münster in un match di 3. Liga caratterizzato da grande equilibrio tattico e difese attente. I padroni di casa cercano di sfruttare il fattore campo per imporre il proprio ritmo, mentre gli ospiti prediligono una compatta struttura difensiva per colpire in ripartenza. Ci si attende una gara tattica con duelli intensi a centrocampo e poche concessioni negli ultimi metri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Portiere Casa",
+            "Terzino Destro Casa",
+            "Difensore Centrale 1 Casa",
+            "Difensore Centrale 2 Casa",
+            "Terzino Sinistro Casa",
+            "Centrocampista 1 Casa",
+            "Centrocampista 2 Casa",
+            "Centrocampista 3 Casa",
+            "Attaccante Destro Casa",
+            "Attaccante Centrale Casa",
+            "Attaccante Sinistro Casa"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Portiere Ospite",
+            "Terzino Destro Ospite",
+            "Difensore Centrale 1 Ospite",
+            "Difensore Centrale 2 Ospite",
+            "Terzino Sinistro Ospite",
+            "Esterno Destro Ospite",
+            "Centrocampista Centrale 1 Ospite",
+            "Centrocampista Centrale 2 Ospite",
+            "Esterno Sinistro Ospite",
+            "Attaccante 1 Ospite",
+            "Attaccante 2 Ospite"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 33,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 58,
+        "12": 67,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 34,
+        "O1.5": 66,
+        "U2.5": 55,
+        "O2.5": 45,
+        "U3.5": 80,
+        "O3.5": 20,
+        "MG1-2": 50,
+        "MG1-3": 72,
+        "MG2-3": 53,
+        "MG2-4": 68,
+        "MG3-5": 38,
+        "1+O1.5": 30,
+        "1+O2.5": 20,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 48,
+        "X2+O1.5": 38,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 38,
+        "1+GG": 15,
+        "2+GG": 12,
+        "2+U3.5": 23
+      },
+      "possibili_marcatori": [],
+      "possibili_ammoniti": [],
+      "pronostico_principale": {
+        "esito": "MG2-4",
+        "probabilita": 68,
+        "motivazione_breve": "Gara equilibrata con un numero di reti compreso tra 2 e 4."
+      },
+      "affidabilita": 65,
+      "stemma_casa": {
+        "colori": [
+          "#003366",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#000000",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
     },
     {
       "id": 800084921,
