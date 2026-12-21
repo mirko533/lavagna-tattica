@@ -1,16 +1,19 @@
 {
-  "updated_at": "2026-12-21T16:42:50.542386+00:00",
-  "aggiornato": "2026-12-21T16:42:50.542386+00:00",
+  "updated_at": "2026-12-21T21:56:48.089151+00:00",
+  "aggiornato": "2026-12-21T21:56:48.089151+00:00",
   "matches": [
     {
       "id": 567383,
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-21T18:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Rio Ave FC",
       "trasf": "Sport Lisboa e Benfica",
-      "score": null,
+      "score": [
+        2,
+        5
+      ],
       "analisi": "Il Benfica affronta la trasferta contro il Rio Ave con una rosa tecnicamente superiore e un maggiore controllo del centrocampo guidato da João Palhinha e Heorhii Sudakov. I padroni di casa cercheranno di chiudere gli spazi affidandosi alla compattezza difensiva e alle ripartenze di Dario Špikić. La pressione offensiva degli ospiti, trascinati da Vangelis Pavlidis, dovrebbe sbloccare il match nel corso della ripresa.",
       "formazioni": {
         "casa": {
@@ -159,170 +162,17 @@
       }
     },
     {
-      "id": 564788,
-      "comp": "PD",
-      "compNome": "La Liga",
-      "data": "2026-12-21T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Athletic Club",
-      "trasf": "Real Betis Balompié",
-      "score": null,
-      "analisi": "L'Athletic Club sfrutta il fattore San Mamés con una manovra aggressiva guidata dai fratelli Williams e Sancet.  Ci si attende una gara aperta e tatticamente intensa, con continui ribaltamenti di fronte.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Unai Simón",
-            "Jesús Areso",
-            "Daniel Vivian",
-            "Aymeric Laporte",
-            "Yuri Berchiche",
-            "Ruiz de Galarreta",
-            "Benat Prados",
-            "Oihan Sancet",
-            "Iñaki Williams",
-            "Gorka Guruzeta",
-            "Nico Williams"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Álvaro Vallés Rosa",
-            "Héctor Bellerín",
-            "Diego Llorente",
-            "Natan",
-            "Júnior Firpo",
-            "Antony",
-            "Giovani Lo Celso",
-            "Marc Roca",
-            "Abdessamad Ezzalzouli",
-            "Isco",
-            "Cucho Hernández"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 45,
-        "X": 28,
-        "2": 27
-      },
-      "mercati_completi": {
-        "1X": 73,
-        "X2": 55,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 65,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 42,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 23,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 42,
-        "1X+GG": 44,
-        "X2+GG": 36,
-        "GG+O2.5": 43,
-        "1+GG": 26,
-        "2+GG": 22,
-        "2+U3.5": 25
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Iñaki Williams",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Nico Williams",
-          "ruolo": "Attaccante",
-          "prob": 29
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cucho Hernández",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Isco",
-          "ruolo": "Centrocampista",
-          "prob": 24
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Daniel Vivian",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze di Cucho Hernández",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ruiz de Galarreta",
-          "ruolo": "Centrocampista",
-          "motivo": "Falliti tentativi di argonare la trequarti occupata da Isco",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Natan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in velocità contro i fratelli Williams",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marc Roca",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di interdizione costante su Sancet",
-          "prob": 37
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Athletic favorito in casa in una gara con almeno due reti complessive."
-      },
-      "affidabilita": 80,
-      "stemma_casa": {
-        "colori": [
-          "#EE2737",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#008060",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 560701,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-21T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Chelsea FC",
       "trasf": "Aston Villa FC",
-      "score": null,
+      "score": [
+        0,
+        2
+      ],
       "analisi": "Il Chelsea affronta l'Aston Villa a Stamford Bridge in un match di Premier League caratterizzato da grande intensità tattica a centrocampo. I Blues puntano sulla qualità tecnica di Cole Palmer e sulla velocità di Pedro Neto per scardinare la difesa avversaria. L'Aston Villa risponde con una linea difensiva solida guidata da Pau Torres e le ripartenze guidate da Morgan Rogers e Alejandro Garnacho. Ci si attende una gara aperta con diverse occasioni da rete da entrambi i lati.",
       "formazioni": {
         "casa": {
@@ -471,14 +321,176 @@
       }
     },
     {
+      "id": 564788,
+      "comp": "PD",
+      "compNome": "La Liga",
+      "data": "2026-12-21T20:00:00Z",
+      "stato": "IN_PLAY",
+      "casa": "Athletic Club",
+      "trasf": "Real Betis Balompié",
+      "score": [
+        2,
+        1
+      ],
+      "analisi": "L'Athletic Club sfrutta il fattore San Mamés con una manovra aggressiva guidata dai fratelli Williams e Sancet.  Ci si attende una gara aperta e tatticamente intensa, con continui ribaltamenti di fronte.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Unai Simón",
+            "Jesús Areso",
+            "Daniel Vivian",
+            "Aymeric Laporte",
+            "Yuri Berchiche",
+            "Ruiz de Galarreta",
+            "Benat Prados",
+            "Oihan Sancet",
+            "Iñaki Williams",
+            "Gorka Guruzeta",
+            "Nico Williams"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Álvaro Vallés Rosa",
+            "Héctor Bellerín",
+            "Diego Llorente",
+            "Natan",
+            "Júnior Firpo",
+            "Antony",
+            "Giovani Lo Celso",
+            "Marc Roca",
+            "Abdessamad Ezzalzouli",
+            "Isco",
+            "Cucho Hernández"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 38,
+        "MG1-3": 65,
+        "MG2-3": 51,
+        "MG2-4": 74,
+        "MG3-5": 42,
+        "1+O1.5": 38,
+        "1+O2.5": 25,
+        "2+O1.5": 23,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 42,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 43,
+        "1+GG": 26,
+        "2+GG": 22,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Iñaki Williams",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Nico Williams",
+          "ruolo": "Attaccante",
+          "prob": 29
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Cucho Hernández",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Isco",
+          "ruolo": "Centrocampista",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniel Vivian",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze di Cucho Hernández",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ruiz de Galarreta",
+          "ruolo": "Centrocampista",
+          "motivo": "Falliti tentativi di argonare la trequarti occupata da Isco",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Natan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in velocità contro i fratelli Williams",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marc Roca",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di interdizione costante su Sancet",
+          "prob": 37
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Athletic favorito in casa in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#EE2737",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#008060",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 567387,
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-21T20:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Famalicão",
       "trasf": "FC Porto",
-      "score": null,
+      "score": [
+        1,
+        3
+      ],
       "analisi": "Il Famalicão affronta il Porto in una sfida della Primeira Liga caratterizzata da un divario tecnico evidente ma da una solida organizzazione difensiva dei padroni di casa. Il Porto vanta una rosa di altissimo livello e cercherà di imporre il proprio gioco fin dal primo minuto, sfruttando la qualità dei propri attaccanti. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo della partita e le ripartenze dei locali.",
       "formazioni": {
         "casa": {
@@ -945,10 +957,13 @@
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-21T18:45:00Z",
-      "stato": "TIMED",
+      "stato": "FINISHED",
       "casa": "Rio Ave FC",
       "trasf": "Sport Lisboa e Benfica",
-      "score": null,
+      "score": [
+        2,
+        5
+      ],
       "analisi": "Il Benfica affronta la trasferta contro il Rio Ave con una rosa tecnicamente superiore e un maggiore controllo del centrocampo guidato da João Palhinha e Heorhii Sudakov. I padroni di casa cercheranno di chiudere gli spazi affidandosi alla compattezza difensiva e alle ripartenze di Dario Špikić. La pressione offensiva degli ospiti, trascinati da Vangelis Pavlidis, dovrebbe sbloccare il match nel corso della ripresa.",
       "formazioni": {
         "casa": {
@@ -1097,170 +1112,17 @@
       }
     },
     {
-      "id": 564788,
-      "comp": "PD",
-      "compNome": "La Liga",
-      "data": "2026-12-21T20:00:00Z",
-      "stato": "TIMED",
-      "casa": "Athletic Club",
-      "trasf": "Real Betis Balompié",
-      "score": null,
-      "analisi": "L'Athletic Club sfrutta il fattore San Mamés con una manovra aggressiva guidata dai fratelli Williams e Sancet.  Ci si attende una gara aperta e tatticamente intensa, con continui ribaltamenti di fronte.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Unai Simón",
-            "Jesús Areso",
-            "Daniel Vivian",
-            "Aymeric Laporte",
-            "Yuri Berchiche",
-            "Ruiz de Galarreta",
-            "Benat Prados",
-            "Oihan Sancet",
-            "Iñaki Williams",
-            "Gorka Guruzeta",
-            "Nico Williams"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Álvaro Vallés Rosa",
-            "Héctor Bellerín",
-            "Diego Llorente",
-            "Natan",
-            "Júnior Firpo",
-            "Antony",
-            "Giovani Lo Celso",
-            "Marc Roca",
-            "Abdessamad Ezzalzouli",
-            "Isco",
-            "Cucho Hernández"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 45,
-        "X": 28,
-        "2": 27
-      },
-      "mercati_completi": {
-        "1X": 73,
-        "X2": 55,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 38,
-        "MG1-3": 65,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 42,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 23,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 42,
-        "1X+GG": 44,
-        "X2+GG": 36,
-        "GG+O2.5": 43,
-        "1+GG": 26,
-        "2+GG": 22,
-        "2+U3.5": 25
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Iñaki Williams",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Nico Williams",
-          "ruolo": "Attaccante",
-          "prob": 29
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cucho Hernández",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Isco",
-          "ruolo": "Centrocampista",
-          "prob": 24
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Daniel Vivian",
-          "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze di Cucho Hernández",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ruiz de Galarreta",
-          "ruolo": "Centrocampista",
-          "motivo": "Falliti tentativi di argonare la trequarti occupata da Isco",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Natan",
-          "ruolo": "Difensore",
-          "motivo": "Duelli duri in velocità contro i fratelli Williams",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marc Roca",
-          "ruolo": "Centrocampista",
-          "motivo": "Lavoro di interdizione costante su Sancet",
-          "prob": 37
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Athletic favorito in casa in una gara con almeno due reti complessive."
-      },
-      "affidabilita": 80,
-      "stemma_casa": {
-        "colori": [
-          "#EE2737",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#008060",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
       "id": 560701,
       "comp": "PL",
       "compNome": "Premier League",
       "data": "2026-12-21T20:00:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "Chelsea FC",
       "trasf": "Aston Villa FC",
-      "score": null,
+      "score": [
+        0,
+        2
+      ],
       "analisi": "Il Chelsea affronta l'Aston Villa a Stamford Bridge in un match di Premier League caratterizzato da grande intensità tattica a centrocampo. I Blues puntano sulla qualità tecnica di Cole Palmer e sulla velocità di Pedro Neto per scardinare la difesa avversaria. L'Aston Villa risponde con una linea difensiva solida guidata da Pau Torres e le ripartenze guidate da Morgan Rogers e Alejandro Garnacho. Ci si attende una gara aperta con diverse occasioni da rete da entrambi i lati.",
       "formazioni": {
         "casa": {
@@ -1409,14 +1271,176 @@
       }
     },
     {
+      "id": 564788,
+      "comp": "PD",
+      "compNome": "La Liga",
+      "data": "2026-12-21T20:00:00Z",
+      "stato": "IN_PLAY",
+      "casa": "Athletic Club",
+      "trasf": "Real Betis Balompié",
+      "score": [
+        2,
+        1
+      ],
+      "analisi": "L'Athletic Club sfrutta il fattore San Mamés con una manovra aggressiva guidata dai fratelli Williams e Sancet.  Ci si attende una gara aperta e tatticamente intensa, con continui ribaltamenti di fronte.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Unai Simón",
+            "Jesús Areso",
+            "Daniel Vivian",
+            "Aymeric Laporte",
+            "Yuri Berchiche",
+            "Ruiz de Galarreta",
+            "Benat Prados",
+            "Oihan Sancet",
+            "Iñaki Williams",
+            "Gorka Guruzeta",
+            "Nico Williams"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Álvaro Vallés Rosa",
+            "Héctor Bellerín",
+            "Diego Llorente",
+            "Natan",
+            "Júnior Firpo",
+            "Antony",
+            "Giovani Lo Celso",
+            "Marc Roca",
+            "Abdessamad Ezzalzouli",
+            "Isco",
+            "Cucho Hernández"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 28,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 55,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 38,
+        "MG1-3": 65,
+        "MG2-3": 51,
+        "MG2-4": 74,
+        "MG3-5": 42,
+        "1+O1.5": 38,
+        "1+O2.5": 25,
+        "2+O1.5": 23,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 42,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 43,
+        "1+GG": 26,
+        "2+GG": 22,
+        "2+U3.5": 25
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Iñaki Williams",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Nico Williams",
+          "ruolo": "Attaccante",
+          "prob": 29
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Cucho Hernández",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Isco",
+          "ruolo": "Centrocampista",
+          "prob": 24
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Daniel Vivian",
+          "ruolo": "Difensore",
+          "motivo": "Interventi fallosi per fermare le ripartenze di Cucho Hernández",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ruiz de Galarreta",
+          "ruolo": "Centrocampista",
+          "motivo": "Falliti tentativi di argonare la trequarti occupata da Isco",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Natan",
+          "ruolo": "Difensore",
+          "motivo": "Duelli duri in velocità contro i fratelli Williams",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marc Roca",
+          "ruolo": "Centrocampista",
+          "motivo": "Lavoro di interdizione costante su Sancet",
+          "prob": 37
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Athletic favorito in casa in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 80,
+      "stemma_casa": {
+        "colori": [
+          "#EE2737",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#008060",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 567387,
       "comp": "PPL",
       "compNome": "Primeira Liga",
       "data": "2026-12-21T20:45:00Z",
-      "stato": "TIMED",
+      "stato": "IN_PLAY",
       "casa": "FC Famalicão",
       "trasf": "FC Porto",
-      "score": null,
+      "score": [
+        1,
+        3
+      ],
       "analisi": "Il Famalicão affronta il Porto in una sfida della Primeira Liga caratterizzata da un divario tecnico evidente ma da una solida organizzazione difensiva dei padroni di casa. Il Porto vanta una rosa di altissimo livello e cercherà di imporre il proprio gioco fin dal primo minuto, sfruttando la qualità dei propri attaccanti. I duelli a centrocampo saranno decisivi per determinare il controllo del ritmo della partita e le ripartenze dei locali.",
       "formazioni": {
         "casa": {
