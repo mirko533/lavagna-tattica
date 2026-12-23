@@ -1,264 +1,108 @@
 {
-  "updated_at": "2026-12-22T20:06:05.240942+00:00",
-  "aggiornato": "2026-12-22T20:06:05.240942+00:00",
+  "updated_at": "2026-12-23T02:50:21.391027+00:00",
+  "aggiornato": "2026-12-23T02:50:21.391027+00:00",
   "matches": [
     {
-      "id": 567384,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-12-22T18:45:00Z",
+      "id": 902547860,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-26T16:15:00Z",
       "stato": "TIMED",
-      "casa": "Sporting Clube de Braga",
-      "trasf": "Académico de Viseu FC",
+      "casa": "Avellino",
+      "trasf": "Juve Stabia",
       "score": null,
-      "analisi": "Lo Sporting Braga affronta l'Académico de Viseu in Primeira Liga con netti favori di pronostico grazie alla maggiore qualità della rosa e al fattore campo. I padroni di casa puntano su un solido 4-3-3 per imporre il proprio gioco e dominare il possesso palla. La formazione ospite si schiera con un 4-4-2 prudente volto a chiudere gli spazi e tentare di colpire in contropiede. Ci si attende una gara controllata dai biancorossi, con gli ospiti costretti a una partita prevalentemente difensiva.",
+      "analisi": "L'Avellino cerca di sfruttare il fattore campo al Partenio-Lombardi per conquistare punti fondamentali in chiave classifica, facendo leva su un'ottima solidità difensiva tra le mura amiche. La Juve Stabia si presenta come un'avversaria ostica e ben organizzata nei ripiegamenti, capace di ripartire con efficacia sulle corsie esterne. Il duello tattico a centrocampo si preannuncia molto fisico e combattuto, con la partita che potrebbe sbloccarsi sugli sviluppi di palla inattiva.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Tiago Sá",
-            "Diogo Travassos",
-            "Sikou Niakaté",
-            "Bright Arrey-Mbi",
-            "Bartłomiej Wdowik",
-            "Vitor Carvalho",
-            "João Moutinho",
-            "Denis Huseinbasic",
-            "Gabriel Silva",
-            "Jonas Wind",
-            "Gabriel Martínez"
+            "Antony Iannarilli",
+            "Armando Izzo",
+            "Alessandro Di Bitonto",
+            "Brando Moruzzi",
+            "Alessandro Nesta",
+            "Claudiu Micovschi",
+            "Daniel Fila",
+            "Benjamin Mokulu Tembe",
+            "Cosimo Patierno",
+            "Andrea Favilli",
+            "Antony Iannarilli"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-1-2",
           "undici": [
-            "Juan Soriano",
-            "Tomás Domingos",
-            "Anthony Correia",
-            "Pedro Barcelos",
-            "Miguel Angel Brau",
-            "Gustavo Costa",
-            "Cihan Kahraman",
-            "André Ceitil",
-            "Soufiane Messeguem",
-            "André Clovis",
-            "Mohamed Bouldini"
+            "Ante Vuković",
+            "Daniele Mignanelli",
+            "",
+            "Alessandro Signorini",
+            "Davide Buglio",
+            "Alessandro Mastalli",
+            "Christian Pierobon",
+            "Alessandro Louati",
+            "Fabio Maistro",
+            "Antonio Di Nardo",
+            "Ante Vuković"
           ]
         }
       },
       "prob_1x2": {
-        "1": 72,
-        "X": 18,
-        "2": 10
+        "1": 44,
+        "X": 31,
+        "2": 25
       },
       "mercati_completi": {
-        "1X": 93,
-        "X2": 28,
-        "12": 82,
-        "GG": 45,
-        "NG": 55,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 81,
-        "O3.5": 19,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 52,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 65,
-        "1+O2.5": 38,
-        "2+O1.5": 9,
-        "2+O2.5": 6,
-        "1X+O1.5": 68,
-        "X2+O1.5": 25,
-        "1X+GG": 38,
-        "X2+GG": 18,
-        "GG+O2.5": 38,
-        "1+GG": 32,
-        "2+GG": 8,
-        "2+U3.5": 10
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Jonas Wind",
-          "ruolo": "attaccante",
-          "prob": 48
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Silva",
-          "ruolo": "attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "André Clovis",
-          "ruolo": "attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mohamed Bouldini",
-          "ruolo": "attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Vitor Carvalho",
-          "ruolo": "centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Bright Arrey-Mbi",
-          "ruolo": "difensore",
-          "motivo": "Duelli fisici con gli attaccanti ospiti",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cihan Kahraman",
-          "ruolo": "centrocampista",
-          "motivo": "Costretto a continue falti per arginare la qualità della mediana di casa",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Anthony Correia",
-          "ruolo": "difensore",
-          "motivo": "Pressione costante subita nel reparto arretrato",
-          "prob": 39
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Il Braga è ampiamente favorito e ha le qualità per vincere segnando almeno due reti."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#E30613",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#005A36",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 567385,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-12-22T20:45:00Z",
-      "stato": "TIMED",
-      "casa": "Sporting Clube de Portugal",
-      "trasf": "GD Estoril Praia",
-      "score": null,
-      "analisi": "Lo Sporting Clube de Portugal affronta il GD Estoril Praia in una sfida di Primeira Liga caratterizzata dal netto divario tecnico e dal fattore campo. I padroni di casa cercano di imporre il proprio gioco offensivo attraverso il controllo del possesso e la qualità dei propri attaccanti. L'Estoril Praia si affida a una densità difensiva compatta e a rapide ripartenze in contropiede per arginare la pressione avversaria. I duelli sulle fasce e la gestione dei ritmi saranno determinanti per l'esito del match.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Rui Silva",
-            "Georgios Vagiannidis",
-            "Gonçalo Inácio",
-            "Zeno Debast",
-            "Maximiliano Araújo",
-            "Sergi Altimira",
-            "Rodrigo Zalazar",
-            "Luis Guilherme",
-            "Geny Catamo",
-            "Fotis Ioannidis",
-            "Luis Suárez"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Joel Robles",
-            "Ricard Sánchez",
-            "Ferro",
-            "Stelios Andreou",
-            "Fernando Medrano",
-            "Rafik Guitane",
-            "Jordan Holsgrove",
-            "Xeka",
-            "Luís Gomes",
-            "Yanis Begraoui",
-            "Israel Salazar"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 75,
-        "X": 15,
-        "2": 10
-      },
-      "mercati_completi": {
-        "1X": 93,
-        "X2": 30,
-        "12": 85,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 18,
-        "O1.5": 82,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 70,
-        "O3.5": 30,
-        "MG1-2": 35,
+        "1X": 75,
+        "X2": 56,
+        "12": 69,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 48,
         "MG1-3": 65,
-        "MG2-3": 55,
-        "MG2-4": 72,
-        "MG3-5": 45,
-        "1+O1.5": 70,
-        "1+O2.5": 55,
-        "2+O1.5": 12,
-        "2+O2.5": 9,
-        "1X+O1.5": 78,
-        "X2+O1.5": 28,
-        "1X+GG": 42,
-        "X2+GG": 18,
-        "GG+O2.5": 45,
-        "1+GG": 32,
-        "2+GG": 9,
-        "2+U3.5": 10
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 42,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 58,
+        "X2+O1.5": 41,
+        "1X+GG": 43,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 25,
+        "2+GG": 16,
+        "2+U3.5": 22
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Fotis Ioannidis",
+          "giocatore": "Cosimo Patierno",
           "ruolo": "Attaccante",
-          "prob": 60
+          "prob": 32
         },
         {
           "squadra": "casa",
-          "giocatore": "Luis Suárez",
-          "ruolo": "Attaccante",
-          "prob": 55
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Yanis Begraoui",
+          "giocatore": "Andrea Favilli",
           "ruolo": "Attaccante",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rafik Guitane",
+          "giocatore": "Antonio Di Nardo",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Fabio Maistro",
           "ruolo": "Centrocampista",
           "prob": 18
         }
@@ -266,313 +110,157 @@
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Zeno Debast",
+          "giocatore": "Armando Izzo",
           "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
-          "prob": 35
+          "motivo": "Interventi irruenti nei duelli individuali",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Sergi Altimira",
-          "ruolo": "Centrocampista",
-          "motivo": "Falliti tempi di marcatura a centrocampo",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ferro",
+          "giocatore": "Brando Moruzzi",
           "ruolo": "Difensore",
-          "motivo": "Costretto a interventi duri contro la velocità degli attaccanti",
-          "prob": 45
+          "motivo": "Falli tattici sulle ripartenze avversarie",
+          "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Xeka",
+          "giocatore": "Daniele Mignanelli",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti aggressivi sulla corsia esterna",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Davide Buglio",
           "ruolo": "Centrocampista",
-          "motivo": "Molti falli tattici per spezzare il palleggio avversario",
-          "prob": 40
+          "motivo": "Falli sistematici per spezzare la manovra",
+          "prob": 30
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 70,
-        "motivazione_breve": "Superiorità tecnica dello Sporting e forte propensione offensiva interna."
+        "esito": "1X+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "L'Avellino sfrutta il fattore campo in una gara da almeno due reti complessive."
       },
-      "affidabilita": 85,
+      "affidabilita": 68,
       "stemma_casa": {
         "colori": [
-          "#006400",
-          "#ffffff"
+          "#008751",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#0000ff",
-          "#ffff00"
+          "#FCD116",
+          "#0033A0"
         ],
-        "pattern": "half"
+        "pattern": "vertical"
       }
     }
   ],
   "partite": [
     {
-      "id": 567384,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-12-22T18:45:00Z",
+      "id": 902547860,
+      "comp": "SB",
+      "compNome": "Serie B",
+      "data": "2026-12-26T16:15:00Z",
       "stato": "TIMED",
-      "casa": "Sporting Clube de Braga",
-      "trasf": "Académico de Viseu FC",
+      "casa": "Avellino",
+      "trasf": "Juve Stabia",
       "score": null,
-      "analisi": "Lo Sporting Braga affronta l'Académico de Viseu in Primeira Liga con netti favori di pronostico grazie alla maggiore qualità della rosa e al fattore campo. I padroni di casa puntano su un solido 4-3-3 per imporre il proprio gioco e dominare il possesso palla. La formazione ospite si schiera con un 4-4-2 prudente volto a chiudere gli spazi e tentare di colpire in contropiede. Ci si attende una gara controllata dai biancorossi, con gli ospiti costretti a una partita prevalentemente difensiva.",
+      "analisi": "L'Avellino cerca di sfruttare il fattore campo al Partenio-Lombardi per conquistare punti fondamentali in chiave classifica, facendo leva su un'ottima solidità difensiva tra le mura amiche. La Juve Stabia si presenta come un'avversaria ostica e ben organizzata nei ripiegamenti, capace di ripartire con efficacia sulle corsie esterne. Il duello tattico a centrocampo si preannuncia molto fisico e combattuto, con la partita che potrebbe sbloccarsi sugli sviluppi di palla inattiva.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Tiago Sá",
-            "Diogo Travassos",
-            "Sikou Niakaté",
-            "Bright Arrey-Mbi",
-            "Bartłomiej Wdowik",
-            "Vitor Carvalho",
-            "João Moutinho",
-            "Denis Huseinbasic",
-            "Gabriel Silva",
-            "Jonas Wind",
-            "Gabriel Martínez"
+            "Antony Iannarilli",
+            "Armando Izzo",
+            "Alessandro Di Bitonto",
+            "Brando Moruzzi",
+            "Alessandro Nesta",
+            "Claudiu Micovschi",
+            "Daniel Fila",
+            "Benjamin Mokulu Tembe",
+            "Cosimo Patierno",
+            "Andrea Favilli",
+            "Antony Iannarilli"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-3-1-2",
           "undici": [
-            "Juan Soriano",
-            "Tomás Domingos",
-            "Anthony Correia",
-            "Pedro Barcelos",
-            "Miguel Angel Brau",
-            "Gustavo Costa",
-            "Cihan Kahraman",
-            "André Ceitil",
-            "Soufiane Messeguem",
-            "André Clovis",
-            "Mohamed Bouldini"
+            "Ante Vuković",
+            "Daniele Mignanelli",
+            "",
+            "Alessandro Signorini",
+            "Davide Buglio",
+            "Alessandro Mastalli",
+            "Christian Pierobon",
+            "Alessandro Louati",
+            "Fabio Maistro",
+            "Antonio Di Nardo",
+            "Ante Vuković"
           ]
         }
       },
       "prob_1x2": {
-        "1": 72,
-        "X": 18,
-        "2": 10
+        "1": 44,
+        "X": 31,
+        "2": 25
       },
       "mercati_completi": {
-        "1X": 93,
-        "X2": 28,
-        "12": 82,
-        "GG": 45,
-        "NG": 55,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 58,
-        "O2.5": 42,
-        "U3.5": 81,
-        "O3.5": 19,
-        "MG1-2": 45,
-        "MG1-3": 72,
-        "MG2-3": 52,
-        "MG2-4": 65,
-        "MG3-5": 30,
-        "1+O1.5": 65,
-        "1+O2.5": 38,
-        "2+O1.5": 9,
-        "2+O2.5": 6,
-        "1X+O1.5": 68,
-        "X2+O1.5": 25,
-        "1X+GG": 38,
-        "X2+GG": 18,
-        "GG+O2.5": 38,
-        "1+GG": 32,
-        "2+GG": 8,
-        "2+U3.5": 10
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Jonas Wind",
-          "ruolo": "attaccante",
-          "prob": 48
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Gabriel Silva",
-          "ruolo": "attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "André Clovis",
-          "ruolo": "attaccante",
-          "prob": 22
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mohamed Bouldini",
-          "ruolo": "attaccante",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Vitor Carvalho",
-          "ruolo": "centrocampista",
-          "motivo": "Interventi tattici per fermare le ripartenze avversarie",
-          "prob": 34
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Bright Arrey-Mbi",
-          "ruolo": "difensore",
-          "motivo": "Duelli fisici con gli attaccanti ospiti",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Cihan Kahraman",
-          "ruolo": "centrocampista",
-          "motivo": "Costretto a continue falti per arginare la qualità della mediana di casa",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Anthony Correia",
-          "ruolo": "difensore",
-          "motivo": "Pressione costante subita nel reparto arretrato",
-          "prob": 39
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Il Braga è ampiamente favorito e ha le qualità per vincere segnando almeno due reti."
-      },
-      "affidabilita": 85,
-      "stemma_casa": {
-        "colori": [
-          "#E30613",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#005A36",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 567385,
-      "comp": "PPL",
-      "compNome": "Primeira Liga",
-      "data": "2026-12-22T20:45:00Z",
-      "stato": "TIMED",
-      "casa": "Sporting Clube de Portugal",
-      "trasf": "GD Estoril Praia",
-      "score": null,
-      "analisi": "Lo Sporting Clube de Portugal affronta il GD Estoril Praia in una sfida di Primeira Liga caratterizzata dal netto divario tecnico e dal fattore campo. I padroni di casa cercano di imporre il proprio gioco offensivo attraverso il controllo del possesso e la qualità dei propri attaccanti. L'Estoril Praia si affida a una densità difensiva compatta e a rapide ripartenze in contropiede per arginare la pressione avversaria. I duelli sulle fasce e la gestione dei ritmi saranno determinanti per l'esito del match.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Rui Silva",
-            "Georgios Vagiannidis",
-            "Gonçalo Inácio",
-            "Zeno Debast",
-            "Maximiliano Araújo",
-            "Sergi Altimira",
-            "Rodrigo Zalazar",
-            "Luis Guilherme",
-            "Geny Catamo",
-            "Fotis Ioannidis",
-            "Luis Suárez"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Joel Robles",
-            "Ricard Sánchez",
-            "Ferro",
-            "Stelios Andreou",
-            "Fernando Medrano",
-            "Rafik Guitane",
-            "Jordan Holsgrove",
-            "Xeka",
-            "Luís Gomes",
-            "Yanis Begraoui",
-            "Israel Salazar"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 75,
-        "X": 15,
-        "2": 10
-      },
-      "mercati_completi": {
-        "1X": 93,
-        "X2": 30,
-        "12": 85,
-        "GG": 48,
-        "NG": 52,
-        "U1.5": 18,
-        "O1.5": 82,
-        "U2.5": 42,
-        "O2.5": 58,
-        "U3.5": 70,
-        "O3.5": 30,
-        "MG1-2": 35,
+        "1X": 75,
+        "X2": 56,
+        "12": 69,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 25,
+        "O1.5": 75,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 48,
         "MG1-3": 65,
-        "MG2-3": 55,
-        "MG2-4": 72,
-        "MG3-5": 45,
-        "1+O1.5": 70,
-        "1+O2.5": 55,
-        "2+O1.5": 12,
-        "2+O2.5": 9,
-        "1X+O1.5": 78,
-        "X2+O1.5": 28,
-        "1X+GG": 42,
-        "X2+GG": 18,
-        "GG+O2.5": 45,
-        "1+GG": 32,
-        "2+GG": 9,
-        "2+U3.5": 10
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 42,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 18,
+        "2+O2.5": 12,
+        "1X+O1.5": 58,
+        "X2+O1.5": 41,
+        "1X+GG": 43,
+        "X2+GG": 32,
+        "GG+O2.5": 38,
+        "1+GG": 25,
+        "2+GG": 16,
+        "2+U3.5": 22
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Fotis Ioannidis",
+          "giocatore": "Cosimo Patierno",
           "ruolo": "Attaccante",
-          "prob": 60
+          "prob": 32
         },
         {
           "squadra": "casa",
-          "giocatore": "Luis Suárez",
-          "ruolo": "Attaccante",
-          "prob": 55
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Yanis Begraoui",
+          "giocatore": "Andrea Favilli",
           "ruolo": "Attaccante",
           "prob": 25
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rafik Guitane",
+          "giocatore": "Antonio Di Nardo",
+          "ruolo": "Attaccante",
+          "prob": 22
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Fabio Maistro",
           "ruolo": "Centrocampista",
           "prob": 18
         }
@@ -580,52 +268,52 @@
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Zeno Debast",
+          "giocatore": "Armando Izzo",
           "ruolo": "Difensore",
-          "motivo": "Interventi fallosi per fermare le ripartenze avversarie",
-          "prob": 35
+          "motivo": "Interventi irruenti nei duelli individuali",
+          "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Sergi Altimira",
-          "ruolo": "Centrocampista",
-          "motivo": "Falliti tempi di marcatura a centrocampo",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ferro",
+          "giocatore": "Brando Moruzzi",
           "ruolo": "Difensore",
-          "motivo": "Costretto a interventi duri contro la velocità degli attaccanti",
-          "prob": 45
+          "motivo": "Falli tattici sulle ripartenze avversarie",
+          "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Xeka",
+          "giocatore": "Daniele Mignanelli",
+          "ruolo": "Difensore",
+          "motivo": "Contrasti aggressivi sulla corsia esterna",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Davide Buglio",
           "ruolo": "Centrocampista",
-          "motivo": "Molti falli tattici per spezzare il palleggio avversario",
-          "prob": 40
+          "motivo": "Falli sistematici per spezzare la manovra",
+          "prob": 30
         }
       ],
       "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 70,
-        "motivazione_breve": "Superiorità tecnica dello Sporting e forte propensione offensiva interna."
+        "esito": "1X+O1.5",
+        "probabilita": 58,
+        "motivazione_breve": "L'Avellino sfrutta il fattore campo in una gara da almeno due reti complessive."
       },
-      "affidabilita": 85,
+      "affidabilita": 68,
       "stemma_casa": {
         "colori": [
-          "#006400",
-          "#ffffff"
+          "#008751",
+          "#FFFFFF"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#0000ff",
-          "#ffff00"
+          "#FCD116",
+          "#0033A0"
         ],
-        "pattern": "half"
+        "pattern": "vertical"
       }
     }
   ]
