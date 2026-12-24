@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T03:03:38.594295+00:00",
-  "aggiornato": "2026-12-24T03:03:38.594295+00:00",
+  "updated_at": "2026-12-24T14:42:50.274762+00:00",
+  "aggiornato": "2026-12-24T14:42:50.274762+00:00",
   "matches": [
     {
       "id": 562026,
@@ -156,162 +156,6 @@
           "#FFFFFF"
         ],
         "pattern": "solid"
-      }
-    },
-    {
-      "id": 562025,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T12:30:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Bolton Wanderers FC",
-      "trasf": "Burnley FC",
-      "score": null,
-      "analisi": "Il Burnley si presenta con un tasso tecnico superiore e ambizioni di promozione diretta, mostrando un ottimo rendimento offensivo anche in trasferta. Il Bolton Wanderers fa della solidità casalinga il suo punto di forza, ma soffre la qualità nel palleggio delle squadre di alta classifica. I duelli chiave a centrocampo tra Erhahon e Cullen condizioneranno il ritmo della partita, con gli ospiti favoriti nel creare le occasioni migliori.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gavin Bazunu",
-            "Luca Stephenson",
-            "Eoin Toal",
-            "Ben Davies",
-            "Max Conway",
-            "Ethan Erhahon",
-            "Josh Sheehan",
-            "Ruben Rodrigues",
-            "Jayden Nelson",
-            "Ryan Hardie",
-            "John McAtee"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Max Weiss",
-            "Connor Roberts",
-            "Anel Ahmedhodzic",
-            "Louis Beyer",
-            "Lucas Pires",
-            "Josh Cullen",
-            "Reo Hatate",
-            "Marcus Edwards",
-            "Hannibal Mejbri",
-            "Jacob Bruun Larsen",
-            "Jamie Vardy"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 28,
-        "2": 47
-      },
-      "mercati_completi": {
-        "1X": 53,
-        "X2": 75,
-        "12": 72,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 24,
-        "O1.5": 76,
-        "U2.5": 46,
-        "O2.5": 54,
-        "U3.5": 72,
-        "O3.5": 28,
-        "MG1-2": 48,
-        "MG1-3": 78,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 20,
-        "1+O2.5": 16,
-        "2+O1.5": 38,
-        "2+O2.5": 30,
-        "1X+O1.5": 42,
-        "X2+O1.5": 60,
-        "1X+GG": 36,
-        "X2+GG": 46,
-        "GG+O2.5": 44,
-        "1+GG": 15,
-        "2+GG": 26,
-        "2+U3.5": 39
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ryan Hardie",
-          "ruolo": "Attaccante",
-          "prob": 24
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "John McAtee",
-          "ruolo": "Attaccante",
-          "prob": 20
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamie Vardy",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marcus Edwards",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ethan Erhahon",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo per spezzare il ritmo",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Eoin Toal",
-          "ruolo": "Difensore",
-          "motivo": "Interventi irruenti sui tagli degli attaccanti",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Hannibal Mejbri",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressing ultra-aggressivo su palla persa",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Connor Roberts",
-          "ruolo": "Difensore",
-          "motivo": "Trattenute su ripartenze avversarie",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 60,
-        "motivazione_breve": "Burnley superiore in qualità offensiva, attesa partita con almeno due reti."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#FFFFFF",
-          "#000080"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6C1D45",
-          "#99D6EA"
-        ],
-        "pattern": "half"
       }
     },
     {
@@ -471,471 +315,159 @@
       }
     },
     {
-      "id": 562030,
+      "id": 562025,
       "comp": "ELC",
       "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
+      "data": "2026-12-26T12:30:00Z",
       "stato": "SCHEDULED",
-      "casa": "Wolverhampton Wanderers FC",
-      "trasf": "Swansea City AFC",
+      "casa": "Bolton Wanderers FC",
+      "trasf": "Burnley FC",
       "score": null,
-      "analisi": "Il Wolverhampton ospita lo Swansea in un match di Championship caratterizzato da un divario tecnico a favore dei padroni di casa. La difesa ospite dovrà reggere l'urto della qualità offensiva dei Wolves, guidati da elementi di spessore. Tatticamente la gara vedrà il Wolverhampton fare la partita con il possesso palla, mentre lo Swansea punterà sulle ripartenze veloci.",
+      "analisi": "Il Burnley si presenta con un tasso tecnico superiore e ambizioni di promozione diretta, mostrando un ottimo rendimento offensivo anche in trasferta. Il Bolton Wanderers fa della solidità casalinga il suo punto di forza, ma soffre la qualità nel palleggio delle squadre di alta classifica. I duelli chiave a centrocampo tra Erhahon e Cullen condizioneranno il ritmo della partita, con gli ospiti favoriti nel creare le occasioni migliori.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "José Sá",
-            "Kieran Trippier",
-            "Toti Gomes",
-            "Yerson Mosquera",
-            "Hugo Bueno",
-            "Marshall Munetsi",
-            "Jean-Ricner Bellegarde",
-            "Boubacar Traoré",
-            "Raúl Jiménez",
-            "Adam Armstrong",
-            "Rodrigo Gomes"
+            "Gavin Bazunu",
+            "Luca Stephenson",
+            "Eoin Toal",
+            "Ben Davies",
+            "Max Conway",
+            "Ethan Erhahon",
+            "Josh Sheehan",
+            "Ruben Rodrigues",
+            "Jayden Nelson",
+            "Ryan Hardie",
+            "John McAtee"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-2-3-1",
           "undici": [
-            "Lawrence Vigouroux",
-            "Josh Key",
-            "Josh Tymon",
-            "Benjamin Cabango",
-            "Cameron Burgess",
-            "Jay Fulton",
-            "Stephen Eustáquio",
-            "Gonçalo Franco",
-            "Ronald",
-            "Ross Stewart",
-            "Adam Idah"
+            "Max Weiss",
+            "Connor Roberts",
+            "Anel Ahmedhodzic",
+            "Louis Beyer",
+            "Lucas Pires",
+            "Josh Cullen",
+            "Reo Hatate",
+            "Marcus Edwards",
+            "Hannibal Mejbri",
+            "Jacob Bruun Larsen",
+            "Jamie Vardy"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 26,
-        "2": 16
+        "1": 25,
+        "X": 28,
+        "2": 47
       },
       "mercati_completi": {
-        "1X": 84,
-        "X2": 42,
-        "12": 74,
+        "1X": 53,
+        "X2": 75,
+        "12": 72,
         "GG": 52,
         "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 62,
+        "U1.5": 24,
+        "O1.5": 76,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 48,
+        "MG1-3": 78,
         "MG2-3": 50,
-        "MG2-4": 60,
-        "MG3-5": 36,
-        "1+O1.5": 48,
-        "1+O2.5": 34,
-        "2+O1.5": 14,
-        "2+O2.5": 10,
-        "1X+O1.5": 56,
-        "X2+O1.5": 32,
-        "1X+GG": 46,
-        "X2+GG": 26,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 12,
-        "2+U3.5": 16
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Raúl Jiménez",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Adam Armstrong",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ross Stewart",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adam Idah",
-          "ruolo": "Attaccante",
-          "prob": 26
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Traoré",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi fallosi sistematici a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Toti Gomes",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti con gli attaccanti avversari",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jay Fulton",
-          "ruolo": "Centrocampista",
-          "motivo": "Necessità di fermare le transizioni offensive avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Benjamin Cabango",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante subita nel reparto arretrato",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Vittoria dei Wolves con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#FDB913",
-          "#231F20"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#12284C",
-          "white"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560708,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "TIMED",
-      "casa": "Fulham FC",
-      "trasf": "Brighton & Hove Albion FC",
-      "score": null,
-      "analisi": "Il Fulham affronta il Brighton in un match di Premier League caratterizzato da grande equilibrio tattico e qualità tecnica a centrocampo. I Cottagers fanno affidamento sulla spinta di Antonee Robinson e la vena realizzativa di Rodrigo Muniz. Il Brighton risponde con la vivacità offensiva di Kaoru Mitoma e la solidità della coppia difensiva centrale.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Bernd Leno",
-            "Kenny Tete",
-            "Joachim Andersen",
-            "Calvin Bassey",
-            "Antonee Robinson",
-            "Sander Berge",
-            "Emile Smith Rowe",
-            "Tom Cairney",
-            "Oscar Bobb",
-            "Rodrigo Muniz",
-            "Alex Iwobi"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Bart Verbruggen",
-            "Costinha",
-            "Lewis Dunk",
-            "Olivier Boscagli",
-            "Ferdi Kadıoğlu",
-            "Yankubah Minteh",
-            "Mats Wieffer",
-            "Matt O'Riley",
-            "Kaoru Mitoma",
-            "Georginio Rutter",
-            "Evan Ferguson"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 40,
-        "X": 30,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 60,
-        "12": 70,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 45,
-        "1+O2.5": 32,
-        "2+O1.5": 35,
-        "2+O2.5": 25,
-        "1X+O1.5": 52,
-        "X2+O1.5": 48,
-        "1X+GG": 42,
-        "X2+GG": 40,
-        "GG+O2.5": 45,
-        "1+GG": 25,
-        "2+GG": 22,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rodrigo Muniz",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emile Smith Rowe",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kaoru Mitoma",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evan Ferguson",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Calvin Bassey",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per fermare le ripartenze di Rutter",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sander Berge",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo su O'Riley",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lewis Dunk",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con Rodrigo Muniz",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mats Wieffer",
-          "ruolo": "Centrocampista",
-          "motivo": "Speso in chiusure fallose su Smith Rowe",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Fulham solido in casa con buon potenziale offensivo."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#FFFFFF",
-          "#000000"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0057B8",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562036,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Charlton Athletic FC",
-      "trasf": "Southampton FC",
-      "score": null,
-      "analisi": "Il Charlton Athletic affronta il Southampton in un match di Championship ricco di insidie tattiche. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità dei propri reparti. Gli ospiti, guidati dall'esperienza di James Ward-Prowse, puntano sul possesso palla e sulla qualità tecnica degli esterni offensivi per imporre il proprio gioco. Ci si attende una gara equilibrata ma con diverse occasioni da rete.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Arthur Okonkwo",
-            "Josh Edwards",
-            "Lloyd Jones",
-            "Reece Burke",
-            "Dan McNamara",
-            "Oliver Skipp",
-            "Conor Coventry",
-            "Harvey Knibbs",
-            "Karlan Ahearne-Grant",
-            "Matt Godden",
-            "Robert Apter"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Aaron Ramsdale",
-            "James Bree",
-            "Jack Stephens",
-            "Nathan Wood-Gordon",
-            "Ryan Manning",
-            "Tom Fellows",
-            "James Ward-Prowse",
-            "Flynn Downes",
-            "Samuel Edozie",
-            "Cyle Larin",
-            "Léo Scienza"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 31,
-        "X": 29,
-        "2": 40
-      },
-      "mercati_completi": {
-        "1X": 60,
-        "X2": 69,
-        "12": 71,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
         "MG2-4": 62,
-        "MG3-5": 36,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 44,
-        "2+O2.5": 31,
-        "1X+O1.5": 44,
-        "X2+O1.5": 52,
+        "MG3-5": 38,
+        "1+O1.5": 20,
+        "1+O2.5": 16,
+        "2+O1.5": 38,
+        "2+O2.5": 30,
+        "1X+O1.5": 42,
+        "X2+O1.5": 60,
         "1X+GG": 36,
-        "X2+GG": 41,
-        "GG+O2.5": 43,
-        "1+GG": 21,
-        "2+GG": 27,
+        "X2+GG": 46,
+        "GG+O2.5": 44,
+        "1+GG": 15,
+        "2+GG": 26,
         "2+U3.5": 39
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Matt Godden",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Karlan Ahearne-Grant",
+          "giocatore": "Ryan Hardie",
           "ruolo": "Attaccante",
           "prob": 24
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Cyle Larin",
+          "squadra": "casa",
+          "giocatore": "John McAtee",
           "ruolo": "Attaccante",
-          "prob": 34
+          "prob": 20
         },
         {
           "squadra": "trasferta",
-          "giocatore": "James Ward-Prowse",
+          "giocatore": "Jamie Vardy",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Edwards",
           "ruolo": "Centrocampista",
-          "prob": 22
+          "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Conor Coventry",
+          "giocatore": "Ethan Erhahon",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri sulla trequarti difensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Dan McNamara",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti con gli esterni rapidi avversari",
+          "motivo": "Falli tattici a centrocampo per spezzare il ritmo",
           "prob": 35
         },
         {
+          "squadra": "casa",
+          "giocatore": "Eoin Toal",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sui tagli degli attaccanti",
+          "prob": 30
+        },
+        {
           "squadra": "trasferta",
-          "giocatore": "Flynn Downes",
+          "giocatore": "Hannibal Mejbri",
           "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze",
+          "motivo": "Pressing ultra-aggressivo su palla persa",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jack Stephens",
+          "giocatore": "Connor Roberts",
           "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi sui palloni alti",
+          "motivo": "Trattenute su ripartenze avversarie",
           "prob": 32
         }
       ],
       "pronostico_principale": {
         "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Southampton favorito ma partita aperta con almeno due reti complessive."
+        "probabilita": 60,
+        "motivazione_breve": "Burnley superiore in qualità offensiva, attesa partita con almeno due reti."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#E20613",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#000080"
         ],
         "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#D71920",
-          "#FFFFFF"
+          "#6C1D45",
+          "#99D6EA"
         ],
-        "pattern": "vertical"
+        "pattern": "half"
       }
     },
     {
@@ -1563,214 +1095,370 @@
       }
     },
     {
-      "id": 562035,
+      "id": 562030,
       "comp": "ELC",
       "compNome": "Championship",
       "data": "2026-12-26T15:00:00Z",
       "stato": "SCHEDULED",
-      "casa": "Preston North End FC",
-      "trasf": "Derby County FC",
+      "casa": "Wolverhampton Wanderers FC",
+      "trasf": "Swansea City AFC",
       "score": null,
-      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "analisi": "Il Wolverhampton ospita lo Swansea in un match di Championship caratterizzato da un divario tecnico a favore dei padroni di casa. La difesa ospite dovrà reggere l'urto della qualità offensiva dei Wolves, guidati da elementi di spessore. Tatticamente la gara vedrà il Wolverhampton fare la partita con il possesso palla, mentre lo Swansea punterà sulle ripartenze veloci.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Daniel Iversen",
-            "Brad Potts",
-            "Liam Lindsay",
-            "Andrew Hughes",
-            "Thierry Small",
-            "Alistair McCann",
-            "Léo Leroy",
-            "Alfie Devine",
-            "Callum Lang",
-            "Delano Burgzorg",
-            "Odel Offiah"
+            "José Sá",
+            "Kieran Trippier",
+            "Toti Gomes",
+            "Yerson Mosquera",
+            "Hugo Bueno",
+            "Marshall Munetsi",
+            "Jean-Ricner Bellegarde",
+            "Boubacar Traoré",
+            "Raúl Jiménez",
+            "Adam Armstrong",
+            "Rodrigo Gomes"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Jacob Widell Zetterström",
-            "Ryan Nyambe",
-            "Eiran Cashin",
-            "Matt Clarke",
-            "Craig Forsyth",
-            "Joe Ward",
-            "Alex Mowatt",
-            "David Ozoh",
-            "Corey Blackett-Taylor",
-            "Samuel Szmodics",
-            "Carlton Morris"
+            "Lawrence Vigouroux",
+            "Josh Key",
+            "Josh Tymon",
+            "Benjamin Cabango",
+            "Cameron Burgess",
+            "Jay Fulton",
+            "Stephen Eustáquio",
+            "Gonçalo Franco",
+            "Ronald",
+            "Ross Stewart",
+            "Adam Idah"
           ]
         }
       },
       "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
+        "1": 58,
+        "X": 26,
+        "2": 16
       },
       "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
+        "1X": 84,
+        "X2": 42,
+        "12": 74,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
         "O1.5": 68,
         "U2.5": 54,
         "O2.5": 46,
-        "U3.5": 76,
-        "O3.5": 24,
-        "MG1-2": 45,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 63,
-        "MG3-5": 38,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 36,
+        "1+O1.5": 48,
+        "1+O2.5": 34,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 56,
+        "X2+O1.5": 32,
+        "1X+GG": 46,
+        "X2+GG": 26,
         "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 26
+        "1+GG": 24,
+        "2+GG": 12,
+        "2+U3.5": 16
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Callum Lang",
+          "giocatore": "Raúl Jiménez",
           "ruolo": "Attaccante",
-          "prob": 32
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Delano Burgzorg",
+          "giocatore": "Adam Armstrong",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Carlton Morris",
+          "giocatore": "Ross Stewart",
           "ruolo": "Attaccante",
           "prob": 30
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Samuel Szmodics",
-          "ruolo": "Centrocampista",
-          "prob": 25
+          "giocatore": "Adam Idah",
+          "ruolo": "Attaccante",
+          "prob": 26
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Liam Lindsay",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alistair McCann",
+          "giocatore": "Boubacar Traoré",
           "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze veloci",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "David Ozoh",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti vigorosi a centrocampo",
+          "motivo": "Interventi fallosi sistematici a centrocampo",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Craig Forsyth",
+          "squadra": "casa",
+          "giocatore": "Toti Gomes",
           "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "motivo": "Duelli fisici ripetuti con gli attaccanti avversari",
           "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jay Fulton",
+          "ruolo": "Centrocampista",
+          "motivo": "Necessità di fermare le transizioni offensive avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Benjamin Cabango",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante subita nel reparto arretrato",
+          "prob": 36
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 35,
-        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+        "probabilita": 48,
+        "motivazione_breve": "Vittoria dei Wolves con almeno due reti complessive nel match."
       },
-      "affidabilita": 68,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#ffffff",
-          "#00539f"
+          "#FDB913",
+          "#231F20"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#ffffff",
-          "#000000"
+          "#12284C",
+          "white"
         ],
         "pattern": "solid"
       }
     },
     {
-      "id": 562031,
-      "comp": "ELC",
-      "compNome": "Championship",
+      "id": 560708,
+      "comp": "PL",
+      "compNome": "Premier League",
       "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Queens Park Rangers FC",
-      "trasf": "Bristol City FC",
+      "stato": "TIMED",
+      "casa": "Fulham FC",
+      "trasf": "Brighton & Hove Albion FC",
       "score": null,
-      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "analisi": "Il Fulham affronta il Brighton in un match di Premier League caratterizzato da grande equilibrio tattico e qualità tecnica a centrocampo. I Cottagers fanno affidamento sulla spinta di Antonee Robinson e la vena realizzativa di Rodrigo Muniz. Il Brighton risponde con la vivacità offensiva di Kaoru Mitoma e la solidità della coppia difensiva centrale.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Calum Ward",
-            "Tariq Lamptey",
-            "Jake Clarke-Salter",
-            "Jimmy Dunne",
-            "Dennis Cirkin",
-            "Nicolas Madsen",
-            "Glen Kamara",
-            "Jonathan Varane",
-            "Kwame Poku",
-            "Ilias Chair",
-            "Koki Saito"
+            "Bernd Leno",
+            "Kenny Tete",
+            "Joachim Andersen",
+            "Calvin Bassey",
+            "Antonee Robinson",
+            "Sander Berge",
+            "Emile Smith Rowe",
+            "Tom Cairney",
+            "Oscar Bobb",
+            "Rodrigo Muniz",
+            "Alex Iwobi"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Sam Tickle",
-            "George Tanner",
-            "Rob Dickie",
-            "Cameron Pring",
-            "Noah Eile",
-            "Jason Knight",
-            "Joe Williams",
-            "Scott Twine",
-            "Yu Hirakawa",
-            "Elijah Adebayo",
-            "Sam Bell"
+            "Bart Verbruggen",
+            "Costinha",
+            "Lewis Dunk",
+            "Olivier Boscagli",
+            "Ferdi Kadıoğlu",
+            "Yankubah Minteh",
+            "Mats Wieffer",
+            "Matt O'Riley",
+            "Kaoru Mitoma",
+            "Georginio Rutter",
+            "Evan Ferguson"
           ]
         }
       },
       "prob_1x2": {
-        "1": 42,
-        "X": 31,
-        "2": 27
+        "1": 40,
+        "X": 30,
+        "2": 30
       },
       "mercati_completi": {
-        "1X": 73,
-        "X2": 58,
-        "12": 69,
+        "1X": 70,
+        "X2": 60,
+        "12": 70,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 45,
+        "1+O2.5": 32,
+        "2+O1.5": 35,
+        "2+O2.5": 25,
+        "1X+O1.5": 52,
+        "X2+O1.5": 48,
+        "1X+GG": 42,
+        "X2+GG": 40,
+        "GG+O2.5": 45,
+        "1+GG": 25,
+        "2+GG": 22,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rodrigo Muniz",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Emile Smith Rowe",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kaoru Mitoma",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evan Ferguson",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Calvin Bassey",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per fermare le ripartenze di Rutter",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Sander Berge",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo su O'Riley",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lewis Dunk",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con Rodrigo Muniz",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mats Wieffer",
+          "ruolo": "Centrocampista",
+          "motivo": "Speso in chiusure fallose su Smith Rowe",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Fulham solido in casa con buon potenziale offensivo."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0057B8",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562036,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Charlton Athletic FC",
+      "trasf": "Southampton FC",
+      "score": null,
+      "analisi": "Il Charlton Athletic affronta il Southampton in un match di Championship ricco di insidie tattiche. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità dei propri reparti. Gli ospiti, guidati dall'esperienza di James Ward-Prowse, puntano sul possesso palla e sulla qualità tecnica degli esterni offensivi per imporre il proprio gioco. Ci si attende una gara equilibrata ma con diverse occasioni da rete.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Arthur Okonkwo",
+            "Josh Edwards",
+            "Lloyd Jones",
+            "Reece Burke",
+            "Dan McNamara",
+            "Oliver Skipp",
+            "Conor Coventry",
+            "Harvey Knibbs",
+            "Karlan Ahearne-Grant",
+            "Matt Godden",
+            "Robert Apter"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Aaron Ramsdale",
+            "James Bree",
+            "Jack Stephens",
+            "Nathan Wood-Gordon",
+            "Ryan Manning",
+            "Tom Fellows",
+            "James Ward-Prowse",
+            "Flynn Downes",
+            "Samuel Edozie",
+            "Cyle Larin",
+            "Léo Scienza"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 31,
+        "X": 29,
+        "2": 40
+      },
+      "mercati_completi": {
+        "1X": 60,
+        "X2": 69,
+        "12": 71,
         "GG": 53,
         "NG": 47,
         "U1.5": 33,
@@ -1779,99 +1467,99 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 44,
-        "MG1-3": 69,
+        "MG1-2": 42,
+        "MG1-3": 68,
         "MG2-3": 51,
-        "MG2-4": 64,
+        "MG2-4": 62,
         "MG3-5": 36,
-        "1+O1.5": 32,
-        "1+O2.5": 21,
-        "2+O1.5": 22,
-        "2+O2.5": 14,
-        "1X+O1.5": 49,
-        "X2+O1.5": 41,
-        "1X+GG": 39,
-        "X2+GG": 34,
-        "GG+O2.5": 41,
-        "1+GG": 23,
-        "2+GG": 16,
-        "2+U3.5": 24
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 44,
+        "2+O2.5": 31,
+        "1X+O1.5": 44,
+        "X2+O1.5": 52,
+        "1X+GG": 36,
+        "X2+GG": 41,
+        "GG+O2.5": 43,
+        "1+GG": 21,
+        "2+GG": 27,
+        "2+U3.5": 39
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ilias Chair",
-          "ruolo": "Centrocampista",
-          "prob": 26
+          "giocatore": "Matt Godden",
+          "ruolo": "Attaccante",
+          "prob": 28
         },
         {
           "squadra": "casa",
-          "giocatore": "Kwame Poku",
+          "giocatore": "Karlan Ahearne-Grant",
           "ruolo": "Attaccante",
           "prob": 24
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Elijah Adebayo",
+          "giocatore": "Cyle Larin",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 34
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Scott Twine",
+          "giocatore": "James Ward-Prowse",
           "ruolo": "Centrocampista",
-          "prob": 21
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Varane",
+          "giocatore": "Conor Coventry",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "motivo": "Interventi duri sulla trequarti difensiva",
           "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Jimmy Dunne",
+          "giocatore": "Dan McNamara",
           "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con i centravanti ospiti",
-          "prob": 34
+          "motivo": "Duelli costanti con gli esterni rapidi avversari",
+          "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Joe Williams",
+          "giocatore": "Flynn Downes",
           "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "motivo": "Falli tattici per interrompere le ripartenze",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rob Dickie",
+          "giocatore": "Jack Stephens",
           "ruolo": "Difensore",
-          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "motivo": "Contrasti vigorosi sui palloni alti",
           "prob": 32
         }
       ],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 49,
-        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Southampton favorito ma partita aperta con almeno due reti complessive."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#00539F",
-          "#FFFFFF"
-        ],
-        "pattern": "horizontal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E1000F",
+          "#E20613",
           "#FFFFFF"
         ],
         "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
@@ -2652,6 +2340,318 @@
           "#00A651"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562035,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Preston North End FC",
+      "trasf": "Derby County FC",
+      "score": null,
+      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Daniel Iversen",
+            "Brad Potts",
+            "Liam Lindsay",
+            "Andrew Hughes",
+            "Thierry Small",
+            "Alistair McCann",
+            "Léo Leroy",
+            "Alfie Devine",
+            "Callum Lang",
+            "Delano Burgzorg",
+            "Odel Offiah"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jacob Widell Zetterström",
+            "Ryan Nyambe",
+            "Eiran Cashin",
+            "Matt Clarke",
+            "Craig Forsyth",
+            "Joe Ward",
+            "Alex Mowatt",
+            "David Ozoh",
+            "Corey Blackett-Taylor",
+            "Samuel Szmodics",
+            "Carlton Morris"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Callum Lang",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Delano Burgzorg",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlton Morris",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Samuel Szmodics",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Liam Lindsay",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alistair McCann",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le ripartenze veloci",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Ozoh",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti vigorosi a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Craig Forsyth",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 35,
+        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#00539f"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffffff",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562031,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Queens Park Rangers FC",
+      "trasf": "Bristol City FC",
+      "score": null,
+      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Calum Ward",
+            "Tariq Lamptey",
+            "Jake Clarke-Salter",
+            "Jimmy Dunne",
+            "Dennis Cirkin",
+            "Nicolas Madsen",
+            "Glen Kamara",
+            "Jonathan Varane",
+            "Kwame Poku",
+            "Ilias Chair",
+            "Koki Saito"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Sam Tickle",
+            "George Tanner",
+            "Rob Dickie",
+            "Cameron Pring",
+            "Noah Eile",
+            "Jason Knight",
+            "Joe Williams",
+            "Scott Twine",
+            "Yu Hirakawa",
+            "Elijah Adebayo",
+            "Sam Bell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 44,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 36,
+        "1+O1.5": 32,
+        "1+O2.5": 21,
+        "2+O1.5": 22,
+        "2+O2.5": 14,
+        "1X+O1.5": 49,
+        "X2+O1.5": 41,
+        "1X+GG": 39,
+        "X2+GG": 34,
+        "GG+O2.5": 41,
+        "1+GG": 23,
+        "2+GG": 16,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ilias Chair",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kwame Poku",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elijah Adebayo",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Scott Twine",
+          "ruolo": "Centrocampista",
+          "prob": 21
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Varane",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jimmy Dunne",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con i centravanti ospiti",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Williams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rob Dickie",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 49,
+        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00539F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E1000F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
@@ -3281,162 +3281,6 @@
       }
     },
     {
-      "id": 562025,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T12:30:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Bolton Wanderers FC",
-      "trasf": "Burnley FC",
-      "score": null,
-      "analisi": "Il Burnley si presenta con un tasso tecnico superiore e ambizioni di promozione diretta, mostrando un ottimo rendimento offensivo anche in trasferta. Il Bolton Wanderers fa della solidità casalinga il suo punto di forza, ma soffre la qualità nel palleggio delle squadre di alta classifica. I duelli chiave a centrocampo tra Erhahon e Cullen condizioneranno il ritmo della partita, con gli ospiti favoriti nel creare le occasioni migliori.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Gavin Bazunu",
-            "Luca Stephenson",
-            "Eoin Toal",
-            "Ben Davies",
-            "Max Conway",
-            "Ethan Erhahon",
-            "Josh Sheehan",
-            "Ruben Rodrigues",
-            "Jayden Nelson",
-            "Ryan Hardie",
-            "John McAtee"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Max Weiss",
-            "Connor Roberts",
-            "Anel Ahmedhodzic",
-            "Louis Beyer",
-            "Lucas Pires",
-            "Josh Cullen",
-            "Reo Hatate",
-            "Marcus Edwards",
-            "Hannibal Mejbri",
-            "Jacob Bruun Larsen",
-            "Jamie Vardy"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 25,
-        "X": 28,
-        "2": 47
-      },
-      "mercati_completi": {
-        "1X": 53,
-        "X2": 75,
-        "12": 72,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 24,
-        "O1.5": 76,
-        "U2.5": 46,
-        "O2.5": 54,
-        "U3.5": 72,
-        "O3.5": 28,
-        "MG1-2": 48,
-        "MG1-3": 78,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 38,
-        "1+O1.5": 20,
-        "1+O2.5": 16,
-        "2+O1.5": 38,
-        "2+O2.5": 30,
-        "1X+O1.5": 42,
-        "X2+O1.5": 60,
-        "1X+GG": 36,
-        "X2+GG": 46,
-        "GG+O2.5": 44,
-        "1+GG": 15,
-        "2+GG": 26,
-        "2+U3.5": 39
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ryan Hardie",
-          "ruolo": "Attaccante",
-          "prob": 24
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "John McAtee",
-          "ruolo": "Attaccante",
-          "prob": 20
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jamie Vardy",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marcus Edwards",
-          "ruolo": "Centrocampista",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ethan Erhahon",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo per spezzare il ritmo",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Eoin Toal",
-          "ruolo": "Difensore",
-          "motivo": "Interventi irruenti sui tagli degli attaccanti",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Hannibal Mejbri",
-          "ruolo": "Centrocampista",
-          "motivo": "Pressing ultra-aggressivo su palla persa",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Connor Roberts",
-          "ruolo": "Difensore",
-          "motivo": "Trattenute su ripartenze avversarie",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "X2+O1.5",
-        "probabilita": 60,
-        "motivazione_breve": "Burnley superiore in qualità offensiva, attesa partita con almeno due reti."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#FFFFFF",
-          "#000080"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#6C1D45",
-          "#99D6EA"
-        ],
-        "pattern": "half"
-      }
-    },
-    {
       "id": 560702,
       "comp": "PL",
       "compNome": "Premier League",
@@ -3593,471 +3437,159 @@
       }
     },
     {
-      "id": 562030,
+      "id": 562025,
       "comp": "ELC",
       "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
+      "data": "2026-12-26T12:30:00Z",
       "stato": "SCHEDULED",
-      "casa": "Wolverhampton Wanderers FC",
-      "trasf": "Swansea City AFC",
+      "casa": "Bolton Wanderers FC",
+      "trasf": "Burnley FC",
       "score": null,
-      "analisi": "Il Wolverhampton ospita lo Swansea in un match di Championship caratterizzato da un divario tecnico a favore dei padroni di casa. La difesa ospite dovrà reggere l'urto della qualità offensiva dei Wolves, guidati da elementi di spessore. Tatticamente la gara vedrà il Wolverhampton fare la partita con il possesso palla, mentre lo Swansea punterà sulle ripartenze veloci.",
+      "analisi": "Il Burnley si presenta con un tasso tecnico superiore e ambizioni di promozione diretta, mostrando un ottimo rendimento offensivo anche in trasferta. Il Bolton Wanderers fa della solidità casalinga il suo punto di forza, ma soffre la qualità nel palleggio delle squadre di alta classifica. I duelli chiave a centrocampo tra Erhahon e Cullen condizioneranno il ritmo della partita, con gli ospiti favoriti nel creare le occasioni migliori.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "José Sá",
-            "Kieran Trippier",
-            "Toti Gomes",
-            "Yerson Mosquera",
-            "Hugo Bueno",
-            "Marshall Munetsi",
-            "Jean-Ricner Bellegarde",
-            "Boubacar Traoré",
-            "Raúl Jiménez",
-            "Adam Armstrong",
-            "Rodrigo Gomes"
+            "Gavin Bazunu",
+            "Luca Stephenson",
+            "Eoin Toal",
+            "Ben Davies",
+            "Max Conway",
+            "Ethan Erhahon",
+            "Josh Sheehan",
+            "Ruben Rodrigues",
+            "Jayden Nelson",
+            "Ryan Hardie",
+            "John McAtee"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-2-3-1",
           "undici": [
-            "Lawrence Vigouroux",
-            "Josh Key",
-            "Josh Tymon",
-            "Benjamin Cabango",
-            "Cameron Burgess",
-            "Jay Fulton",
-            "Stephen Eustáquio",
-            "Gonçalo Franco",
-            "Ronald",
-            "Ross Stewart",
-            "Adam Idah"
+            "Max Weiss",
+            "Connor Roberts",
+            "Anel Ahmedhodzic",
+            "Louis Beyer",
+            "Lucas Pires",
+            "Josh Cullen",
+            "Reo Hatate",
+            "Marcus Edwards",
+            "Hannibal Mejbri",
+            "Jacob Bruun Larsen",
+            "Jamie Vardy"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 26,
-        "2": 16
+        "1": 25,
+        "X": 28,
+        "2": 47
       },
       "mercati_completi": {
-        "1X": 84,
-        "X2": 42,
-        "12": 74,
+        "1X": 53,
+        "X2": 75,
+        "12": 72,
         "GG": 52,
         "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 62,
+        "U1.5": 24,
+        "O1.5": 76,
+        "U2.5": 46,
+        "O2.5": 54,
+        "U3.5": 72,
+        "O3.5": 28,
+        "MG1-2": 48,
+        "MG1-3": 78,
         "MG2-3": 50,
-        "MG2-4": 60,
-        "MG3-5": 36,
-        "1+O1.5": 48,
-        "1+O2.5": 34,
-        "2+O1.5": 14,
-        "2+O2.5": 10,
-        "1X+O1.5": 56,
-        "X2+O1.5": 32,
-        "1X+GG": 46,
-        "X2+GG": 26,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 12,
-        "2+U3.5": 16
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Raúl Jiménez",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Adam Armstrong",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Ross Stewart",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adam Idah",
-          "ruolo": "Attaccante",
-          "prob": 26
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Boubacar Traoré",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi fallosi sistematici a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Toti Gomes",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti con gli attaccanti avversari",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jay Fulton",
-          "ruolo": "Centrocampista",
-          "motivo": "Necessità di fermare le transizioni offensive avversarie",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Benjamin Cabango",
-          "ruolo": "Difensore",
-          "motivo": "Pressione costante subita nel reparto arretrato",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 48,
-        "motivazione_breve": "Vittoria dei Wolves con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#FDB913",
-          "#231F20"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#12284C",
-          "white"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560708,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "TIMED",
-      "casa": "Fulham FC",
-      "trasf": "Brighton & Hove Albion FC",
-      "score": null,
-      "analisi": "Il Fulham affronta il Brighton in un match di Premier League caratterizzato da grande equilibrio tattico e qualità tecnica a centrocampo. I Cottagers fanno affidamento sulla spinta di Antonee Robinson e la vena realizzativa di Rodrigo Muniz. Il Brighton risponde con la vivacità offensiva di Kaoru Mitoma e la solidità della coppia difensiva centrale.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Bernd Leno",
-            "Kenny Tete",
-            "Joachim Andersen",
-            "Calvin Bassey",
-            "Antonee Robinson",
-            "Sander Berge",
-            "Emile Smith Rowe",
-            "Tom Cairney",
-            "Oscar Bobb",
-            "Rodrigo Muniz",
-            "Alex Iwobi"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Bart Verbruggen",
-            "Costinha",
-            "Lewis Dunk",
-            "Olivier Boscagli",
-            "Ferdi Kadıoğlu",
-            "Yankubah Minteh",
-            "Mats Wieffer",
-            "Matt O'Riley",
-            "Kaoru Mitoma",
-            "Georginio Rutter",
-            "Evan Ferguson"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 40,
-        "X": 30,
-        "2": 30
-      },
-      "mercati_completi": {
-        "1X": 70,
-        "X2": 60,
-        "12": 70,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 35,
-        "O1.5": 65,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 70,
-        "MG2-3": 50,
-        "MG2-4": 65,
-        "MG3-5": 35,
-        "1+O1.5": 45,
-        "1+O2.5": 32,
-        "2+O1.5": 35,
-        "2+O2.5": 25,
-        "1X+O1.5": 52,
-        "X2+O1.5": 48,
-        "1X+GG": 42,
-        "X2+GG": 40,
-        "GG+O2.5": 45,
-        "1+GG": 25,
-        "2+GG": 22,
-        "2+U3.5": 28
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rodrigo Muniz",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Emile Smith Rowe",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Kaoru Mitoma",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evan Ferguson",
-          "ruolo": "Attaccante",
-          "prob": 28
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Calvin Bassey",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per fermare le ripartenze di Rutter",
-          "prob": 40
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Sander Berge",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici a centrocampo su O'Riley",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Lewis Dunk",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con Rodrigo Muniz",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mats Wieffer",
-          "ruolo": "Centrocampista",
-          "motivo": "Speso in chiusure fallose su Smith Rowe",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Fulham solido in casa con buon potenziale offensivo."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#FFFFFF",
-          "#000000"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0057B8",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562036,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Charlton Athletic FC",
-      "trasf": "Southampton FC",
-      "score": null,
-      "analisi": "Il Charlton Athletic affronta il Southampton in un match di Championship ricco di insidie tattiche. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità dei propri reparti. Gli ospiti, guidati dall'esperienza di James Ward-Prowse, puntano sul possesso palla e sulla qualità tecnica degli esterni offensivi per imporre il proprio gioco. Ci si attende una gara equilibrata ma con diverse occasioni da rete.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Arthur Okonkwo",
-            "Josh Edwards",
-            "Lloyd Jones",
-            "Reece Burke",
-            "Dan McNamara",
-            "Oliver Skipp",
-            "Conor Coventry",
-            "Harvey Knibbs",
-            "Karlan Ahearne-Grant",
-            "Matt Godden",
-            "Robert Apter"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Aaron Ramsdale",
-            "James Bree",
-            "Jack Stephens",
-            "Nathan Wood-Gordon",
-            "Ryan Manning",
-            "Tom Fellows",
-            "James Ward-Prowse",
-            "Flynn Downes",
-            "Samuel Edozie",
-            "Cyle Larin",
-            "Léo Scienza"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 31,
-        "X": 29,
-        "2": 40
-      },
-      "mercati_completi": {
-        "1X": 60,
-        "X2": 69,
-        "12": 71,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
         "MG2-4": 62,
-        "MG3-5": 36,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 44,
-        "2+O2.5": 31,
-        "1X+O1.5": 44,
-        "X2+O1.5": 52,
+        "MG3-5": 38,
+        "1+O1.5": 20,
+        "1+O2.5": 16,
+        "2+O1.5": 38,
+        "2+O2.5": 30,
+        "1X+O1.5": 42,
+        "X2+O1.5": 60,
         "1X+GG": 36,
-        "X2+GG": 41,
-        "GG+O2.5": 43,
-        "1+GG": 21,
-        "2+GG": 27,
+        "X2+GG": 46,
+        "GG+O2.5": 44,
+        "1+GG": 15,
+        "2+GG": 26,
         "2+U3.5": 39
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Matt Godden",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Karlan Ahearne-Grant",
+          "giocatore": "Ryan Hardie",
           "ruolo": "Attaccante",
           "prob": 24
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Cyle Larin",
+          "squadra": "casa",
+          "giocatore": "John McAtee",
           "ruolo": "Attaccante",
-          "prob": 34
+          "prob": 20
         },
         {
           "squadra": "trasferta",
-          "giocatore": "James Ward-Prowse",
+          "giocatore": "Jamie Vardy",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marcus Edwards",
           "ruolo": "Centrocampista",
-          "prob": 22
+          "prob": 28
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Conor Coventry",
+          "giocatore": "Ethan Erhahon",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri sulla trequarti difensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Dan McNamara",
-          "ruolo": "Difensore",
-          "motivo": "Duelli costanti con gli esterni rapidi avversari",
+          "motivo": "Falli tattici a centrocampo per spezzare il ritmo",
           "prob": 35
         },
         {
+          "squadra": "casa",
+          "giocatore": "Eoin Toal",
+          "ruolo": "Difensore",
+          "motivo": "Interventi irruenti sui tagli degli attaccanti",
+          "prob": 30
+        },
+        {
           "squadra": "trasferta",
-          "giocatore": "Flynn Downes",
+          "giocatore": "Hannibal Mejbri",
           "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze",
+          "motivo": "Pressing ultra-aggressivo su palla persa",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Jack Stephens",
+          "giocatore": "Connor Roberts",
           "ruolo": "Difensore",
-          "motivo": "Contrasti vigorosi sui palloni alti",
+          "motivo": "Trattenute su ripartenze avversarie",
           "prob": 32
         }
       ],
       "pronostico_principale": {
         "esito": "X2+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Southampton favorito ma partita aperta con almeno due reti complessive."
+        "probabilita": 60,
+        "motivazione_breve": "Burnley superiore in qualità offensiva, attesa partita con almeno due reti."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#E20613",
-          "#FFFFFF"
+          "#FFFFFF",
+          "#000080"
         ],
         "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#D71920",
-          "#FFFFFF"
+          "#6C1D45",
+          "#99D6EA"
         ],
-        "pattern": "vertical"
+        "pattern": "half"
       }
     },
     {
@@ -4685,214 +4217,370 @@
       }
     },
     {
-      "id": 562035,
+      "id": 562030,
       "comp": "ELC",
       "compNome": "Championship",
       "data": "2026-12-26T15:00:00Z",
       "stato": "SCHEDULED",
-      "casa": "Preston North End FC",
-      "trasf": "Derby County FC",
+      "casa": "Wolverhampton Wanderers FC",
+      "trasf": "Swansea City AFC",
       "score": null,
-      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "analisi": "Il Wolverhampton ospita lo Swansea in un match di Championship caratterizzato da un divario tecnico a favore dei padroni di casa. La difesa ospite dovrà reggere l'urto della qualità offensiva dei Wolves, guidati da elementi di spessore. Tatticamente la gara vedrà il Wolverhampton fare la partita con il possesso palla, mentre lo Swansea punterà sulle ripartenze veloci.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Daniel Iversen",
-            "Brad Potts",
-            "Liam Lindsay",
-            "Andrew Hughes",
-            "Thierry Small",
-            "Alistair McCann",
-            "Léo Leroy",
-            "Alfie Devine",
-            "Callum Lang",
-            "Delano Burgzorg",
-            "Odel Offiah"
+            "José Sá",
+            "Kieran Trippier",
+            "Toti Gomes",
+            "Yerson Mosquera",
+            "Hugo Bueno",
+            "Marshall Munetsi",
+            "Jean-Ricner Bellegarde",
+            "Boubacar Traoré",
+            "Raúl Jiménez",
+            "Adam Armstrong",
+            "Rodrigo Gomes"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Jacob Widell Zetterström",
-            "Ryan Nyambe",
-            "Eiran Cashin",
-            "Matt Clarke",
-            "Craig Forsyth",
-            "Joe Ward",
-            "Alex Mowatt",
-            "David Ozoh",
-            "Corey Blackett-Taylor",
-            "Samuel Szmodics",
-            "Carlton Morris"
+            "Lawrence Vigouroux",
+            "Josh Key",
+            "Josh Tymon",
+            "Benjamin Cabango",
+            "Cameron Burgess",
+            "Jay Fulton",
+            "Stephen Eustáquio",
+            "Gonçalo Franco",
+            "Ronald",
+            "Ross Stewart",
+            "Adam Idah"
           ]
         }
       },
       "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
+        "1": 58,
+        "X": 26,
+        "2": 16
       },
       "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
+        "1X": 84,
+        "X2": 42,
+        "12": 74,
         "GG": 52,
         "NG": 48,
         "U1.5": 32,
         "O1.5": 68,
         "U2.5": 54,
         "O2.5": 46,
-        "U3.5": 76,
-        "O3.5": 24,
-        "MG1-2": 45,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 63,
-        "MG3-5": 38,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 62,
+        "MG2-3": 50,
+        "MG2-4": 60,
+        "MG3-5": 36,
+        "1+O1.5": 48,
+        "1+O2.5": 34,
+        "2+O1.5": 14,
+        "2+O2.5": 10,
+        "1X+O1.5": 56,
+        "X2+O1.5": 32,
+        "1X+GG": 46,
+        "X2+GG": 26,
         "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 26
+        "1+GG": 24,
+        "2+GG": 12,
+        "2+U3.5": 16
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Callum Lang",
+          "giocatore": "Raúl Jiménez",
           "ruolo": "Attaccante",
-          "prob": 32
+          "prob": 42
         },
         {
           "squadra": "casa",
-          "giocatore": "Delano Burgzorg",
+          "giocatore": "Adam Armstrong",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 38
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Carlton Morris",
+          "giocatore": "Ross Stewart",
           "ruolo": "Attaccante",
           "prob": 30
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Samuel Szmodics",
-          "ruolo": "Centrocampista",
-          "prob": 25
+          "giocatore": "Adam Idah",
+          "ruolo": "Attaccante",
+          "prob": 26
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Liam Lindsay",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alistair McCann",
+          "giocatore": "Boubacar Traoré",
           "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze veloci",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "David Ozoh",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti vigorosi a centrocampo",
+          "motivo": "Interventi fallosi sistematici a centrocampo",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Craig Forsyth",
+          "squadra": "casa",
+          "giocatore": "Toti Gomes",
           "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "motivo": "Duelli fisici ripetuti con gli attaccanti avversari",
           "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jay Fulton",
+          "ruolo": "Centrocampista",
+          "motivo": "Necessità di fermare le transizioni offensive avversarie",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Benjamin Cabango",
+          "ruolo": "Difensore",
+          "motivo": "Pressione costante subita nel reparto arretrato",
+          "prob": 36
         }
       ],
       "pronostico_principale": {
         "esito": "1+O1.5",
-        "probabilita": 35,
-        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+        "probabilita": 48,
+        "motivazione_breve": "Vittoria dei Wolves con almeno due reti complessive nel match."
       },
-      "affidabilita": 68,
+      "affidabilita": 78,
       "stemma_casa": {
         "colori": [
-          "#ffffff",
-          "#00539f"
+          "#FDB913",
+          "#231F20"
         ],
-        "pattern": "vertical"
+        "pattern": "solid"
       },
       "stemma_trasf": {
         "colori": [
-          "#ffffff",
-          "#000000"
+          "#12284C",
+          "white"
         ],
         "pattern": "solid"
       }
     },
     {
-      "id": 562031,
-      "comp": "ELC",
-      "compNome": "Championship",
+      "id": 560708,
+      "comp": "PL",
+      "compNome": "Premier League",
       "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Queens Park Rangers FC",
-      "trasf": "Bristol City FC",
+      "stato": "TIMED",
+      "casa": "Fulham FC",
+      "trasf": "Brighton & Hove Albion FC",
       "score": null,
-      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "analisi": "Il Fulham affronta il Brighton in un match di Premier League caratterizzato da grande equilibrio tattico e qualità tecnica a centrocampo. I Cottagers fanno affidamento sulla spinta di Antonee Robinson e la vena realizzativa di Rodrigo Muniz. Il Brighton risponde con la vivacità offensiva di Kaoru Mitoma e la solidità della coppia difensiva centrale.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Calum Ward",
-            "Tariq Lamptey",
-            "Jake Clarke-Salter",
-            "Jimmy Dunne",
-            "Dennis Cirkin",
-            "Nicolas Madsen",
-            "Glen Kamara",
-            "Jonathan Varane",
-            "Kwame Poku",
-            "Ilias Chair",
-            "Koki Saito"
+            "Bernd Leno",
+            "Kenny Tete",
+            "Joachim Andersen",
+            "Calvin Bassey",
+            "Antonee Robinson",
+            "Sander Berge",
+            "Emile Smith Rowe",
+            "Tom Cairney",
+            "Oscar Bobb",
+            "Rodrigo Muniz",
+            "Alex Iwobi"
           ]
         },
         "trasferta": {
           "modulo": "4-4-2",
           "undici": [
-            "Sam Tickle",
-            "George Tanner",
-            "Rob Dickie",
-            "Cameron Pring",
-            "Noah Eile",
-            "Jason Knight",
-            "Joe Williams",
-            "Scott Twine",
-            "Yu Hirakawa",
-            "Elijah Adebayo",
-            "Sam Bell"
+            "Bart Verbruggen",
+            "Costinha",
+            "Lewis Dunk",
+            "Olivier Boscagli",
+            "Ferdi Kadıoğlu",
+            "Yankubah Minteh",
+            "Mats Wieffer",
+            "Matt O'Riley",
+            "Kaoru Mitoma",
+            "Georginio Rutter",
+            "Evan Ferguson"
           ]
         }
       },
       "prob_1x2": {
-        "1": 42,
-        "X": 31,
-        "2": 27
+        "1": 40,
+        "X": 30,
+        "2": 30
       },
       "mercati_completi": {
-        "1X": 73,
-        "X2": 58,
-        "12": 69,
+        "1X": 70,
+        "X2": 60,
+        "12": 70,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 35,
+        "O1.5": 65,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 70,
+        "MG2-3": 50,
+        "MG2-4": 65,
+        "MG3-5": 35,
+        "1+O1.5": 45,
+        "1+O2.5": 32,
+        "2+O1.5": 35,
+        "2+O2.5": 25,
+        "1X+O1.5": 52,
+        "X2+O1.5": 48,
+        "1X+GG": 42,
+        "X2+GG": 40,
+        "GG+O2.5": 45,
+        "1+GG": 25,
+        "2+GG": 22,
+        "2+U3.5": 28
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rodrigo Muniz",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Emile Smith Rowe",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Kaoru Mitoma",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evan Ferguson",
+          "ruolo": "Attaccante",
+          "prob": 28
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Calvin Bassey",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per fermare le ripartenze di Rutter",
+          "prob": 40
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Sander Berge",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici a centrocampo su O'Riley",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Lewis Dunk",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con Rodrigo Muniz",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mats Wieffer",
+          "ruolo": "Centrocampista",
+          "motivo": "Speso in chiusure fallose su Smith Rowe",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Fulham solido in casa con buon potenziale offensivo."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0057B8",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562036,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Charlton Athletic FC",
+      "trasf": "Southampton FC",
+      "score": null,
+      "analisi": "Il Charlton Athletic affronta il Southampton in un match di Championship ricco di insidie tattiche. I padroni di casa cercano punti salvezza sfruttando il fattore campo e la fisicità dei propri reparti. Gli ospiti, guidati dall'esperienza di James Ward-Prowse, puntano sul possesso palla e sulla qualità tecnica degli esterni offensivi per imporre il proprio gioco. Ci si attende una gara equilibrata ma con diverse occasioni da rete.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Arthur Okonkwo",
+            "Josh Edwards",
+            "Lloyd Jones",
+            "Reece Burke",
+            "Dan McNamara",
+            "Oliver Skipp",
+            "Conor Coventry",
+            "Harvey Knibbs",
+            "Karlan Ahearne-Grant",
+            "Matt Godden",
+            "Robert Apter"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Aaron Ramsdale",
+            "James Bree",
+            "Jack Stephens",
+            "Nathan Wood-Gordon",
+            "Ryan Manning",
+            "Tom Fellows",
+            "James Ward-Prowse",
+            "Flynn Downes",
+            "Samuel Edozie",
+            "Cyle Larin",
+            "Léo Scienza"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 31,
+        "X": 29,
+        "2": 40
+      },
+      "mercati_completi": {
+        "1X": 60,
+        "X2": 69,
+        "12": 71,
         "GG": 53,
         "NG": 47,
         "U1.5": 33,
@@ -4901,99 +4589,99 @@
         "O2.5": 46,
         "U3.5": 78,
         "O3.5": 22,
-        "MG1-2": 44,
-        "MG1-3": 69,
+        "MG1-2": 42,
+        "MG1-3": 68,
         "MG2-3": 51,
-        "MG2-4": 64,
+        "MG2-4": 62,
         "MG3-5": 36,
-        "1+O1.5": 32,
-        "1+O2.5": 21,
-        "2+O1.5": 22,
-        "2+O2.5": 14,
-        "1X+O1.5": 49,
-        "X2+O1.5": 41,
-        "1X+GG": 39,
-        "X2+GG": 34,
-        "GG+O2.5": 41,
-        "1+GG": 23,
-        "2+GG": 16,
-        "2+U3.5": 24
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 44,
+        "2+O2.5": 31,
+        "1X+O1.5": 44,
+        "X2+O1.5": 52,
+        "1X+GG": 36,
+        "X2+GG": 41,
+        "GG+O2.5": 43,
+        "1+GG": 21,
+        "2+GG": 27,
+        "2+U3.5": 39
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Ilias Chair",
-          "ruolo": "Centrocampista",
-          "prob": 26
+          "giocatore": "Matt Godden",
+          "ruolo": "Attaccante",
+          "prob": 28
         },
         {
           "squadra": "casa",
-          "giocatore": "Kwame Poku",
+          "giocatore": "Karlan Ahearne-Grant",
           "ruolo": "Attaccante",
           "prob": 24
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Elijah Adebayo",
+          "giocatore": "Cyle Larin",
           "ruolo": "Attaccante",
-          "prob": 28
+          "prob": 34
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Scott Twine",
+          "giocatore": "James Ward-Prowse",
           "ruolo": "Centrocampista",
-          "prob": 21
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Varane",
+          "giocatore": "Conor Coventry",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "motivo": "Interventi duri sulla trequarti difensiva",
           "prob": 38
         },
         {
           "squadra": "casa",
-          "giocatore": "Jimmy Dunne",
+          "giocatore": "Dan McNamara",
           "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con i centravanti ospiti",
-          "prob": 34
+          "motivo": "Duelli costanti con gli esterni rapidi avversari",
+          "prob": 35
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Joe Williams",
+          "giocatore": "Flynn Downes",
           "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "motivo": "Falli tattici per interrompere le ripartenze",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rob Dickie",
+          "giocatore": "Jack Stephens",
           "ruolo": "Difensore",
-          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "motivo": "Contrasti vigorosi sui palloni alti",
           "prob": 32
         }
       ],
       "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 49,
-        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+        "esito": "X2+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Southampton favorito ma partita aperta con almeno due reti complessive."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#00539F",
-          "#FFFFFF"
-        ],
-        "pattern": "horizontal"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E1000F",
+          "#E20613",
           "#FFFFFF"
         ],
         "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D71920",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
       }
     },
     {
@@ -5774,6 +5462,318 @@
           "#00A651"
         ],
         "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562035,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Preston North End FC",
+      "trasf": "Derby County FC",
+      "score": null,
+      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Daniel Iversen",
+            "Brad Potts",
+            "Liam Lindsay",
+            "Andrew Hughes",
+            "Thierry Small",
+            "Alistair McCann",
+            "Léo Leroy",
+            "Alfie Devine",
+            "Callum Lang",
+            "Delano Burgzorg",
+            "Odel Offiah"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jacob Widell Zetterström",
+            "Ryan Nyambe",
+            "Eiran Cashin",
+            "Matt Clarke",
+            "Craig Forsyth",
+            "Joe Ward",
+            "Alex Mowatt",
+            "David Ozoh",
+            "Corey Blackett-Taylor",
+            "Samuel Szmodics",
+            "Carlton Morris"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Callum Lang",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Delano Burgzorg",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlton Morris",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Samuel Szmodics",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Liam Lindsay",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alistair McCann",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le ripartenze veloci",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Ozoh",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti vigorosi a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Craig Forsyth",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 35,
+        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#00539f"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffffff",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562031,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Queens Park Rangers FC",
+      "trasf": "Bristol City FC",
+      "score": null,
+      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Calum Ward",
+            "Tariq Lamptey",
+            "Jake Clarke-Salter",
+            "Jimmy Dunne",
+            "Dennis Cirkin",
+            "Nicolas Madsen",
+            "Glen Kamara",
+            "Jonathan Varane",
+            "Kwame Poku",
+            "Ilias Chair",
+            "Koki Saito"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Sam Tickle",
+            "George Tanner",
+            "Rob Dickie",
+            "Cameron Pring",
+            "Noah Eile",
+            "Jason Knight",
+            "Joe Williams",
+            "Scott Twine",
+            "Yu Hirakawa",
+            "Elijah Adebayo",
+            "Sam Bell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 44,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 36,
+        "1+O1.5": 32,
+        "1+O2.5": 21,
+        "2+O1.5": 22,
+        "2+O2.5": 14,
+        "1X+O1.5": 49,
+        "X2+O1.5": 41,
+        "1X+GG": 39,
+        "X2+GG": 34,
+        "GG+O2.5": 41,
+        "1+GG": 23,
+        "2+GG": 16,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ilias Chair",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kwame Poku",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elijah Adebayo",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Scott Twine",
+          "ruolo": "Centrocampista",
+          "prob": 21
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Varane",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jimmy Dunne",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con i centravanti ospiti",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Williams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rob Dickie",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 49,
+        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00539F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E1000F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
       }
     },
     {
