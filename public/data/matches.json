@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:48:46.571047+00:00",
-  "aggiornato": "2026-12-25T02:48:46.571047+00:00",
+  "updated_at": "2026-12-25T14:35:20.212835+00:00",
+  "aggiornato": "2026-12-25T14:35:20.212835+00:00",
   "matches": [
     {
       "id": 562025,
@@ -156,162 +156,6 @@
           "#99D6EA"
         ],
         "pattern": "half"
-      }
-    },
-    {
-      "id": 562026,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T12:30:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Sheffield United FC",
-      "trasf": "Middlesbrough FC",
-      "score": null,
-      "analisi": "Lo Sheffield United arriva a questa sfida di Boxing Day con una rosa di alto livello per la Championship, puntando sulla solidità difensiva di Tanganga e l'esperienza di Kalvin Phillips a centrocampo. Il Middlesbrough di Michael Carrick predilige un calcio propositivo ma potrebbe soffrire la fisicità dei padroni di casa e la vena realizzativa di Brereton e Bamford. Ci si aspetta una partita intensa a Bramall Lane, dove il fattore campo e la profondità della panchina dei Blades potrebbero fare la differenza nel secondo tempo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Michael Cooper",
-            "Matt Doherty",
-            "Japhet Tanganga",
-            "Mark McGuinness",
-            "Harrison Burrows",
-            "Kalvin Phillips",
-            "Joe Rothwell",
-            "Ollie Arblaster",
-            "Tahith Chong",
-            "Patrick Bamford",
-            "Ben Brereton"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Jon McLaughlin",
-            "Luke Ayling",
-            "George Edmundson",
-            "Alfie Jones",
-            "Neto Borges",
-            "Aidan Morris",
-            "Connor Barron",
-            "Riley McGree",
-            "Rokas Pukštas",
-            "Jeremy Sarmiento",
-            "Tommy Conway"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 48,
-        "X": 28,
-        "2": 24
-      },
-      "mercati_completi": {
-        "1X": 76,
-        "X2": 52,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 58,
-        "MG3-5": 35,
-        "1+O1.5": 58,
-        "1+O2.5": 42,
-        "2+O1.5": 32,
-        "2+O2.5": 22,
-        "1X+O1.5": 65,
-        "X2+O1.5": 48,
-        "1X+GG": 55,
-        "X2+GG": 48,
-        "GG+O2.5": 50,
-        "1+GG": 40,
-        "2+GG": 35,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Brereton",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Patrick Bamford",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tommy Conway",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riley McGree",
-          "ruolo": "Centrocampista",
-          "prob": 22
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Kalvin Phillips",
-          "ruolo": "Centrocampista",
-          "motivo": "Interruzione contropiede",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Hamza Choudhury",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento falloso",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Luke Ayling",
-          "ruolo": "Difensore",
-          "motivo": "Proteste",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Aidan Morris",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Lo Sheffield United è favorito in casa e ha un attacco molto prolifico."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#EE2737",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E21B23",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
       }
     },
     {
@@ -471,624 +315,156 @@
       }
     },
     {
-      "id": 562029,
+      "id": 562026,
       "comp": "ELC",
       "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
+      "data": "2026-12-26T12:30:00Z",
       "stato": "SCHEDULED",
-      "casa": "West Ham United FC",
-      "trasf": "Norwich City FC",
+      "casa": "Sheffield United FC",
+      "trasf": "Middlesbrough FC",
       "score": null,
-      "analisi": "Il West Ham United ospita il Norwich City in un match di Championship ad alta intensità nel Boxing Day. Gli Hammers sfruttano il fattore campo e la qualità superiore della rosa, guidata da elementi offensivi di categoria superiore. Il Norwich proverà a contenere la spinta avversaria affidandosi alle ripartenze e a una compatta fase difensiva. I duelli chiave si svilupperanno a centrocampo, dove la fisicità di Souček potrebbe fare la differenza.",
+      "analisi": "Lo Sheffield United arriva a questa sfida di Boxing Day con una rosa di alto livello per la Championship, puntando sulla solidità difensiva di Tanganga e l'esperienza di Kalvin Phillips a centrocampo. Il Middlesbrough di Michael Carrick predilige un calcio propositivo ma potrebbe soffrire la fisicità dei padroni di casa e la vena realizzativa di Brereton e Bamford. Ci si aspetta una partita intensa a Bramall Lane, dove il fattore campo e la profondità della panchina dei Blades potrebbero fare la differenza nel secondo tempo.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Alphonse Aréola",
-            "Kyle Walker-Peters",
-            "Konstantinos Mavropanos",
-            "Max Kilman",
-            "Adama Boiro",
-            "Edson Álvarez",
-            "Tomáš Souček",
-            "Arne Engels",
-            "Jarrod Bowen",
-            "Valentín Castellanos",
-            "Manor Solomon"
+            "Michael Cooper",
+            "Matt Doherty",
+            "Japhet Tanganga",
+            "Mark McGuinness",
+            "Harrison Burrows",
+            "Kalvin Phillips",
+            "Joe Rothwell",
+            "Ollie Arblaster",
+            "Tahith Chong",
+            "Patrick Bamford",
+            "Ben Brereton"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-2-3-1",
           "undici": [
-            "Daniel Grimshaw",
-            "Jack Stacey",
-            "Harry Darling",
-            "José Cordoba",
-            "Benjamin Chrisene",
-            "Anthony Musaba",
-            "Sam Field",
-            "Kenny McLean",
-            "Anis Ben Slimane",
-            "Oscar Schwartau",
-            "Mohamed Toure"
+            "Jon McLaughlin",
+            "Luke Ayling",
+            "George Edmundson",
+            "Alfie Jones",
+            "Neto Borges",
+            "Aidan Morris",
+            "Connor Barron",
+            "Riley McGree",
+            "Rokas Pukštas",
+            "Jeremy Sarmiento",
+            "Tommy Conway"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
+        "1": 48,
+        "X": 28,
+        "2": 24
       },
       "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 51,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 52,
-        "1+O2.5": 38,
-        "2+O1.5": 16,
-        "2+O2.5": 11,
-        "1X+O1.5": 64,
-        "X2+O1.5": 35,
-        "1X+GG": 44,
-        "X2+GG": 28,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 10,
-        "2+U3.5": 17
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Jarrod Bowen",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Valentín Castellanos",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mohamed Toure",
-          "ruolo": "Attaccante",
-          "prob": 24
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Anis Ben Slimane",
-          "ruolo": "Centrocampista",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Edson Álvarez",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri a protezione della difesa",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Tomáš Souček",
-          "ruolo": "Centrocampista",
-          "motivo": "Duelli aerei ripetuti a centrocampo",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Field",
-          "ruolo": "Centrocampista",
-          "motivo": "Costretto a falli tattici per fermare le ripartenze",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Stacey",
-          "ruolo": "Difensore",
-          "motivo": "In difficoltà nell'uno contro uno sulle fasce",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Il West Ham è favorito in casa e ha le qualità per vincere segnando almeno due gol."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#7A263A",
-          "#1BB1E7"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFF200",
-          "#00A651"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562035,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Preston North End FC",
-      "trasf": "Derby County FC",
-      "score": null,
-      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Daniel Iversen",
-            "Brad Potts",
-            "Liam Lindsay",
-            "Andrew Hughes",
-            "Thierry Small",
-            "Alistair McCann",
-            "Léo Leroy",
-            "Alfie Devine",
-            "Callum Lang",
-            "Delano Burgzorg",
-            "Odel Offiah"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jacob Widell Zetterström",
-            "Ryan Nyambe",
-            "Eiran Cashin",
-            "Matt Clarke",
-            "Craig Forsyth",
-            "Joe Ward",
-            "Alex Mowatt",
-            "David Ozoh",
-            "Corey Blackett-Taylor",
-            "Samuel Szmodics",
-            "Carlton Morris"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 76,
-        "O3.5": 24,
-        "MG1-2": 45,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 63,
-        "MG3-5": 38,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Callum Lang",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Delano Burgzorg",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlton Morris",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Samuel Szmodics",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Liam Lindsay",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alistair McCann",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze veloci",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "David Ozoh",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti vigorosi a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Craig Forsyth",
-          "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 35,
-        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
-      },
-      "affidabilita": 68,
-      "stemma_casa": {
-        "colori": [
-          "#ffffff",
-          "#00539f"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#ffffff",
-          "#000000"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560709,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "TIMED",
-      "casa": "Tottenham Hotspur FC",
-      "trasf": "AFC Bournemouth",
-      "score": null,
-      "analisi": "Il Tottenham affronta il Bournemouth in un Boxing Day di Premier League ad alto ritmo e intensità. Gli Spurs sfruttano il fattore campo e la qualità di trequarti con Maddison e Kulusevski, mentre i Cherries rispondono con un 4-4-2 compatto basato sulle ripartenze di Kluivert ed Evanilson. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Antonín Kinšký",
-            "Pedro Porro",
-            "Tosin Adarabioyo",
-            "Mickey van de Ven",
-            "Destiny Udogie",
-            "Rodrigo Bentancur",
-            "Sandro Tonali",
-            "James Maddison",
-            "Mohammed Kudus",
-            "Dominic Solanke",
-            "Dejan Kulusevski"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Đorđe Petrović",
-            "Adam Smith",
-            "Antonio Silva",
-            "Marcos Senesi",
-            "Adrien Truffert",
-            "Justin Kluivert",
-            "Tyler Adams",
-            "Alex Scott",
-            "Marcus Tavernier",
-            "Evanilson",
-            "Amine Adli"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 54,
-        "X": 26,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 46,
-        "12": 74,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 33,
-        "O1.5": 67,
+        "1X": 76,
+        "X2": 52,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 30,
+        "O1.5": 70,
         "U2.5": 52,
         "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 45,
-        "1+O2.5": 34,
-        "2+O1.5": 18,
-        "2+O2.5": 14,
-        "1X+O1.5": 58,
-        "X2+O1.5": 36,
-        "1X+GG": 46,
-        "X2+GG": 30,
-        "GG+O2.5": 42,
-        "1+GG": 28,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 58,
+        "1+O2.5": 42,
+        "2+O1.5": 32,
+        "2+O2.5": 22,
+        "1X+O1.5": 65,
+        "X2+O1.5": 48,
+        "1X+GG": 55,
+        "X2+GG": 48,
+        "GG+O2.5": 50,
+        "1+GG": 40,
+        "2+GG": 35,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Dominic Solanke",
+          "giocatore": "Ben Brereton",
           "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mohammed Kudus",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evanilson",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Justin Kluivert",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rodrigo Bentancur",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri sulla trequarti difensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Destiny Udogie",
-          "ruolo": "Difensore",
-          "motivo": "Duelli veloci in fascia con gli esterni avversari",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Tyler Adams",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le transizioni",
-          "prob": 41
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adam Smith",
-          "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere le avanzate laterali",
-          "prob": 37
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 45,
-        "motivazione_breve": "Tottenham favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#132257",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DA291C",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562031,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Queens Park Rangers FC",
-      "trasf": "Bristol City FC",
-      "score": null,
-      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Calum Ward",
-            "Tariq Lamptey",
-            "Jake Clarke-Salter",
-            "Jimmy Dunne",
-            "Dennis Cirkin",
-            "Nicolas Madsen",
-            "Glen Kamara",
-            "Jonathan Varane",
-            "Kwame Poku",
-            "Ilias Chair",
-            "Koki Saito"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Sam Tickle",
-            "George Tanner",
-            "Rob Dickie",
-            "Cameron Pring",
-            "Noah Eile",
-            "Jason Knight",
-            "Joe Williams",
-            "Scott Twine",
-            "Yu Hirakawa",
-            "Elijah Adebayo",
-            "Sam Bell"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 31,
-        "2": 27
-      },
-      "mercati_completi": {
-        "1X": 73,
-        "X2": 58,
-        "12": 69,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 44,
-        "MG1-3": 69,
-        "MG2-3": 51,
-        "MG2-4": 64,
-        "MG3-5": 36,
-        "1+O1.5": 32,
-        "1+O2.5": 21,
-        "2+O1.5": 22,
-        "2+O2.5": 14,
-        "1X+O1.5": 49,
-        "X2+O1.5": 41,
-        "1X+GG": 39,
-        "X2+GG": 34,
-        "GG+O2.5": 41,
-        "1+GG": 23,
-        "2+GG": 16,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
           "squadra": "casa",
-          "giocatore": "Ilias Chair",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kwame Poku",
+          "giocatore": "Patrick Bamford",
           "ruolo": "Attaccante",
-          "prob": 24
+          "prob": 30
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Elijah Adebayo",
+          "giocatore": "Tommy Conway",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Scott Twine",
+          "giocatore": "Riley McGree",
           "ruolo": "Centrocampista",
-          "prob": 21
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Varane",
+          "giocatore": "Kalvin Phillips",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
-          "prob": 38
+          "motivo": "Interruzione contropiede",
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Jimmy Dunne",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con i centravanti ospiti",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Williams",
+          "giocatore": "Hamza Choudhury",
           "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "motivo": "Intervento falloso",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rob Dickie",
+          "giocatore": "Luke Ayling",
           "ruolo": "Difensore",
-          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "motivo": "Proteste",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aidan Morris",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico",
           "prob": 32
         }
       ],
       "pronostico_principale": {
         "esito": "1X+O1.5",
-        "probabilita": 49,
-        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+        "probabilita": 65,
+        "motivazione_breve": "Lo Sheffield United è favorito in casa e ha un attacco molto prolifico."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#00539F",
+          "#EE2737",
           "#FFFFFF"
         ],
-        "pattern": "horizontal"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#E1000F",
+          "#E21B23",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -1719,6 +1095,942 @@
       }
     },
     {
+      "id": 562029,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "West Ham United FC",
+      "trasf": "Norwich City FC",
+      "score": null,
+      "analisi": "Il West Ham United ospita il Norwich City in un match di Championship ad alta intensità nel Boxing Day. Gli Hammers sfruttano il fattore campo e la qualità superiore della rosa, guidata da elementi offensivi di categoria superiore. Il Norwich proverà a contenere la spinta avversaria affidandosi alle ripartenze e a una compatta fase difensiva. I duelli chiave si svilupperanno a centrocampo, dove la fisicità di Souček potrebbe fare la differenza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alphonse Aréola",
+            "Kyle Walker-Peters",
+            "Konstantinos Mavropanos",
+            "Max Kilman",
+            "Adama Boiro",
+            "Edson Álvarez",
+            "Tomáš Souček",
+            "Arne Engels",
+            "Jarrod Bowen",
+            "Valentín Castellanos",
+            "Manor Solomon"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Daniel Grimshaw",
+            "Jack Stacey",
+            "Harry Darling",
+            "José Cordoba",
+            "Benjamin Chrisene",
+            "Anthony Musaba",
+            "Sam Field",
+            "Kenny McLean",
+            "Anis Ben Slimane",
+            "Oscar Schwartau",
+            "Mohamed Toure"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 51,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 52,
+        "1+O2.5": 38,
+        "2+O1.5": 16,
+        "2+O2.5": 11,
+        "1X+O1.5": 64,
+        "X2+O1.5": 35,
+        "1X+GG": 44,
+        "X2+GG": 28,
+        "GG+O2.5": 42,
+        "1+GG": 24,
+        "2+GG": 10,
+        "2+U3.5": 17
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jarrod Bowen",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Valentín Castellanos",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mohamed Toure",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Anis Ben Slimane",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Edson Álvarez",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri a protezione della difesa",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tomáš Souček",
+          "ruolo": "Centrocampista",
+          "motivo": "Duelli aerei ripetuti a centrocampo",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Field",
+          "ruolo": "Centrocampista",
+          "motivo": "Costretto a falli tattici per fermare le ripartenze",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jack Stacey",
+          "ruolo": "Difensore",
+          "motivo": "In difficoltà nell'uno contro uno sulle fasce",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Il West Ham è favorito in casa e ha le qualità per vincere segnando almeno due gol."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#7A263A",
+          "#1BB1E7"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFF200",
+          "#00A651"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562035,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Preston North End FC",
+      "trasf": "Derby County FC",
+      "score": null,
+      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Daniel Iversen",
+            "Brad Potts",
+            "Liam Lindsay",
+            "Andrew Hughes",
+            "Thierry Small",
+            "Alistair McCann",
+            "Léo Leroy",
+            "Alfie Devine",
+            "Callum Lang",
+            "Delano Burgzorg",
+            "Odel Offiah"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jacob Widell Zetterström",
+            "Ryan Nyambe",
+            "Eiran Cashin",
+            "Matt Clarke",
+            "Craig Forsyth",
+            "Joe Ward",
+            "Alex Mowatt",
+            "David Ozoh",
+            "Corey Blackett-Taylor",
+            "Samuel Szmodics",
+            "Carlton Morris"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Callum Lang",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Delano Burgzorg",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlton Morris",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Samuel Szmodics",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Liam Lindsay",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alistair McCann",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le ripartenze veloci",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Ozoh",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti vigorosi a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Craig Forsyth",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 35,
+        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#00539f"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffffff",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560709,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "TIMED",
+      "casa": "Tottenham Hotspur FC",
+      "trasf": "AFC Bournemouth",
+      "score": null,
+      "analisi": "Il Tottenham affronta il Bournemouth in un Boxing Day di Premier League ad alto ritmo e intensità. Gli Spurs sfruttano il fattore campo e la qualità di trequarti con Maddison e Kulusevski, mentre i Cherries rispondono con un 4-4-2 compatto basato sulle ripartenze di Kluivert ed Evanilson. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Antonín Kinšký",
+            "Pedro Porro",
+            "Tosin Adarabioyo",
+            "Mickey van de Ven",
+            "Destiny Udogie",
+            "Rodrigo Bentancur",
+            "Sandro Tonali",
+            "James Maddison",
+            "Mohammed Kudus",
+            "Dominic Solanke",
+            "Dejan Kulusevski"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Đorđe Petrović",
+            "Adam Smith",
+            "Antonio Silva",
+            "Marcos Senesi",
+            "Adrien Truffert",
+            "Justin Kluivert",
+            "Tyler Adams",
+            "Alex Scott",
+            "Marcus Tavernier",
+            "Evanilson",
+            "Amine Adli"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 54,
+        "X": 26,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 46,
+        "12": 74,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 34,
+        "2+O1.5": 18,
+        "2+O2.5": 14,
+        "1X+O1.5": 58,
+        "X2+O1.5": 36,
+        "1X+GG": 46,
+        "X2+GG": 30,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 18
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Dominic Solanke",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mohammed Kudus",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evanilson",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Kluivert",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rodrigo Bentancur",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri sulla trequarti difensiva",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Destiny Udogie",
+          "ruolo": "Difensore",
+          "motivo": "Duelli veloci in fascia con gli esterni avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Tyler Adams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le transizioni",
+          "prob": 41
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Adam Smith",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere le avanzate laterali",
+          "prob": 37
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 45,
+        "motivazione_breve": "Tottenham favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#132257",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#DA291C",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562031,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Queens Park Rangers FC",
+      "trasf": "Bristol City FC",
+      "score": null,
+      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Calum Ward",
+            "Tariq Lamptey",
+            "Jake Clarke-Salter",
+            "Jimmy Dunne",
+            "Dennis Cirkin",
+            "Nicolas Madsen",
+            "Glen Kamara",
+            "Jonathan Varane",
+            "Kwame Poku",
+            "Ilias Chair",
+            "Koki Saito"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Sam Tickle",
+            "George Tanner",
+            "Rob Dickie",
+            "Cameron Pring",
+            "Noah Eile",
+            "Jason Knight",
+            "Joe Williams",
+            "Scott Twine",
+            "Yu Hirakawa",
+            "Elijah Adebayo",
+            "Sam Bell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 44,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 36,
+        "1+O1.5": 32,
+        "1+O2.5": 21,
+        "2+O1.5": 22,
+        "2+O2.5": 14,
+        "1X+O1.5": 49,
+        "X2+O1.5": 41,
+        "1X+GG": 39,
+        "X2+GG": 34,
+        "GG+O2.5": 41,
+        "1+GG": 23,
+        "2+GG": 16,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ilias Chair",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kwame Poku",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elijah Adebayo",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Scott Twine",
+          "ruolo": "Centrocampista",
+          "prob": 21
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Varane",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jimmy Dunne",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con i centravanti ospiti",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Williams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rob Dickie",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 49,
+        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00539F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E1000F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562032,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Stoke City FC",
+      "trasf": "Wrexham AFC",
+      "score": null,
+      "analisi": "Lo Stoke City affronta il Wrexham in un Boxing Day di Championship molto sentito, puntando sul fattore campo per imporre il proprio ritmo. Il Wrexham si schiera con un blocco difensivo compatto e ripartenze rapide affidate ai propri esterni. Ci si attende una gara fisica e tatticamente bloccata a centrocampo, risolta dai dettagli negli ultimi metri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Viktor Johansson",
+            "Ben Johnson",
+            "Ben Wilmot",
+            "Ben Gibson",
+            "Aaron Cresswell",
+            "Ben Pearson",
+            "Ethan Galbraith",
+            "Djibril Soumaré",
+            "Million Manhoef",
+            "George Hirst",
+            "Joon-ho Bae"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Anthony Patterson",
+            "Issa Kaboré",
+            "Joe Worrall",
+            "Callum Doyle",
+            "Liberato Cacace",
+            "Josh Windass",
+            "Ben Sheaf",
+            "Oliver Rathbone",
+            "Ryan Longman",
+            "Sam Smith",
+            "Callum O'Hare"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 30,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 55,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 56,
+        "O2.5": 44,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 38,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 12,
+        "1X+O1.5": 54,
+        "X2+O1.5": 42,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 40,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "George Hirst",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Million Manhoef",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Smith",
+          "ruolo": "Attaccante",
+          "prob": 27
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Josh Windass",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ben Pearson",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ben Gibson",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti con gli attaccanti ospiti",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Worrall",
+          "ruolo": "Difensore",
+          "motivo": "Falli sistematici per contenere la velocità offensiva",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Oliver Rathbone",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti fallosi sulla trequarti difensiva",
+          "prob": 34
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 38,
+        "motivazione_breve": "Stoke favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#E03A3E",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D2122E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562028,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Blackburn Rovers FC",
+      "trasf": "Birmingham City FC",
+      "score": null,
+      "analisi": "Il Blackburn Rovers affronta il Birmingham City in un match di Championship caratterizzato da grande intensità a centrocampo. I padroni di terra cercano di sfruttare il fattore Ewood Park con un 4-3-3 propositivo, mentre gli ospiti rispondono con un solido 4-4-2 votato alle ripartenze. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aynsley Pears",
+            "Hayden Carter",
+            "Scott Wharton",
+            "Harry Pickering",
+            "Yuri Ribeiro",
+            "Sam Morsy",
+            "Adam Forshaw",
+            "Todd Cantwell",
+            "Oladapo Afolayan",
+            "Yuki Ohashi",
+            "Augustus Kargbo"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Ryan Allsop",
+            "Ethan Laird",
+            "Christoph Klarer",
+            "Dael Fry",
+            "Alex Cochrane",
+            "Patrick Roberts",
+            "Tomoki Iwata",
+            "Seung-Ho Paik",
+            "Demarai Gray",
+            "Jay Stansfield",
+            "Marvin Ducksch"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 74,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 25,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 45,
+        "1X+GG": 42,
+        "X2+GG": 36,
+        "GG+O2.5": 44,
+        "1+GG": 22,
+        "2+GG": 15,
+        "2+U3.5": 27
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Yuki Ohashi",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Todd Cantwell",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jay Stansfield",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marvin Ducksch",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sam Morsy",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze centrali",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Hayden Carter",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Tomoki Iwata",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere la manovra avversaria",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Dael Fry",
+          "ruolo": "Difensore",
+          "motivo": "Interventi tempestivi e fallosi in marcatura stretta",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Blackburn favorito in casa con match da almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "half"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 562034,
       "comp": "ELC",
       "compNome": "Championship",
@@ -2337,318 +2649,6 @@
       "stemma_trasf": {
         "colori": [
           "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562032,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Stoke City FC",
-      "trasf": "Wrexham AFC",
-      "score": null,
-      "analisi": "Lo Stoke City affronta il Wrexham in un Boxing Day di Championship molto sentito, puntando sul fattore campo per imporre il proprio ritmo. Il Wrexham si schiera con un blocco difensivo compatto e ripartenze rapide affidate ai propri esterni. Ci si attende una gara fisica e tatticamente bloccata a centrocampo, risolta dai dettagli negli ultimi metri.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Viktor Johansson",
-            "Ben Johnson",
-            "Ben Wilmot",
-            "Ben Gibson",
-            "Aaron Cresswell",
-            "Ben Pearson",
-            "Ethan Galbraith",
-            "Djibril Soumaré",
-            "Million Manhoef",
-            "George Hirst",
-            "Joon-ho Bae"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Anthony Patterson",
-            "Issa Kaboré",
-            "Joe Worrall",
-            "Callum Doyle",
-            "Liberato Cacace",
-            "Josh Windass",
-            "Ben Sheaf",
-            "Oliver Rathbone",
-            "Ryan Longman",
-            "Sam Smith",
-            "Callum O'Hare"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
-      },
-      "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 56,
-        "O2.5": 44,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 38,
-        "1+O2.5": 22,
-        "2+O1.5": 20,
-        "2+O2.5": 12,
-        "1X+O1.5": 54,
-        "X2+O1.5": 42,
-        "1X+GG": 44,
-        "X2+GG": 36,
-        "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "George Hirst",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Million Manhoef",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Smith",
-          "ruolo": "Attaccante",
-          "prob": 27
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Josh Windass",
-          "ruolo": "Centrocampista",
-          "prob": 22
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Pearson",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Gibson",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti con gli attaccanti ospiti",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Worrall",
-          "ruolo": "Difensore",
-          "motivo": "Falli sistematici per contenere la velocità offensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Oliver Rathbone",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti fallosi sulla trequarti difensiva",
-          "prob": 34
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 38,
-        "motivazione_breve": "Stoke favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#E03A3E",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#D2122E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 562028,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Blackburn Rovers FC",
-      "trasf": "Birmingham City FC",
-      "score": null,
-      "analisi": "Il Blackburn Rovers affronta il Birmingham City in un match di Championship caratterizzato da grande intensità a centrocampo. I padroni di terra cercano di sfruttare il fattore Ewood Park con un 4-3-3 propositivo, mentre gli ospiti rispondono con un solido 4-4-2 votato alle ripartenze. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aynsley Pears",
-            "Hayden Carter",
-            "Scott Wharton",
-            "Harry Pickering",
-            "Yuri Ribeiro",
-            "Sam Morsy",
-            "Adam Forshaw",
-            "Todd Cantwell",
-            "Oladapo Afolayan",
-            "Yuki Ohashi",
-            "Augustus Kargbo"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Ryan Allsop",
-            "Ethan Laird",
-            "Christoph Klarer",
-            "Dael Fry",
-            "Alex Cochrane",
-            "Patrick Roberts",
-            "Tomoki Iwata",
-            "Seung-Ho Paik",
-            "Demarai Gray",
-            "Jay Stansfield",
-            "Marvin Ducksch"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 24,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 45,
-        "1X+GG": 42,
-        "X2+GG": 36,
-        "GG+O2.5": 44,
-        "1+GG": 22,
-        "2+GG": 15,
-        "2+U3.5": 27
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Yuki Ohashi",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Todd Cantwell",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jay Stansfield",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marvin Ducksch",
-          "ruolo": "Attaccante",
-          "prob": 29
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Sam Morsy",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze centrali",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Hayden Carter",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tomoki Iwata",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere la manovra avversaria",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dael Fry",
-          "ruolo": "Difensore",
-          "motivo": "Interventi tempestivi e fallosi in marcatura stretta",
-          "prob": 35
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Blackburn favorito in casa con match da almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#00529F",
-          "#FFFFFF"
-        ],
-        "pattern": "half"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0000FF",
           "#FFFFFF"
         ],
         "pattern": "vertical"
@@ -3905,162 +3905,6 @@
       }
     },
     {
-      "id": 562026,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T12:30:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Sheffield United FC",
-      "trasf": "Middlesbrough FC",
-      "score": null,
-      "analisi": "Lo Sheffield United arriva a questa sfida di Boxing Day con una rosa di alto livello per la Championship, puntando sulla solidità difensiva di Tanganga e l'esperienza di Kalvin Phillips a centrocampo. Il Middlesbrough di Michael Carrick predilige un calcio propositivo ma potrebbe soffrire la fisicità dei padroni di casa e la vena realizzativa di Brereton e Bamford. Ci si aspetta una partita intensa a Bramall Lane, dove il fattore campo e la profondità della panchina dei Blades potrebbero fare la differenza nel secondo tempo.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Michael Cooper",
-            "Matt Doherty",
-            "Japhet Tanganga",
-            "Mark McGuinness",
-            "Harrison Burrows",
-            "Kalvin Phillips",
-            "Joe Rothwell",
-            "Ollie Arblaster",
-            "Tahith Chong",
-            "Patrick Bamford",
-            "Ben Brereton"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-2-3-1",
-          "undici": [
-            "Jon McLaughlin",
-            "Luke Ayling",
-            "George Edmundson",
-            "Alfie Jones",
-            "Neto Borges",
-            "Aidan Morris",
-            "Connor Barron",
-            "Riley McGree",
-            "Rokas Pukštas",
-            "Jeremy Sarmiento",
-            "Tommy Conway"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 48,
-        "X": 28,
-        "2": 24
-      },
-      "mercati_completi": {
-        "1X": 76,
-        "X2": 52,
-        "12": 72,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 30,
-        "O1.5": 70,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 75,
-        "O3.5": 25,
-        "MG1-2": 45,
-        "MG1-3": 62,
-        "MG2-3": 48,
-        "MG2-4": 58,
-        "MG3-5": 35,
-        "1+O1.5": 58,
-        "1+O2.5": 42,
-        "2+O1.5": 32,
-        "2+O2.5": 22,
-        "1X+O1.5": 65,
-        "X2+O1.5": 48,
-        "1X+GG": 55,
-        "X2+GG": 48,
-        "GG+O2.5": 50,
-        "1+GG": 40,
-        "2+GG": 35,
-        "2+U3.5": 20
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Brereton",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Patrick Bamford",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tommy Conway",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Riley McGree",
-          "ruolo": "Centrocampista",
-          "prob": 22
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Kalvin Phillips",
-          "ruolo": "Centrocampista",
-          "motivo": "Interruzione contropiede",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Hamza Choudhury",
-          "ruolo": "Centrocampista",
-          "motivo": "Intervento falloso",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Luke Ayling",
-          "ruolo": "Difensore",
-          "motivo": "Proteste",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Aidan Morris",
-          "ruolo": "Centrocampista",
-          "motivo": "Fallo tattico",
-          "prob": 32
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 65,
-        "motivazione_breve": "Lo Sheffield United è favorito in casa e ha un attacco molto prolifico."
-      },
-      "affidabilita": 75,
-      "stemma_casa": {
-        "colori": [
-          "#EE2737",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#E21B23",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
       "id": 560702,
       "comp": "PL",
       "compNome": "Premier League",
@@ -4217,624 +4061,156 @@
       }
     },
     {
-      "id": 562029,
+      "id": 562026,
       "comp": "ELC",
       "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
+      "data": "2026-12-26T12:30:00Z",
       "stato": "SCHEDULED",
-      "casa": "West Ham United FC",
-      "trasf": "Norwich City FC",
+      "casa": "Sheffield United FC",
+      "trasf": "Middlesbrough FC",
       "score": null,
-      "analisi": "Il West Ham United ospita il Norwich City in un match di Championship ad alta intensità nel Boxing Day. Gli Hammers sfruttano il fattore campo e la qualità superiore della rosa, guidata da elementi offensivi di categoria superiore. Il Norwich proverà a contenere la spinta avversaria affidandosi alle ripartenze e a una compatta fase difensiva. I duelli chiave si svilupperanno a centrocampo, dove la fisicità di Souček potrebbe fare la differenza.",
+      "analisi": "Lo Sheffield United arriva a questa sfida di Boxing Day con una rosa di alto livello per la Championship, puntando sulla solidità difensiva di Tanganga e l'esperienza di Kalvin Phillips a centrocampo. Il Middlesbrough di Michael Carrick predilige un calcio propositivo ma potrebbe soffrire la fisicità dei padroni di casa e la vena realizzativa di Brereton e Bamford. Ci si aspetta una partita intensa a Bramall Lane, dove il fattore campo e la profondità della panchina dei Blades potrebbero fare la differenza nel secondo tempo.",
       "formazioni": {
         "casa": {
           "modulo": "4-3-3",
           "undici": [
-            "Alphonse Aréola",
-            "Kyle Walker-Peters",
-            "Konstantinos Mavropanos",
-            "Max Kilman",
-            "Adama Boiro",
-            "Edson Álvarez",
-            "Tomáš Souček",
-            "Arne Engels",
-            "Jarrod Bowen",
-            "Valentín Castellanos",
-            "Manor Solomon"
+            "Michael Cooper",
+            "Matt Doherty",
+            "Japhet Tanganga",
+            "Mark McGuinness",
+            "Harrison Burrows",
+            "Kalvin Phillips",
+            "Joe Rothwell",
+            "Ollie Arblaster",
+            "Tahith Chong",
+            "Patrick Bamford",
+            "Ben Brereton"
           ]
         },
         "trasferta": {
-          "modulo": "4-4-2",
+          "modulo": "4-2-3-1",
           "undici": [
-            "Daniel Grimshaw",
-            "Jack Stacey",
-            "Harry Darling",
-            "José Cordoba",
-            "Benjamin Chrisene",
-            "Anthony Musaba",
-            "Sam Field",
-            "Kenny McLean",
-            "Anis Ben Slimane",
-            "Oscar Schwartau",
-            "Mohamed Toure"
+            "Jon McLaughlin",
+            "Luke Ayling",
+            "George Edmundson",
+            "Alfie Jones",
+            "Neto Borges",
+            "Aidan Morris",
+            "Connor Barron",
+            "Riley McGree",
+            "Rokas Pukštas",
+            "Jeremy Sarmiento",
+            "Tommy Conway"
           ]
         }
       },
       "prob_1x2": {
-        "1": 58,
-        "X": 25,
-        "2": 17
+        "1": 48,
+        "X": 28,
+        "2": 24
       },
       "mercati_completi": {
-        "1X": 83,
-        "X2": 42,
-        "12": 75,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 40,
-        "MG1-3": 65,
-        "MG2-3": 51,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 52,
-        "1+O2.5": 38,
-        "2+O1.5": 16,
-        "2+O2.5": 11,
-        "1X+O1.5": 64,
-        "X2+O1.5": 35,
-        "1X+GG": 44,
-        "X2+GG": 28,
-        "GG+O2.5": 42,
-        "1+GG": 24,
-        "2+GG": 10,
-        "2+U3.5": 17
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Jarrod Bowen",
-          "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Valentín Castellanos",
-          "ruolo": "Attaccante",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Mohamed Toure",
-          "ruolo": "Attaccante",
-          "prob": 24
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Anis Ben Slimane",
-          "ruolo": "Centrocampista",
-          "prob": 18
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Edson Álvarez",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri a protezione della difesa",
-          "prob": 45
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Tomáš Souček",
-          "ruolo": "Centrocampista",
-          "motivo": "Duelli aerei ripetuti a centrocampo",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Field",
-          "ruolo": "Centrocampista",
-          "motivo": "Costretto a falli tattici per fermare le ripartenze",
-          "prob": 42
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jack Stacey",
-          "ruolo": "Difensore",
-          "motivo": "In difficoltà nell'uno contro uno sulle fasce",
-          "prob": 36
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 52,
-        "motivazione_breve": "Il West Ham è favorito in casa e ha le qualità per vincere segnando almeno due gol."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#7A263A",
-          "#1BB1E7"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#FFF200",
-          "#00A651"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562035,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Preston North End FC",
-      "trasf": "Derby County FC",
-      "score": null,
-      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Daniel Iversen",
-            "Brad Potts",
-            "Liam Lindsay",
-            "Andrew Hughes",
-            "Thierry Small",
-            "Alistair McCann",
-            "Léo Leroy",
-            "Alfie Devine",
-            "Callum Lang",
-            "Delano Burgzorg",
-            "Odel Offiah"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Jacob Widell Zetterström",
-            "Ryan Nyambe",
-            "Eiran Cashin",
-            "Matt Clarke",
-            "Craig Forsyth",
-            "Joe Ward",
-            "Alex Mowatt",
-            "David Ozoh",
-            "Corey Blackett-Taylor",
-            "Samuel Szmodics",
-            "Carlton Morris"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 76,
-        "O3.5": 24,
-        "MG1-2": 45,
-        "MG1-3": 65,
-        "MG2-3": 52,
-        "MG2-4": 63,
-        "MG3-5": 38,
-        "1+O1.5": 35,
-        "1+O2.5": 24,
-        "2+O1.5": 22,
-        "2+O2.5": 15,
-        "1X+O1.5": 52,
-        "X2+O1.5": 44,
-        "1X+GG": 40,
-        "X2+GG": 35,
-        "GG+O2.5": 42,
-        "1+GG": 21,
-        "2+GG": 18,
-        "2+U3.5": 26
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Callum Lang",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Delano Burgzorg",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Carlton Morris",
-          "ruolo": "Attaccante",
-          "prob": 30
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Samuel Szmodics",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Liam Lindsay",
-          "ruolo": "Difensore",
-          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Alistair McCann",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le ripartenze veloci",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "David Ozoh",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti vigorosi a centrocampo",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Craig Forsyth",
-          "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
-          "prob": 30
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 35,
-        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
-      },
-      "affidabilita": 68,
-      "stemma_casa": {
-        "colori": [
-          "#ffffff",
-          "#00539f"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#ffffff",
-          "#000000"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 560709,
-      "comp": "PL",
-      "compNome": "Premier League",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "TIMED",
-      "casa": "Tottenham Hotspur FC",
-      "trasf": "AFC Bournemouth",
-      "score": null,
-      "analisi": "Il Tottenham affronta il Bournemouth in un Boxing Day di Premier League ad alto ritmo e intensità. Gli Spurs sfruttano il fattore campo e la qualità di trequarti con Maddison e Kulusevski, mentre i Cherries rispondono con un 4-4-2 compatto basato sulle ripartenze di Kluivert ed Evanilson. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Antonín Kinšký",
-            "Pedro Porro",
-            "Tosin Adarabioyo",
-            "Mickey van de Ven",
-            "Destiny Udogie",
-            "Rodrigo Bentancur",
-            "Sandro Tonali",
-            "James Maddison",
-            "Mohammed Kudus",
-            "Dominic Solanke",
-            "Dejan Kulusevski"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Đorđe Petrović",
-            "Adam Smith",
-            "Antonio Silva",
-            "Marcos Senesi",
-            "Adrien Truffert",
-            "Justin Kluivert",
-            "Tyler Adams",
-            "Alex Scott",
-            "Marcus Tavernier",
-            "Evanilson",
-            "Amine Adli"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 54,
-        "X": 26,
-        "2": 20
-      },
-      "mercati_completi": {
-        "1X": 80,
-        "X2": 46,
-        "12": 74,
-        "GG": 55,
-        "NG": 45,
-        "U1.5": 33,
-        "O1.5": 67,
+        "1X": 76,
+        "X2": 52,
+        "12": 72,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 30,
+        "O1.5": 70,
         "U2.5": 52,
         "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 65,
-        "MG3-5": 38,
-        "1+O1.5": 45,
-        "1+O2.5": 34,
-        "2+O1.5": 18,
-        "2+O2.5": 14,
-        "1X+O1.5": 58,
-        "X2+O1.5": 36,
-        "1X+GG": 46,
-        "X2+GG": 30,
-        "GG+O2.5": 42,
-        "1+GG": 28,
-        "2+GG": 14,
-        "2+U3.5": 18
+        "U3.5": 75,
+        "O3.5": 25,
+        "MG1-2": 45,
+        "MG1-3": 62,
+        "MG2-3": 48,
+        "MG2-4": 58,
+        "MG3-5": 35,
+        "1+O1.5": 58,
+        "1+O2.5": 42,
+        "2+O1.5": 32,
+        "2+O2.5": 22,
+        "1X+O1.5": 65,
+        "X2+O1.5": 48,
+        "1X+GG": 55,
+        "X2+GG": 48,
+        "GG+O2.5": 50,
+        "1+GG": 40,
+        "2+GG": 35,
+        "2+U3.5": 20
       },
       "possibili_marcatori": [
         {
           "squadra": "casa",
-          "giocatore": "Dominic Solanke",
+          "giocatore": "Ben Brereton",
           "ruolo": "Attaccante",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Mohammed Kudus",
-          "ruolo": "Attaccante",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Evanilson",
-          "ruolo": "Attaccante",
-          "prob": 31
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Justin Kluivert",
-          "ruolo": "Centrocampista",
-          "prob": 25
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Rodrigo Bentancur",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri sulla trequarti difensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Destiny Udogie",
-          "ruolo": "Difensore",
-          "motivo": "Duelli veloci in fascia con gli esterni avversari",
           "prob": 35
         },
         {
-          "squadra": "trasferta",
-          "giocatore": "Tyler Adams",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere le transizioni",
-          "prob": 41
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Adam Smith",
-          "ruolo": "Difensore",
-          "motivo": "Difficoltà nel contenere le avanzate laterali",
-          "prob": 37
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 45,
-        "motivazione_breve": "Tottenham favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#132257",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#DA291C",
-          "#000000"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562031,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Queens Park Rangers FC",
-      "trasf": "Bristol City FC",
-      "score": null,
-      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Calum Ward",
-            "Tariq Lamptey",
-            "Jake Clarke-Salter",
-            "Jimmy Dunne",
-            "Dennis Cirkin",
-            "Nicolas Madsen",
-            "Glen Kamara",
-            "Jonathan Varane",
-            "Kwame Poku",
-            "Ilias Chair",
-            "Koki Saito"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Sam Tickle",
-            "George Tanner",
-            "Rob Dickie",
-            "Cameron Pring",
-            "Noah Eile",
-            "Jason Knight",
-            "Joe Williams",
-            "Scott Twine",
-            "Yu Hirakawa",
-            "Elijah Adebayo",
-            "Sam Bell"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 31,
-        "2": 27
-      },
-      "mercati_completi": {
-        "1X": 73,
-        "X2": 58,
-        "12": 69,
-        "GG": 53,
-        "NG": 47,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 54,
-        "O2.5": 46,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 44,
-        "MG1-3": 69,
-        "MG2-3": 51,
-        "MG2-4": 64,
-        "MG3-5": 36,
-        "1+O1.5": 32,
-        "1+O2.5": 21,
-        "2+O1.5": 22,
-        "2+O2.5": 14,
-        "1X+O1.5": 49,
-        "X2+O1.5": 41,
-        "1X+GG": 39,
-        "X2+GG": 34,
-        "GG+O2.5": 41,
-        "1+GG": 23,
-        "2+GG": 16,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
           "squadra": "casa",
-          "giocatore": "Ilias Chair",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Kwame Poku",
+          "giocatore": "Patrick Bamford",
           "ruolo": "Attaccante",
-          "prob": 24
+          "prob": 30
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Elijah Adebayo",
+          "giocatore": "Tommy Conway",
           "ruolo": "Attaccante",
           "prob": 28
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Scott Twine",
+          "giocatore": "Riley McGree",
           "ruolo": "Centrocampista",
-          "prob": 21
+          "prob": 22
         }
       ],
       "possibili_ammoniti": [
         {
           "squadra": "casa",
-          "giocatore": "Jonathan Varane",
+          "giocatore": "Kalvin Phillips",
           "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
-          "prob": 38
+          "motivo": "Interruzione contropiede",
+          "prob": 35
         },
         {
           "squadra": "casa",
-          "giocatore": "Jimmy Dunne",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con i centravanti ospiti",
-          "prob": 34
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Williams",
+          "giocatore": "Hamza Choudhury",
           "ruolo": "Centrocampista",
-          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "motivo": "Intervento falloso",
           "prob": 40
         },
         {
           "squadra": "trasferta",
-          "giocatore": "Rob Dickie",
+          "giocatore": "Luke Ayling",
           "ruolo": "Difensore",
-          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "motivo": "Proteste",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Aidan Morris",
+          "ruolo": "Centrocampista",
+          "motivo": "Fallo tattico",
           "prob": 32
         }
       ],
       "pronostico_principale": {
         "esito": "1X+O1.5",
-        "probabilita": 49,
-        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+        "probabilita": 65,
+        "motivazione_breve": "Lo Sheffield United è favorito in casa e ha un attacco molto prolifico."
       },
       "affidabilita": 75,
       "stemma_casa": {
         "colori": [
-          "#00539F",
+          "#EE2737",
           "#FFFFFF"
         ],
-        "pattern": "horizontal"
+        "pattern": "vertical"
       },
       "stemma_trasf": {
         "colori": [
-          "#E1000F",
+          "#E21B23",
           "#FFFFFF"
         ],
         "pattern": "solid"
@@ -5465,6 +4841,942 @@
       }
     },
     {
+      "id": 562029,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "West Ham United FC",
+      "trasf": "Norwich City FC",
+      "score": null,
+      "analisi": "Il West Ham United ospita il Norwich City in un match di Championship ad alta intensità nel Boxing Day. Gli Hammers sfruttano il fattore campo e la qualità superiore della rosa, guidata da elementi offensivi di categoria superiore. Il Norwich proverà a contenere la spinta avversaria affidandosi alle ripartenze e a una compatta fase difensiva. I duelli chiave si svilupperanno a centrocampo, dove la fisicità di Souček potrebbe fare la differenza.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Alphonse Aréola",
+            "Kyle Walker-Peters",
+            "Konstantinos Mavropanos",
+            "Max Kilman",
+            "Adama Boiro",
+            "Edson Álvarez",
+            "Tomáš Souček",
+            "Arne Engels",
+            "Jarrod Bowen",
+            "Valentín Castellanos",
+            "Manor Solomon"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Daniel Grimshaw",
+            "Jack Stacey",
+            "Harry Darling",
+            "José Cordoba",
+            "Benjamin Chrisene",
+            "Anthony Musaba",
+            "Sam Field",
+            "Kenny McLean",
+            "Anis Ben Slimane",
+            "Oscar Schwartau",
+            "Mohamed Toure"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 58,
+        "X": 25,
+        "2": 17
+      },
+      "mercati_completi": {
+        "1X": 83,
+        "X2": 42,
+        "12": 75,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 40,
+        "MG1-3": 65,
+        "MG2-3": 51,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 52,
+        "1+O2.5": 38,
+        "2+O1.5": 16,
+        "2+O2.5": 11,
+        "1X+O1.5": 64,
+        "X2+O1.5": 35,
+        "1X+GG": 44,
+        "X2+GG": 28,
+        "GG+O2.5": 42,
+        "1+GG": 24,
+        "2+GG": 10,
+        "2+U3.5": 17
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jarrod Bowen",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Valentín Castellanos",
+          "ruolo": "Attaccante",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Mohamed Toure",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Anis Ben Slimane",
+          "ruolo": "Centrocampista",
+          "prob": 18
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Edson Álvarez",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri a protezione della difesa",
+          "prob": 45
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Tomáš Souček",
+          "ruolo": "Centrocampista",
+          "motivo": "Duelli aerei ripetuti a centrocampo",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Field",
+          "ruolo": "Centrocampista",
+          "motivo": "Costretto a falli tattici per fermare le ripartenze",
+          "prob": 42
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jack Stacey",
+          "ruolo": "Difensore",
+          "motivo": "In difficoltà nell'uno contro uno sulle fasce",
+          "prob": 36
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 52,
+        "motivazione_breve": "Il West Ham è favorito in casa e ha le qualità per vincere segnando almeno due gol."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#7A263A",
+          "#1BB1E7"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#FFF200",
+          "#00A651"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562035,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Preston North End FC",
+      "trasf": "Derby County FC",
+      "score": null,
+      "analisi": "Il Preston North End affronta il Derby County in un match di Championship caratterizzato da un grande equilibrio tattico. I padroni di casa cercano di sfruttare il fattore campo affidandosi alla spinta di Callum Lang e Delano Burgzorg. Gli ospiti rispondono con una struttura difensiva solida guidata da Eiran Cashin e la qualità offensiva di Carlton Morris. Ci si attende una partita intensa a centrocampo con duelli fisici particolarmente accesi.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Daniel Iversen",
+            "Brad Potts",
+            "Liam Lindsay",
+            "Andrew Hughes",
+            "Thierry Small",
+            "Alistair McCann",
+            "Léo Leroy",
+            "Alfie Devine",
+            "Callum Lang",
+            "Delano Burgzorg",
+            "Odel Offiah"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Jacob Widell Zetterström",
+            "Ryan Nyambe",
+            "Eiran Cashin",
+            "Matt Clarke",
+            "Craig Forsyth",
+            "Joe Ward",
+            "Alex Mowatt",
+            "David Ozoh",
+            "Corey Blackett-Taylor",
+            "Samuel Szmodics",
+            "Carlton Morris"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 76,
+        "O3.5": 24,
+        "MG1-2": 45,
+        "MG1-3": 65,
+        "MG2-3": 52,
+        "MG2-4": 63,
+        "MG3-5": 38,
+        "1+O1.5": 35,
+        "1+O2.5": 24,
+        "2+O1.5": 22,
+        "2+O2.5": 15,
+        "1X+O1.5": 52,
+        "X2+O1.5": 44,
+        "1X+GG": 40,
+        "X2+GG": 35,
+        "GG+O2.5": 42,
+        "1+GG": 21,
+        "2+GG": 18,
+        "2+U3.5": 26
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Callum Lang",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Delano Burgzorg",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Carlton Morris",
+          "ruolo": "Attaccante",
+          "prob": 30
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Samuel Szmodics",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Liam Lindsay",
+          "ruolo": "Difensore",
+          "motivo": "Interventi duri per argombinare le avanzate centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Alistair McCann",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le ripartenze veloci",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "David Ozoh",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti vigorosi a centrocampo",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Craig Forsyth",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere gli esterni rapidi di casa",
+          "prob": 30
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 35,
+        "motivazione_breve": "Vittoria interna probabile in una gara con almeno due reti complessive."
+      },
+      "affidabilita": 68,
+      "stemma_casa": {
+        "colori": [
+          "#ffffff",
+          "#00539f"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#ffffff",
+          "#000000"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 560709,
+      "comp": "PL",
+      "compNome": "Premier League",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "TIMED",
+      "casa": "Tottenham Hotspur FC",
+      "trasf": "AFC Bournemouth",
+      "score": null,
+      "analisi": "Il Tottenham affronta il Bournemouth in un Boxing Day di Premier League ad alto ritmo e intensità. Gli Spurs sfruttano il fattore campo e la qualità di trequarti con Maddison e Kulusevski, mentre i Cherries rispondono con un 4-4-2 compatto basato sulle ripartenze di Kluivert ed Evanilson. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Antonín Kinšký",
+            "Pedro Porro",
+            "Tosin Adarabioyo",
+            "Mickey van de Ven",
+            "Destiny Udogie",
+            "Rodrigo Bentancur",
+            "Sandro Tonali",
+            "James Maddison",
+            "Mohammed Kudus",
+            "Dominic Solanke",
+            "Dejan Kulusevski"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Đorđe Petrović",
+            "Adam Smith",
+            "Antonio Silva",
+            "Marcos Senesi",
+            "Adrien Truffert",
+            "Justin Kluivert",
+            "Tyler Adams",
+            "Alex Scott",
+            "Marcus Tavernier",
+            "Evanilson",
+            "Amine Adli"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 54,
+        "X": 26,
+        "2": 20
+      },
+      "mercati_completi": {
+        "1X": 80,
+        "X2": 46,
+        "12": 74,
+        "GG": 55,
+        "NG": 45,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 65,
+        "MG3-5": 38,
+        "1+O1.5": 45,
+        "1+O2.5": 34,
+        "2+O1.5": 18,
+        "2+O2.5": 14,
+        "1X+O1.5": 58,
+        "X2+O1.5": 36,
+        "1X+GG": 46,
+        "X2+GG": 30,
+        "GG+O2.5": 42,
+        "1+GG": 28,
+        "2+GG": 14,
+        "2+U3.5": 18
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Dominic Solanke",
+          "ruolo": "Attaccante",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Mohammed Kudus",
+          "ruolo": "Attaccante",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Evanilson",
+          "ruolo": "Attaccante",
+          "prob": 31
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Justin Kluivert",
+          "ruolo": "Centrocampista",
+          "prob": 25
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Rodrigo Bentancur",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri sulla trequarti difensiva",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Destiny Udogie",
+          "ruolo": "Difensore",
+          "motivo": "Duelli veloci in fascia con gli esterni avversari",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Tyler Adams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere le transizioni",
+          "prob": 41
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Adam Smith",
+          "ruolo": "Difensore",
+          "motivo": "Difficoltà nel contenere le avanzate laterali",
+          "prob": 37
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 45,
+        "motivazione_breve": "Tottenham favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#132257",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#DA291C",
+          "#000000"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
+      "id": 562031,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Queens Park Rangers FC",
+      "trasf": "Bristol City FC",
+      "score": null,
+      "analisi": "Il Queens Park Rangers affronta il Bristol City in un match di Championship molto equilibrato e intenso. I padroni di casa puntano sulla spinta del Loftus Road e sulla qualità di Ilias Chair sulla trequarti. Il Bristol City risponde con una struttura solida e ripartenze veloci guidate da Jason Knight. Ci si attende una gara combattuta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Calum Ward",
+            "Tariq Lamptey",
+            "Jake Clarke-Salter",
+            "Jimmy Dunne",
+            "Dennis Cirkin",
+            "Nicolas Madsen",
+            "Glen Kamara",
+            "Jonathan Varane",
+            "Kwame Poku",
+            "Ilias Chair",
+            "Koki Saito"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Sam Tickle",
+            "George Tanner",
+            "Rob Dickie",
+            "Cameron Pring",
+            "Noah Eile",
+            "Jason Knight",
+            "Joe Williams",
+            "Scott Twine",
+            "Yu Hirakawa",
+            "Elijah Adebayo",
+            "Sam Bell"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 31,
+        "2": 27
+      },
+      "mercati_completi": {
+        "1X": 73,
+        "X2": 58,
+        "12": 69,
+        "GG": 53,
+        "NG": 47,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 54,
+        "O2.5": 46,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 44,
+        "MG1-3": 69,
+        "MG2-3": 51,
+        "MG2-4": 64,
+        "MG3-5": 36,
+        "1+O1.5": 32,
+        "1+O2.5": 21,
+        "2+O1.5": 22,
+        "2+O2.5": 14,
+        "1X+O1.5": 49,
+        "X2+O1.5": 41,
+        "1X+GG": 39,
+        "X2+GG": 34,
+        "GG+O2.5": 41,
+        "1+GG": 23,
+        "2+GG": 16,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ilias Chair",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Kwame Poku",
+          "ruolo": "Attaccante",
+          "prob": 24
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Elijah Adebayo",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Scott Twine",
+          "ruolo": "Centrocampista",
+          "prob": 21
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Jonathan Varane",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le transizioni centrali avversarie",
+          "prob": 38
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Jimmy Dunne",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con i centravanti ospiti",
+          "prob": 34
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Williams",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli sistematici per spezzare il ritmo di Ilias Chair",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Rob Dickie",
+          "ruolo": "Difensore",
+          "motivo": "Tempismo difensivo rischioso su imbucate centrali",
+          "prob": 32
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 49,
+        "motivazione_breve": "QPR favorito in casa in un match con almeno due reti complessive."
+      },
+      "affidabilita": 75,
+      "stemma_casa": {
+        "colori": [
+          "#00539F",
+          "#FFFFFF"
+        ],
+        "pattern": "horizontal"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#E1000F",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562032,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Stoke City FC",
+      "trasf": "Wrexham AFC",
+      "score": null,
+      "analisi": "Lo Stoke City affronta il Wrexham in un Boxing Day di Championship molto sentito, puntando sul fattore campo per imporre il proprio ritmo. Il Wrexham si schiera con un blocco difensivo compatto e ripartenze rapide affidate ai propri esterni. Ci si attende una gara fisica e tatticamente bloccata a centrocampo, risolta dai dettagli negli ultimi metri.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Viktor Johansson",
+            "Ben Johnson",
+            "Ben Wilmot",
+            "Ben Gibson",
+            "Aaron Cresswell",
+            "Ben Pearson",
+            "Ethan Galbraith",
+            "Djibril Soumaré",
+            "Million Manhoef",
+            "George Hirst",
+            "Joon-ho Bae"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Anthony Patterson",
+            "Issa Kaboré",
+            "Joe Worrall",
+            "Callum Doyle",
+            "Liberato Cacace",
+            "Josh Windass",
+            "Ben Sheaf",
+            "Oliver Rathbone",
+            "Ryan Longman",
+            "Sam Smith",
+            "Callum O'Hare"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 45,
+        "X": 30,
+        "2": 25
+      },
+      "mercati_completi": {
+        "1X": 75,
+        "X2": 55,
+        "12": 70,
+        "GG": 52,
+        "NG": 48,
+        "U1.5": 32,
+        "O1.5": 68,
+        "U2.5": 56,
+        "O2.5": 44,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 42,
+        "MG1-3": 65,
+        "MG2-3": 50,
+        "MG2-4": 62,
+        "MG3-5": 35,
+        "1+O1.5": 38,
+        "1+O2.5": 22,
+        "2+O1.5": 20,
+        "2+O2.5": 12,
+        "1X+O1.5": 54,
+        "X2+O1.5": 42,
+        "1X+GG": 44,
+        "X2+GG": 36,
+        "GG+O2.5": 40,
+        "1+GG": 22,
+        "2+GG": 18,
+        "2+U3.5": 24
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "George Hirst",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Million Manhoef",
+          "ruolo": "Attaccante",
+          "prob": 28
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Sam Smith",
+          "ruolo": "Attaccante",
+          "prob": 27
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Josh Windass",
+          "ruolo": "Centrocampista",
+          "prob": 22
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Ben Pearson",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze avversarie",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Ben Gibson",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici ripetuti con gli attaccanti ospiti",
+          "prob": 35
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Joe Worrall",
+          "ruolo": "Difensore",
+          "motivo": "Falli sistematici per contenere la velocità offensiva",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Oliver Rathbone",
+          "ruolo": "Centrocampista",
+          "motivo": "Contrasti fallosi sulla trequarti difensiva",
+          "prob": 34
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1+O1.5",
+        "probabilita": 38,
+        "motivazione_breve": "Stoke favorito in casa con almeno due reti complessive nel match."
+      },
+      "affidabilita": 72,
+      "stemma_casa": {
+        "colori": [
+          "#E03A3E",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#D2122E",
+          "#FFFFFF"
+        ],
+        "pattern": "solid"
+      }
+    },
+    {
+      "id": 562028,
+      "comp": "ELC",
+      "compNome": "Championship",
+      "data": "2026-12-26T15:00:00Z",
+      "stato": "SCHEDULED",
+      "casa": "Blackburn Rovers FC",
+      "trasf": "Birmingham City FC",
+      "score": null,
+      "analisi": "Il Blackburn Rovers affronta il Birmingham City in un match di Championship caratterizzato da grande intensità a centrocampo. I padroni di terra cercano di sfruttare il fattore Ewood Park con un 4-3-3 propositivo, mentre gli ospiti rispondono con un solido 4-4-2 votato alle ripartenze. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
+      "formazioni": {
+        "casa": {
+          "modulo": "4-3-3",
+          "undici": [
+            "Aynsley Pears",
+            "Hayden Carter",
+            "Scott Wharton",
+            "Harry Pickering",
+            "Yuri Ribeiro",
+            "Sam Morsy",
+            "Adam Forshaw",
+            "Todd Cantwell",
+            "Oladapo Afolayan",
+            "Yuki Ohashi",
+            "Augustus Kargbo"
+          ]
+        },
+        "trasferta": {
+          "modulo": "4-4-2",
+          "undici": [
+            "Ryan Allsop",
+            "Ethan Laird",
+            "Christoph Klarer",
+            "Dael Fry",
+            "Alex Cochrane",
+            "Patrick Roberts",
+            "Tomoki Iwata",
+            "Seung-Ho Paik",
+            "Demarai Gray",
+            "Jay Stansfield",
+            "Marvin Ducksch"
+          ]
+        }
+      },
+      "prob_1x2": {
+        "1": 42,
+        "X": 30,
+        "2": 28
+      },
+      "mercati_completi": {
+        "1X": 72,
+        "X2": 58,
+        "12": 70,
+        "GG": 54,
+        "NG": 46,
+        "U1.5": 33,
+        "O1.5": 67,
+        "U2.5": 52,
+        "O2.5": 48,
+        "U3.5": 78,
+        "O3.5": 22,
+        "MG1-2": 45,
+        "MG1-3": 68,
+        "MG2-3": 51,
+        "MG2-4": 74,
+        "MG3-5": 38,
+        "1+O1.5": 38,
+        "1+O2.5": 25,
+        "2+O1.5": 24,
+        "2+O2.5": 16,
+        "1X+O1.5": 54,
+        "X2+O1.5": 45,
+        "1X+GG": 42,
+        "X2+GG": 36,
+        "GG+O2.5": 44,
+        "1+GG": 22,
+        "2+GG": 15,
+        "2+U3.5": 27
+      },
+      "possibili_marcatori": [
+        {
+          "squadra": "casa",
+          "giocatore": "Yuki Ohashi",
+          "ruolo": "Attaccante",
+          "prob": 35
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Todd Cantwell",
+          "ruolo": "Centrocampista",
+          "prob": 26
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Jay Stansfield",
+          "ruolo": "Attaccante",
+          "prob": 32
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Marvin Ducksch",
+          "ruolo": "Attaccante",
+          "prob": 29
+        }
+      ],
+      "possibili_ammoniti": [
+        {
+          "squadra": "casa",
+          "giocatore": "Sam Morsy",
+          "ruolo": "Centrocampista",
+          "motivo": "Interventi duri per fermare le ripartenze centrali",
+          "prob": 42
+        },
+        {
+          "squadra": "casa",
+          "giocatore": "Hayden Carter",
+          "ruolo": "Difensore",
+          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
+          "prob": 38
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Tomoki Iwata",
+          "ruolo": "Centrocampista",
+          "motivo": "Falli tattici per interrompere la manovra avversaria",
+          "prob": 40
+        },
+        {
+          "squadra": "trasferta",
+          "giocatore": "Dael Fry",
+          "ruolo": "Difensore",
+          "motivo": "Interventi tempestivi e fallosi in marcatura stretta",
+          "prob": 35
+        }
+      ],
+      "pronostico_principale": {
+        "esito": "1X+O1.5",
+        "probabilita": 54,
+        "motivazione_breve": "Blackburn favorito in casa con match da almeno due reti complessive."
+      },
+      "affidabilita": 78,
+      "stemma_casa": {
+        "colori": [
+          "#00529F",
+          "#FFFFFF"
+        ],
+        "pattern": "half"
+      },
+      "stemma_trasf": {
+        "colori": [
+          "#0000FF",
+          "#FFFFFF"
+        ],
+        "pattern": "vertical"
+      }
+    },
+    {
       "id": 562034,
       "comp": "ELC",
       "compNome": "Championship",
@@ -6083,318 +6395,6 @@
       "stemma_trasf": {
         "colori": [
           "#D71920",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      }
-    },
-    {
-      "id": 562032,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Stoke City FC",
-      "trasf": "Wrexham AFC",
-      "score": null,
-      "analisi": "Lo Stoke City affronta il Wrexham in un Boxing Day di Championship molto sentito, puntando sul fattore campo per imporre il proprio ritmo. Il Wrexham si schiera con un blocco difensivo compatto e ripartenze rapide affidate ai propri esterni. Ci si attende una gara fisica e tatticamente bloccata a centrocampo, risolta dai dettagli negli ultimi metri.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Viktor Johansson",
-            "Ben Johnson",
-            "Ben Wilmot",
-            "Ben Gibson",
-            "Aaron Cresswell",
-            "Ben Pearson",
-            "Ethan Galbraith",
-            "Djibril Soumaré",
-            "Million Manhoef",
-            "George Hirst",
-            "Joon-ho Bae"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Anthony Patterson",
-            "Issa Kaboré",
-            "Joe Worrall",
-            "Callum Doyle",
-            "Liberato Cacace",
-            "Josh Windass",
-            "Ben Sheaf",
-            "Oliver Rathbone",
-            "Ryan Longman",
-            "Sam Smith",
-            "Callum O'Hare"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 45,
-        "X": 30,
-        "2": 25
-      },
-      "mercati_completi": {
-        "1X": 75,
-        "X2": 55,
-        "12": 70,
-        "GG": 52,
-        "NG": 48,
-        "U1.5": 32,
-        "O1.5": 68,
-        "U2.5": 56,
-        "O2.5": 44,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 42,
-        "MG1-3": 65,
-        "MG2-3": 50,
-        "MG2-4": 62,
-        "MG3-5": 35,
-        "1+O1.5": 38,
-        "1+O2.5": 22,
-        "2+O1.5": 20,
-        "2+O2.5": 12,
-        "1X+O1.5": 54,
-        "X2+O1.5": 42,
-        "1X+GG": 44,
-        "X2+GG": 36,
-        "GG+O2.5": 40,
-        "1+GG": 22,
-        "2+GG": 18,
-        "2+U3.5": 24
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "George Hirst",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Million Manhoef",
-          "ruolo": "Attaccante",
-          "prob": 28
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Sam Smith",
-          "ruolo": "Attaccante",
-          "prob": 27
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Josh Windass",
-          "ruolo": "Centrocampista",
-          "prob": 22
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Pearson",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze avversarie",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Ben Gibson",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici ripetuti con gli attaccanti ospiti",
-          "prob": 35
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Joe Worrall",
-          "ruolo": "Difensore",
-          "motivo": "Falli sistematici per contenere la velocità offensiva",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Oliver Rathbone",
-          "ruolo": "Centrocampista",
-          "motivo": "Contrasti fallosi sulla trequarti difensiva",
-          "prob": 34
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1+O1.5",
-        "probabilita": 38,
-        "motivazione_breve": "Stoke favorito in casa con almeno due reti complessive nel match."
-      },
-      "affidabilita": 72,
-      "stemma_casa": {
-        "colori": [
-          "#E03A3E",
-          "#FFFFFF"
-        ],
-        "pattern": "vertical"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#D2122E",
-          "#FFFFFF"
-        ],
-        "pattern": "solid"
-      }
-    },
-    {
-      "id": 562028,
-      "comp": "ELC",
-      "compNome": "Championship",
-      "data": "2026-12-26T15:00:00Z",
-      "stato": "SCHEDULED",
-      "casa": "Blackburn Rovers FC",
-      "trasf": "Birmingham City FC",
-      "score": null,
-      "analisi": "Il Blackburn Rovers affronta il Birmingham City in un match di Championship caratterizzato da grande intensità a centrocampo. I padroni di terra cercano di sfruttare il fattore Ewood Park con un 4-3-3 propositivo, mentre gli ospiti rispondono con un solido 4-4-2 votato alle ripartenze. Ci si attende una gara aperta con diverse occasioni da rete su entrambi i fronti.",
-      "formazioni": {
-        "casa": {
-          "modulo": "4-3-3",
-          "undici": [
-            "Aynsley Pears",
-            "Hayden Carter",
-            "Scott Wharton",
-            "Harry Pickering",
-            "Yuri Ribeiro",
-            "Sam Morsy",
-            "Adam Forshaw",
-            "Todd Cantwell",
-            "Oladapo Afolayan",
-            "Yuki Ohashi",
-            "Augustus Kargbo"
-          ]
-        },
-        "trasferta": {
-          "modulo": "4-4-2",
-          "undici": [
-            "Ryan Allsop",
-            "Ethan Laird",
-            "Christoph Klarer",
-            "Dael Fry",
-            "Alex Cochrane",
-            "Patrick Roberts",
-            "Tomoki Iwata",
-            "Seung-Ho Paik",
-            "Demarai Gray",
-            "Jay Stansfield",
-            "Marvin Ducksch"
-          ]
-        }
-      },
-      "prob_1x2": {
-        "1": 42,
-        "X": 30,
-        "2": 28
-      },
-      "mercati_completi": {
-        "1X": 72,
-        "X2": 58,
-        "12": 70,
-        "GG": 54,
-        "NG": 46,
-        "U1.5": 33,
-        "O1.5": 67,
-        "U2.5": 52,
-        "O2.5": 48,
-        "U3.5": 78,
-        "O3.5": 22,
-        "MG1-2": 45,
-        "MG1-3": 68,
-        "MG2-3": 51,
-        "MG2-4": 74,
-        "MG3-5": 38,
-        "1+O1.5": 38,
-        "1+O2.5": 25,
-        "2+O1.5": 24,
-        "2+O2.5": 16,
-        "1X+O1.5": 54,
-        "X2+O1.5": 45,
-        "1X+GG": 42,
-        "X2+GG": 36,
-        "GG+O2.5": 44,
-        "1+GG": 22,
-        "2+GG": 15,
-        "2+U3.5": 27
-      },
-      "possibili_marcatori": [
-        {
-          "squadra": "casa",
-          "giocatore": "Yuki Ohashi",
-          "ruolo": "Attaccante",
-          "prob": 35
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Todd Cantwell",
-          "ruolo": "Centrocampista",
-          "prob": 26
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Jay Stansfield",
-          "ruolo": "Attaccante",
-          "prob": 32
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Marvin Ducksch",
-          "ruolo": "Attaccante",
-          "prob": 29
-        }
-      ],
-      "possibili_ammoniti": [
-        {
-          "squadra": "casa",
-          "giocatore": "Sam Morsy",
-          "ruolo": "Centrocampista",
-          "motivo": "Interventi duri per fermare le ripartenze centrali",
-          "prob": 42
-        },
-        {
-          "squadra": "casa",
-          "giocatore": "Hayden Carter",
-          "ruolo": "Difensore",
-          "motivo": "Duelli fisici costanti con gli attaccanti avversari",
-          "prob": 38
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Tomoki Iwata",
-          "ruolo": "Centrocampista",
-          "motivo": "Falli tattici per interrompere la manovra avversaria",
-          "prob": 40
-        },
-        {
-          "squadra": "trasferta",
-          "giocatore": "Dael Fry",
-          "ruolo": "Difensore",
-          "motivo": "Interventi tempestivi e fallosi in marcatura stretta",
-          "prob": 35
-        }
-      ],
-      "pronostico_principale": {
-        "esito": "1X+O1.5",
-        "probabilita": 54,
-        "motivazione_breve": "Blackburn favorito in casa con match da almeno due reti complessive."
-      },
-      "affidabilita": 78,
-      "stemma_casa": {
-        "colori": [
-          "#00529F",
-          "#FFFFFF"
-        ],
-        "pattern": "half"
-      },
-      "stemma_trasf": {
-        "colori": [
-          "#0000FF",
           "#FFFFFF"
         ],
         "pattern": "vertical"
